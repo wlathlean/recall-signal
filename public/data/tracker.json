@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T04:00:34.080779Z",
+  "generatedAt": "2026-12-01T04:30:48.882990Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -17,25 +17,25 @@
     {
       "name": "FDA Food",
       "ok": true,
-      "records": 2955,
+      "records": 2973,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Drug",
       "ok": true,
-      "records": 1679,
+      "records": 1687,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Device",
       "ok": true,
-      "records": 5874,
+      "records": 5914,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "CPSC",
       "ok": true,
-      "records": 971,
+      "records": 978,
       "url": "https://www.cpsc.gov/Recalls"
     },
     {
@@ -54,6 +54,1472 @@
     }
   ],
   "records": [
+    {
+      "id": "fda-food-100106",
+      "section": "food",
+      "category": "Human food",
+      "title": "Smith Teamaker, LLC: 4 recalled products",
+      "brand": "Smith Teamaker, LLC",
+      "description": "Tea products containing Ashwagandha (an unsafe food additive).",
+      "reason": "Tea products containing Ashwagandha (an unsafe food additive).",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide and in Canada.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57 OZ (73 G) (10 sachets are Lullaby Blend No. 40 Lullaby; 10 sachets are No. 54 Golden Lights; 10 sachets are No. 15 Sooth Sayer). Case: 6 (30-ct cartons), Net wt. per case: 0.97lb. Item #68028. Carton UPC 850008925955. Case UPC 10850008925952 No. 40 Lullaby is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+          "codes": "Batch Codes: 25189 25325 26064 26071 26152 26216 Best By Dates: 07/07/2027 11/21/2027 05/05/2028 03/12/2028 06/01/2028 08/04/2028",
+          "recallNumber": "H-0218-2027"
+        },
+        {
+          "name": "Smith Teamaker Blend No. 40 Lullaby Organic Wellness Tea, Net Wt. 1lb. Product is loose tea packaged in a 1-lb resealable bag. UPC 850008925559. Item #55613. It is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+          "codes": "1lb. Loose Tea Resealable Bag: Batch Codes: 25224 26082 Best By Dates: 08/12/2027 03/23/2028",
+          "recallNumber": "H-0216-2027"
+        },
+        {
+          "name": "Smith Teamaker Lullaby Blend No. 40. Net wt. 0.36lb. Single case consists of 6 cartons/case (15 sachets per carton). UPC 10850008925365. It is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+          "codes": "Batch Codes: 25211 25265 25266 25267 25337 25338 26048 26049 26091 26124 26125 26202 26246 Best By Dates: 07/30/2027 09/22/2027 09/23/2027 09/24/2027 12/03/2027 12/04/2027 02/17/2028 02/18/2028 04/01/2028 05/04/2028 05/05/2028 07/21/2028 09/03/2028",
+          "recallNumber": "H-0215-2027"
+        },
+        {
+          "name": "Smith Teamaker Lullaby Blend No. 40 Organic Wellness Tea. Net wt. 0.4lb. Product is packed into 2 black resealable bags with 50 sachets/bag; total of 100 ct sachets per case). Item #34207. UPC 850008925580. Smith Teamaker Lullaby Blend No. 40 Organic Wellness Tea. Item #32018. Product is packed as 100 ct of individually wrapped Sachets per case. Net wt. 0.4lb. UPC 850008925504. It is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+          "codes": "100ct. Unwrapped Sachets Batch Codes: 25211 26246 100ct. Unwrapped Sachet Best By Dates: 07/30/2027 09/03/2028 100ct. Sachets Batch Codes: 25211 25266 25337 26048 26090 26124 26202 26245 100ct. Sachets Best By Dates: 07/30/2027 09/23/2027 12/03/2027 02/17/2028 03/31/2028 05/04/2028 07/21/2028 09/02/2028",
+          "recallNumber": "H-0217-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100037",
+      "section": "food",
+      "category": "Human food",
+      "title": "Frutas y Hortalizas del Sur S.A.: 3 recalled products",
+      "brand": "Frutas y Hortalizas del Sur S.A.",
+      "description": "Potential E. coli O145:H28 Contamination",
+      "reason": "Potential E. coli O145:H28 Contamination",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide",
+      "retailers": [
+        "Trader Joe's",
+        "Walmart"
+      ],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+          "codes": "Lot 6 019 01, Best if Used By: January 19, 2028. Lot 6 040 01 Best if Used By: February 9, 2028. Lot 6 163 01 Best if Used By: June 12, 2028.",
+          "recallNumber": "H-0223-2027"
+        },
+        {
+          "name": "Great Value Organic Triple Berry Blend. Strawberries, Blackberries, Blueberries. Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11226. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+          "codes": "Lot 6 031 01, Best if Used By: January 31, 2028. Lot 6 041 01, Best if Used By: February 10, 2028.",
+          "recallNumber": "H-0224-2027"
+        },
+        {
+          "name": "Tader Joe's Organic Mixed Berry Blend. Strawberries, Blackberries, Blueberries & Raspberries. Net Wt 12 OZ (340 g), Keep Frozen. SKU # 97765-19547 UPC 00977654. Resealable Bag. Dist. & Sold Exclusively by: Trader Joe's, Monrovia, CA 91016. 24 bags per shipping case.",
+          "codes": "Lot 6 031 01, Best if Used By: January 31, 2028.",
+          "recallNumber": "H-0225-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100313",
+      "section": "food",
+      "category": "Human food",
+      "title": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 528500225",
+      "brand": "Eros Apothecary",
+      "description": "Undeclared tadalafil",
+      "reason": "Undeclared tadalafil",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [],
+      "distribution": "Distributed via eBay within the United States.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Batch: 241020",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 5285002251390",
+          "codes": "Batch: 241020",
+          "recallNumber": "H-0222-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100167",
+      "section": "food",
+      "category": "Human food",
+      "title": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Markets, Inc. Lakewood, CO 80228",
+      "brand": "Vitamin Cottage Natural Foods Market, Inc",
+      "description": "Product may contain glass fragments approximately 5 mm in diameter.",
+      "reason": "Product may contain glass fragments approximately 5 mm in diameter.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "AR",
+        "AZ",
+        "CO",
+        "IA",
+        "ID",
+        "KS",
+        "LA",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "ND",
+        "NE",
+        "NM",
+        "NV",
+        "OK",
+        "OR",
+        "SD",
+        "TX",
+        "UT",
+        "WA",
+        "WI",
+        "WY"
+      ],
+      "distribution": "Recalled product was distributed in the following states: AR, AZ, CO, IA, ID, KS, LA, MN, MO, MS, MT, ND, NE, NM, NV, OK, OR, SD, TX, UT, WA, WI, and WY.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Packed On: 26-160, 26-173, 26- 196, 26-224 and 26-258",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Markets, Inc. Lakewood, CO 80228",
+          "codes": "Packed On: 26-160, 26-173, 26- 196, 26-224 and 26-258",
+          "recallNumber": "H-0210-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100180",
+      "section": "food",
+      "category": "Human food",
+      "title": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LBS. No UPC. Ingredients: Water, Sugar, Brown Sugar, Natural and Artificial Flavor, M",
+      "brand": "Ever Fresh Fruit Company LLC",
+      "description": "undeclared sesame.",
+      "reason": "undeclared sesame.",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Terminated",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "OR"
+      ],
+      "distribution": "Distributed in OR.",
+      "retailers": [],
+      "allergens": [
+        "sesame"
+      ],
+      "codes": "Lot # Use By: 0303 04/30/23 0543 05/24/23 0943 07/03/23 1863 10/03/23 2773 01/02/24 2893 01/14/24 3543 3/19/2024 0304 4/29/2024 1004 7/8/2024 1564 9/2/2024 1914 10/7/2024 2074 10/23/2024 2484 12/3/2024 2684 12/23/2024",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LBS. No UPC. Ingredients: Water, Sugar, Brown Sugar, Natural and Artificial Flavor, Modified Food Starch, Salt, Citric Acid, Potassium Sorbate (preservative), Sodium Benzoate (preservative). Allergens: Milk. 35855 SE Kelso Road, Boring, Oregon 97009",
+          "codes": "Lot # Use By: 0303 04/30/23 0543 05/24/23 0943 07/03/23 1863 10/03/23 2773 01/02/24 2893 01/14/24 3543 3/19/2024 0304 4/29/2024 1004 7/8/2024 1564 9/2/2024 1914 10/7/2024 2074 10/23/2024 2484 12/3/2024 2684 12/23/2024",
+          "recallNumber": "H-0211-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100351",
+      "section": "food",
+      "category": "Human food",
+      "title": "OsteoDenx dietary supplement capsules; \"Bio-replenishment for healthy bone formation & improved joint mobility. Sold in 30 capsule and 60 capsule blister packs. 30 count UPC: 8 57294 00722 8 60 count UPC: 8 57294 00734 1",
+      "brand": "BioQuad LLC",
+      "description": "Dietary supplement contains undeclared Milk",
+      "reason": "Dietary supplement contains undeclared Milk",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Product was distributed to 415 domestic customer nationwide. This includes direct to consumers, distributors, and one dental clinic. 1 foreign consignee.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "codes": "LOT#0524100 and LOT#0625041",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "OsteoDenx dietary supplement capsules; \"Bio-replenishment for healthy bone formation & improved joint mobility. Sold in 30 capsule and 60 capsule blister packs. 30 count UPC: 8 57294 00722 8 60 count UPC: 8 57294 00734 1 30 count UPC (Amazon): 8 57294 00725 9 60 count UPC (Amazon): 8 57294 00724 2",
+          "codes": "LOT#0524100 and LOT#0625041",
+          "recallNumber": "H-0230-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100282",
+      "section": "food",
+      "category": "Human food",
+      "title": "Healthy Land; Salmon Milt; Prostar; Human Energy; Controls Prostate Enlargement, Help Easy Urinate, Improve Bladder & Urine Health, Improve Stamina, No Fatigue; 120 capsules/ 750mg UPC: 210591508049",
+      "brand": "TCM Product, Inc.",
+      "description": "Undeclared allergen ingredient (Milk)",
+      "reason": "Undeclared allergen ingredient (Milk)",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "CA"
+      ],
+      "distribution": "Product was manufactured for a single healthcare customer Healthy Land, located in Southern California.",
+      "retailers": [],
+      "allergens": [
+        "milk"
+      ],
+      "codes": "lot: 13885 Expiration: 01/30/2028",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Healthy Land; Salmon Milt; Prostar; Human Energy; Controls Prostate Enlargement, Help Easy Urinate, Improve Bladder & Urine Health, Improve Stamina, No Fatigue; 120 capsules/ 750mg UPC: 210591508049",
+          "codes": "lot: 13885 Expiration: 01/30/2028",
+          "recallNumber": "H-0213-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100266",
+      "section": "food",
+      "category": "Human food",
+      "title": "Rocky Mountain Nutrition, LLC: 2 recalled products",
+      "brand": "Rocky Mountain Nutrition, LLC",
+      "description": "Undeclared milk allergen",
+      "reason": "Undeclared milk allergen",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide via Amazon",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Pineapple Caffeine / 2606161",
+          "codes": "Lot # 2606161",
+          "recallNumber": "H-0221-2027"
+        },
+        {
+          "name": "Island Punch Caffeine / 2512293 Island Punch Caffeine / 2607291 and 2607302",
+          "codes": "2512293, 2607291 and 2607302",
+          "recallNumber": "H-0220-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100334",
+      "section": "food",
+      "category": "Human food",
+      "title": "Duritos Ruedas (Wheels); NET WT 8 oz (226.8g); UPC: 032327008902",
+      "brand": "La Fiesta Food Products, LLC",
+      "description": "Undeclared FD&C Yellow 6",
+      "reason": "Undeclared FD&C Yellow 6",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Product was distributed nationwide to 56 unique customers.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot codes: 27123; 28035; 28074; 28011; 28042; 28082; 28014; 28043; 28084; 28015; 28051; 28101; 28023; 28054; 28103; 28032; 28063; 28103; 28033; 28071",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Duritos Ruedas (Wheels); NET WT 8 oz (226.8g); UPC: 032327008902",
+          "codes": "Lot codes: 27123; 28035; 28074; 28011; 28042; 28082; 28014; 28043; 28084; 28015; 28051; 28101; 28023; 28054; 28103; 28032; 28063; 28103; 28033; 28071",
+          "recallNumber": "H-0219-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100147",
+      "section": "food",
+      "category": "Human food",
+      "title": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.0 LB. UPC 023077-007017. Sold as 24 (1-lb bags) per case.",
+      "brand": "BWI Companies, Inc",
+      "description": "Potential Salmonella contamination.",
+      "reason": "Potential Salmonella contamination.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "TX"
+      ],
+      "distribution": "TX only.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot# W4105",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.0 LB. UPC 023077-007017. Sold as 24 (1-lb bags) per case.",
+          "codes": "Lot# W4105",
+          "recallNumber": "H-0212-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-99938",
+      "section": "food",
+      "category": "Human food",
+      "title": "a.) niwali Tejocote Capsules 90 Count, Herbal Supplement; White plastic bottle with white screw cap, blue and green label bearing the \"niwali\" logo, marked \"Tejocote Capsules\", \"90 CAPSULES\", \"HERBAL SUPPLEMENT\" b.) niwa",
+      "brand": "GLOBAL MIX INC.",
+      "description": "Products appear to contain toxic yellow oleander",
+      "reason": "Products appear to contain toxic yellow oleander",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [],
+      "distribution": "Unknown at this time.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "a.) Lot/batch code: RM500925; Best by/expiration date: 03/03/2028 b.) UPC: 1 99284 23789 6; Lot/batch code: RM400925; Best by/expiration date: 03/03/2028",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "a.) niwali Tejocote Capsules 90 Count, Herbal Supplement; White plastic bottle with white screw cap, blue and green label bearing the \"niwali\" logo, marked \"Tejocote Capsules\", \"90 CAPSULES\", \"HERBAL SUPPLEMENT\" b.) niwali Tejocote Pieces - 90 Day Supply, Herbal Supplement; Bottle with a blue and white wrap-around label bearing the \"niwali\" logo, marked Tejocote Pieces\", \"90 DAY SUPPLY\", \"HERBAL SUPPLEMENT\". The Supplement Facts panel states serving size 1 piece, 90 servings per container, TejoMax Fromula (Tejocote root) 78 mg. The label carries the statement \"Distributed by Niwali, 20533 Biscayne Bay Drive, Suite 4, Aventura, Florida 33180\"",
+          "codes": "a.) Lot/batch code: RM500925; Best by/expiration date: 03/03/2028 b.) UPC: 1 99284 23789 6; Lot/batch code: RM400925; Best by/expiration date: 03/03/2028",
+          "recallNumber": "H-0214-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100219",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2",
+      "brand": "Advanced Cosmetic Research Laboratories, Inc.",
+      "description": "CGMP Deviations",
+      "reason": "CGMP Deviations",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "NY"
+      ],
+      "distribution": "NY only",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot # 0728P7, Exp. Date 07/2027",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2",
+          "codes": "Lot # 0728P7, Exp. Date 07/2027",
+          "recallNumber": "D-0184-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100273",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054. NDC: 0480-5104-56",
+      "brand": "Teva Pharmaceuticals USA, Inc",
+      "description": "Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "reason": "Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: 6267124, Exp. Date 11/2027",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054. NDC: 0480-5104-56",
+          "codes": "Lot #: 6267124, Exp. Date 11/2027",
+          "recallNumber": "D-0193-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100290",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -201 003, India. Manufactured for: UNICHEM LABORATORIES (USA), ",
+      "brand": "Unichem Pharmaceuticals USA Inc.",
+      "description": "Presence of Foreign Substance",
+      "reason": "Presence of Foreign Substance",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: ZMRH25054; Exp 07/31/2028",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -201 003, India. Manufactured for: UNICHEM LABORATORIES (USA), INC., East Brunswick, NJ 08816. NDC: 29300-359-16",
+          "codes": "Lot #: ZMRH25054; Exp 07/31/2028",
+          "recallNumber": "D-0183-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100207",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "SUN PHARMACEUTICAL INDUSTRIES INC: 2 recalled products",
+      "brand": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "description": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "reason": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide within the U.S",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+          "codes": "Lot: Lot DNG0559A, Expires: 5/31/2027",
+          "recallNumber": "D-0187-2027"
+        },
+        {
+          "name": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle, Rx only, SUN PHARMA, NDC 47335-410-22.",
+          "codes": "Lot: Lot DNG0559B, Expires: 5/31/2027",
+          "recallNumber": "D-0186-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100278",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial NDC 0517-0031-01.",
+      "brand": "American Regent, Inc.",
+      "description": "Presence of Particulate Matter: presence of cellulose fiber",
+      "reason": "Presence of Particulate Matter: presence of cellulose fiber",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: 25431, 25431A, Exp Date: 10/31/2027.",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial NDC 0517-0031-01.",
+          "codes": "Lot #: 25431, 25431A, Exp Date: 10/31/2027.",
+          "recallNumber": "D-0190-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100319",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 268 beon-gil, Poseung-eup, Pyeongtaek, Gyeonggi 17953, South ",
+      "brand": "KM PHARMACEUTICAL CO., LTD.",
+      "description": "cGMP Deviations.",
+      "reason": "cGMP Deviations.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: EF10A, Exp. Date 2028.06.09",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 268 beon-gil, Poseung-eup, Pyeongtaek, Gyeonggi 17953, South Korea. NDC Carton: 50555-210-02; NDC Bottle: 50555-210-01",
+          "codes": "Lot #: EF10A, Exp. Date 2028.06.09",
+          "recallNumber": "D-0188-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100322",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.",
+      "brand": "B BRAUN MEDICAL INC",
+      "description": "Lack of Assurance of Sterility",
+      "reason": "Lack of Assurance of Sterility",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot # J5P180, Exp Date: 31OCT2028.",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.",
+          "codes": "Lot # J5P180, Exp Date: 31OCT2028.",
+          "recallNumber": "D-0191-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100062",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Cardinal Health 200, LLC: 18 recalled products",
+      "brand": "Cardinal Health 200, LLC",
+      "description": "Kits include Extension Tubing Sets recalled by supplier WelMed. Affected tubing sets may leak.",
+      "reason": "Kits include Extension Tubing Sets recalled by supplier WelMed. Affected tubing sets may leak.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the country of Canada.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets IR SPECIAL PACK SAN73IRJC1 SAN73IRJC2 SAN73IRJC3 SAN73IRJC5 SAN73IRJC6 SAN73IRJC7 SAN73IRJC8 SAN73IRJC9 SAN73IRJCA SAN73IRJCB MYELOGRAM ARTHROGRAM TRAY 27-7531E MYELOGRAM II PACK SAN41MTHMA SAN41MTHMB MYELOGRAM TRAY 27-0722G 27-0722H RADIOLOGY PROCEDURE PACK 41-0532E 41-0532F",
+          "codes": "SAN73IRJC1 UDI-DI 10197106940396 Kit lot 451417 SAN73IRJC2 UDI-DI 10198956116245 Kit lot 548858 SAN73IRJC3 UDI-DI 10198956131668 Kit lot 560690 SAN73IRJC5 UDI-DI 10198956252851 Kit lot 651915 SAN73IRJC6 UDI-DI 10198956267190 Kit lot 662732 SAN73IRJC7 UDI-DI 10198956282452 Kit lot 675388 SAN73IRJC8 UDI-DI 10198956315761 Kit lot 702876 SAN73IRJC9 UDI-DI 10198956373471 Kit lot 723744 SAN73IRJCA UDI-DI 10197106799253 Kit lots 395797 425148 529837 606168 615098 620447 688228 SAN73IRJCB UDI-DI 10198956327498 Kit lots 743507 757083 757832 27-7531E UDI-DI 10195594712495 Kit lots 286748 368357 396790 399893 412923 419276 432662 458844 543120 597861 629382 645409 746339 762283 SAN41MTHMA UDI-DI 108884",
+          "recallNumber": "Z-0465-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets OPEN HEART PACK SCV22OHU32",
+          "codes": "UDI-DI 10198956101906 Kit lot 535540",
+          "recallNumber": "Z-0459-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets INTERVENTIONAL PK SAN11BICH8 SAN11BICHM SAN11BICHN",
+          "codes": "SAN11BICH8 UDI-DI 10198956239623 Kit lot 645007 SAN11BICHM UDI-DI 10888439904475 Kit lots 239409 252244 SAN11BICHN UDI-DI 10197106640029 Kit lots 64523 279504 315006 327529 347210 406855 433230 443005 470724 497502 514680 528968 552592 577383 601044 621522 672712 694830 717947 744553",
+          "recallNumber": "Z-0453-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets ARTHROGRAPHY BIOPSY PACK SAN35ABB12 SAN35ABBLC SAN35ABBLD ARTHROGRAPHY PROCEDURE PK MAR35ARBH6 MAR35ARBHK JOINT INJECTION PACK SOP59JPIPB LUMBAR PUNCTURE TRAY SAN55LPSC1 SAN55LPSC2 SAN55LPSCC SAN55LPSCD SAN55LPSCE LUMBAR PUNCTURE TRAY ADULT 26-7556A 26-7556C 26-7556E 26-7556G 26-7556H 26-7556I 26-7556K MYELOGRAM TRAY C MED 27-8425A SHOULDER ARTHROSCOPY PACK SOP31SAOSO SOP31SAOSP SOP31SAOSQ SPINAL TAP TRAY 2 SANHDLPWHA",
+          "codes": "SAN35ABB12 UDI-DI 10197106619445 Kit lot 510870 SAN35ABBLC UDI-DI 10888439633887 Kit lot 509826 510339 510497 511976 512319 513411 513913 513914 513936 513937 514276 514497 514675 514810 515671 515982 516098 516638 517245 517477 517840 518337 SAN35ABBLD UDI-DI 10198956162341 Kit lot 518784 518918 518919 519693 519703 520035 520265 520719 520782 521041 521300 521425 MAR35ARBH6 UDI-DI 10197106588314 Kit lot 510372 MAR35ARBHK UDI-DI 10888439633870 Kit lot 510518 510700 511269 511501 512700 512701 512973 513406 513626 513696 514802 515748 515935 516016 516549 516831 517446 518353 518881 518882 519475 519710 519868 520036 521055 SOP59JPIPB UDI-DI 10888439639223 Kit lot 287268 316004 372498 428119",
+          "recallNumber": "Z-0449-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets ARTHROGRAM TRAY SAN23AGDHF MULTI PURPOSE RADIOLOGY PK SANHDRPSM8 SANHDRPSME MYELOGRAM PACK SAN76MYMD1 SAN76MYMD3 SAN76MYMD5 SAN76MYMDB MYELOGRAM TRAY 27-3296G 27-7212I 27-7212K 27-7212L 27-7212M 27-7824C 27-9143H 27-9143I 27-9143J SAN26MYLE4 SAN26MYLEC SAN26MYLED MYELOGRAM TRAY LG 27-1256C MYELOGRAM W NEEDLE DF 27-MY1CODA MYELOGRAM WITHOUT NDL PACK SAN32MYM14 SAN32MYM15 SAN32MYMEH SAFETY MYELOGRAM TRAY 27-9456I",
+          "codes": "SAN23AGDHF UDI-DI 10887488503806 Kit lots 518574 518643 SANHDRPSM8 UDI-DI 10197106587119 Kit lot 510336 SANHDRPSME UDI-DI 10197106447970 Kit lots 510852 511350 511688 512205 512317 512901 513338 513809 514136 514137 514562 514848 515567 516633 516634 517039 517282 SAN76MYMD1 UDI-DI 10197106663622 Kit lot 276612 SAN76MYMD3 UDI-DI 10198956019553 Kit lot 487430 SAN76MYMD5 UDI-DI 10198956334922 Kit lot 709689 SAN76MYMDB UDI-DI 10195594718558 Kit lots 323441 376027 401573 425919 620273 634219 647810 678358 27-3296G UDI-DI 10195594558338 Kit lots 293937 297065 388989 406067 460257 478182 479366 496095 557253 581447 617864 654128 699278 703725 27-7212I UDI-DI 10195594712242 Kit lots 232567 267819 2",
+          "recallNumber": "Z-0466-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets EAR PACK SEN59ERK26 SEN59ERK27 SEN59ERK28 SEN59ERKSS SPECIALTY EAR PACK SEN69EPS10 SEN69EPSR9 SEN69EPSRD TYMPANO EAR PK SEN81EANML",
+          "codes": "SEN59ERK26 UDI-DI 10197106612453 Kit lot 243355 SEN59ERK27 UDI-DI 10197106997741 Kit lot 467863 SEN59ERK28 UDI-DI 10198956004283 Kit lot 480738 SEN59ERKSS UDI-DI 10197106444375 Kit lots 273178 312345 390345 426610 434039 521475 551900 593448 622098 632939 676474 721867 740026 SEN69EPS10 UDI-DI 10198956038431 Kit lot 492537 SEN69EPSR9 UDI-DI 10197106990001 Kit lot 472009 SEN69EPSRD UDI-DI 10195594618322 Kit lots 293575 359384 417495 530852 618928 652184 703334 SEN81EANML UDI-DI 10197106623381 Kit lots 252727 310323",
+          "recallNumber": "Z-0455-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets MIDLINE DRESSING CHANGE TRAY 03B9836B 03B9836D",
+          "codes": "03B9836B UDI-DI 10195594966355 Kit lot 228524 03B9836D UDI-DI 10197106647318 Kit lots 268705 305691 315304 343765 387319 512707 589157 617837 635838 645416 733424 757623",
+          "recallNumber": "Z-0458-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets ALLIANCE LUMBAR PUNCTURE TRAY 26-0286B 26-0286C 26-0286D CUSTOM LUMBAR PUNCTURE PACK B SAN12LPYHD ENS PONCTION LOMBAIRE CH GRANB SAN30LPGBD FORAMINOTOMY PACK SNE54CNFPA LUMBAR PUNCTURE SBA30LBNHE LUMBAR PUNCTURE 20GX3 5 TRAY 26A8060E 26A8060F 26A8060G LUMBAR PUNCTURE 22GX3 5 26-LP3COA LUMBAR PUNCTURE KIT 26-8061L 26-8061M 26-8061N LUMBAR PUNCTURE PACK SBA30LBNHF LUMBAR PUNCTURE PACK B SAN12LPYHE LUMBAR PUNCTURE TRAY 26-0413F 26-0575F 26A6667H 26A6667I 26A6667J 26B4610H 26B4610I SBA30LBYCC MYELOGRAM LUMBAR TRAY 27-2907H 27-2907J MYELOGRAM PACK SAN5CMPGSG MYELOGRAM TRAY 27-2755A 27-6335A 27-6335B 27-6335C 27-9818A 27-9836A 27-9836B SAFETY LMBR PNCTR 20GX3 5 TRAY 26-9456E 26-9456F 26-9456G 26-9456H SAFETY LP 22GX3 5 ATRAUMATIC 26-LP4SFA SAFETY LP TRAY 26-9079E 26-9079F SAFETY LUMBAR PUNCT:ADULT/PEDS SOP30LP11C SAFETY LUMBAR PUNCTURE 20GX3 5 26-LP1SFA SAFETY LUMBAR PUNCTURE TRAY SOP30LP01C SOP30LP06C SOP30LP11C SOP30LPHRC SAFETY LUMBAR PUNCTURE: ADULT SOP30LP01C SAFETY LUMBAR PUNCTURE:ADULT SOP30LP06C STND CAN LUMBAR PUNCT AD PED SOP30LP11C STND CAN LUMBAR PUNCT ADULT SOP30LP01C STND CAN LUMBAR PUNCTURE SOP30LP06C STND CAN MYELOGRAM TRAY 27-5687A",
+          "codes": "26-0286B UDI-DI 10888439530902 Kit lot 368976 26-0286C UDI-DI 10197106919804 Kit lot 446910 453697 26-0286D UDI-DI 10197106978252 Kit lot 473616 SAN12LPYHD UDI-DI 10197106466032 Kit lots 248082 255134 256005 484940 515017 SAN30LPGBD UDI-DI 10197106663554 Kit lots 292409 326997 351716 380956 483328 658976 701476 770031 SNE54CNFPA UDI-DI 10197106712610 Kit lot 323473 SBA30LBNHE UDI-DI 10197106084304 Kit lot 237175 295385 26A8060E UDI-DI 10888439747966 Kit lot 509302 26A8060F UDI-DI 10197106577073 Kit lots 510205 510253 510873 510963 26A8060G UDI-DI 10197106642894 Kit lots 512844 514059 514060 514061 514062 515637 515969 516353 517030 517205 517293 518538 518539 519395 519858 520050 520929 5211",
+          "recallNumber": "Z-0461-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets AMNIOCENTESIS 20GX3,5 29-AM1COA ARTHO MYLEO COMBO KIT 28-6325A BIOPSY TRAY SBA53BSGR4 SBA53BSGRI SNU12BSSAE COMBINATION TRAY 34A7423F 34A7423G CT INTERVENTIONAL PACK SAN23LPDH4 SAN23LPDHA CT ULTRASOUND PACK W INSTMT SAN1DCUAM4 SAN1DCUAMD SAN1DCUAME DANE BIOPSY TRAY SAN52BBWH6 SAN52BBWH7 SAN52BBWHL SAN52BBWHM DRAINAGE TRAY SBA1DDRU38 SBA1DDRU39 SBA1DDRU40 SBA1DDRU41 SBA1DDRU42 SBA1DDRU43 SBA1DDRU44 SBA1DDRU45 SBA1DDRU46 SBA1DDRU47 SBA1DDRU48 SBA1DDRU49 SBA1DDRU50 SBA1DDRU51 SBA1DDRU52 SBA1DDRU53 SBA1DDRU54 SBA1DDRUNH SBA1DDRUNI EP PACK SAN1DEPUNB IR ANGIO PACK SAN23IAVA3 SAN23IAVA4 SAN23IAVA5 SAN23IAVA6 SAN23IAVA7 SAN23IAVAB IUS KIDNEY TRANSPLANT PACK SBACGKTU10 SBACGKTU11 SBACGKTU12 SBACGKTU13 SBACGKTU14 SBACGKTU15 SBACGKTU16 SBACGKTU17 SBACGKTU18 SBACGKTUH4 SBACGKTUH5 SBACGKTUH6 SBACGKTUH8 SBACGKTUHB SBACGKTUHE SBACGKTUHG KIT, LIVER ANCILLARY PG40OTJ25 PG40OTJ26 PG40OTJ27 PG40OTJ28 PG40OTJUF LP 22GX3,5 ATRAUMATIC 26-LP4COA LP PEDIATRIC 22GX1,5 26-LP2COA LP TRAY 26-5090C 26-5090D 26-5090F 26-5090G 26-5090H 26-5090J 26-5090L LP TRAY ADULT 26-8426A 26-8426B 26-8426C LP TRAY ADULT DP 26-8425A LUMBAR PUNCTURE 20GX3 5 26-LP1COA LUMBAR PUNCTURE 20GX3 5 TRAY 26-9516A LUMBAR PUNCTURE TRAY 26-9516B 26-9516C LUMBAR PUNCTURE TRAY ADULT 26-7556D LUMBAR PUNCTURE W NDL DF 26-LP1CODA MSK PROCEDURE PACK SBA59MPIPD MYELOGRAM 22GX3 5 27-MY1COA MYELOGRAM 22GX3 5 ATRAUMATIC 27-MY2COA PACK LUMBAR PUNCTURE SBA30LBRMB PREP PACK PALI MOMI SBA55PPKCC PROCEDURE TRAY 27-2053A 27-2053B SAFE T PLUS MYELOGRAM TRAY 27-6209G SAFETY AMNIOCENTESIS 20GX3 5 29-AM1SFA SAFETY ARTHROGRAM TRAY 28-2677B 28-2677C 28-3208A 28-7483A 28-7483B 28-7483C SAFETY LP PEDIATRIC 22GX1 5 26-LP2SFA SAFETY LP PEDIATRIC KIT 26A9516A SAFETY LUMBAR PUNCTURE TRAY 26-2677D 26-2677E 26-2677F 26-7483A SAFETY MYELOGRAM 22GX3 5 27-MY1SFA SAFETY MYELOGRAM TRAY 26-3206A 27-2677A 27-2677B 27-2677C SAFETY PEDIATRIC LP TRAY 26-3207A 26-3207B 26-3207C SAFETY20G LUMBAR PUNCTURE TRAY 26-2677B 26-2677C 26-3205A 26-3205B 26-3205C SAFETY22G LUMBAR PUNCTURE TRAY 26-3208A SPECIAL PROCEDURE PACK SAN51SPJO2 SAN51SPJO4 SAN51SPJO5 SAN51SPJOA SBA43SPE11 SBA43SPEJD SBA43SPEJE SBA43SPEJF TUBE CHANGE PACK SANOCTCW19 ULTRASOUND TRAY SMA4AUSJHD US BIOPSY TRAY 32A9079J VEIN PACK SVA56VPI14 SVA56VPIVN",
+          "codes": "29-AM1COA UDI-DI 10197106059630 Kit lots 510230 510527 511171 511560 513973 514111 514112 514209 514976 515451 515558 515943 516263 516264 516391 516501 517163 518670 519274 519427 519595 520323 520980 521113 521296 521297 521615 28-6325A UDI-DI 10198956426412 Kit lots 521404 522058 SBA53BSGR4 UDI-DI 10198956247963 Kit lot 651927 SBA53BSGRI UDI-DI 10888439608380 Kit lots 257202 313792 349006 375125 406359 423308 450452 469345 534068 601413 675881 679182 SNU12BSSAE UDI-DI 10888439614046 Kit lots 276592 406395 417945 446745 462215 465567 492238 515611 519946 547735 551819 559325 593317 623513 642512 758575 34A7423F UDI-DI 10197106151884 Kit lots 241134 267424 287349 314072 341007 34A7423G UDI-",
+          "recallNumber": "Z-0457-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets INTERLAMINAR TRAY 34B0096B, 34B0096C",
+          "codes": "34B0096B UDI-DI 10197106193266 Kit lots 511792 513470 515414 515620 515833 516152 516751 516909 517012 518310 519347 519614 521318 34B0096C UDI-DI 10198956487000 Kit lot 522051",
+          "recallNumber": "Z-0450-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets ADULT LUMBAR PUNCTURE TRAY 26-7824C 26-7824D ADULT LUMBAR TRAY 26-9836A 26-9836C LUMBAR PUNCTURE DF 26-LP3CODA LUMBAR PUNCTURE 18GX3 5 26-LP6COA LUMBAR PUNCTURE PACK SAN40LPSL1 SAN40LPSL3 LUMBAR PUNCTURE PACK LG 26-1256D LUMBAR PUNCTURE PEDIATRIC TRAY 26-1303E 26-1303G 26-1303I 26-1303K 26-1303L LUMBAR PUNCTURE TRAY 26-2755A 26-2755B 26-6326E 26-9818A 26-9818B PEDIATRIC INFANT LUMBAR W NDL 99-LP1COA PEDIATRIC LUMBAR PUNCTURE TRAY 26A4610D PEDIATRIC TRAY 26-6142A SAFETY LP PEDIATRIC 22GX1,5 DF 26-LP2SFDA SAFETY LP PEDIATRIC 22GX1.5 DF 26-LP2SFDA SAFETY LP PEDS 22GX1,5 DF KIT 26-2808F SAFETY LUMBAR PNCT 20GX3.5 ,DF 26-LP1SFDA SAFETY LUMBAR PNCT 22GX3.5 DF 26-LP3SFDA SAFETY LUMBAR PUNCTURE 18GX3 5 26-LP6SFA SAFETY LUMBAR PUNCTURE 22GX3 5 26-LP3SFA SAFETY LUMBAR PUNCTURE TRAY 26-0939A SAFTEY LUMBAR PNCT 20GX3,5, DF 26-LP1SFDA SAFTY LUMB PNCT 22GX3,5 KIT 26A2808G 26A2808H 26A2808I",
+          "codes": "26-7824C UDI-DI 10195594767532 Kit lots 190330 267395 284989 320801 382636 427189 443289 446073 457454 482973 533842 562280 576842 583519 592693 609133 652067 26-7824D UDI-DI 10198956353411 Kit lots 717918 807768 26-9836A UDI-DI 10197106015926 Kit lots 510344 510504 512478 513322 516434 516591 516898 26-9836C UDI-DI 10198956095670 Kit lots 518023 520062 521970 26-LP3CODA UDI-DI 10197106326954 Kit lots 186057 387833 687821 700032 26-LP6COA UDI-DI 10197106328972 Kit lots 514082 514083 514119 514509 514588 515125 515126 515708 515946 516013 516444 516735 517105 518680 518681 519300 519490 520184 520479 520876 521174 521294 521295 SAN40LPSL1 UDI-DI 10198956487437 Kit lot 521699 SAN40LPSL3 UDI-DI",
+          "recallNumber": "Z-0460-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets LUMBAR EPIDURAL KIT LG 34A1256D SINGLE SHOT EPIDURAL TRAY 34-2703D 34-4623B 34-4882E",
+          "codes": "34A1256D UDI-DI 10195594660239 Kit lot 517607 34-2703D UDI-DI 10197106222379 Kit lots 243328 297284 390599 475326 643185 665520 751245 34-4623B UDI-DI 10197106494820 Kit lots 330874 345915 443088 514878 531968 595253 597882 760845 34-4882E UDI-DI 10197106174364 Kit lots 171937 250913 601741 703682 751247 759293",
+          "recallNumber": "Z-0451-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets BODY INTERVENTIONAL PACK SAN11BIJ11 SAN11BIJ12 SAN11BIJOH SAN11BIJOI SAN11BIJOJ SAN11BIJOK SAN11BIJOL DRAINAGE TRAY CT US CMC SAN29DTUNB IR PROCEDURE TRAY SANBCBIC12 SANBCBIC13 SANBCBICHF SANBCBICHG SANBCBICHH OPEN HEART PACK SCV22OHU24 SCV22OHU27 SCV22OHU28 SCV22OHU29 SCV22OHU30 SCV22OHU31 SCV22OHU33 SCV22OHU34 SCV22OHU35 SCV22OHU36 SCV22OHU37 SCV22OHU38 SCV22OHUME PACK,CT DRAINAGE SCV32CTM15 SCV32CTM16 SCV32CTM17 SCV32CTM18 SCV32CTM19 SCV32CTMUH SPECIAL PROCEDURE PACK SAN51SPJO6 SAN51SPJOB",
+          "codes": "SAN11BIJ11 UDI-DI 10197106974599 Kit lot 469287 SAN11BIJ12 UDI-DI 10198956265240 Kit lot 655153 SAN11BIJOH UDI-DI 10195594564407 Kit lot 243234 SAN11BIJOI UDI-DI 10197106613672 Kit lots 275701 305418 SAN11BIJOJ UDI-DI 10197106711637 Kit lots 314191 396855 408560 432915 450221 496872 SAN11BIJOK UDI-DI 10198956157361 Kit lots 603284 632319 SAN11BIJOL UDI-DI 10198956254190 Kit lots 686038 715526 742484 SAN29DTUNB UDI-DI 10195594635428 Kit lots 252562 268269 322297 357424 371535 407694 434494 452273 472512 496685 518077 538568 543029 562685 582072 594025 619701 653519 655173 682947 699814 754965 SANBCBIC12 UDI-DI 10197106797976 Kit lot 369085 SANBCBIC13 UDI-DI 10198956243859 Kit lot 649243 SANBC",
+          "recallNumber": "Z-0454-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets A 21 ARTHROGRAM SAN29ARCCG ARTHROGRAM 22GX3 5 SPINAL NDL 28-AR1COA ARTHROGRAM JOINT INJEC ASP PK SAN29ARCCH ARTHROGRAM MYELOGRAM TRAY 28-3151B 28-3151D ARTHROGRAM TRAY 28-2755A 28-3641A 28-5418I 28-5425A 28-5425B 28-5430J 28-5551D 28-7824E 28-7824F 28-8391F 28-8425A 28-8805J 28-9818A 28A5420D 28A5420E 28A5420G ARTHROGRAM TRAY 2 28-9436I 28-9436J 28-9436K ARTHROGRAM W SPINAL NDL DF 28-AR1CODA SAFETY ARTHRO 22GX3,5, DF KIT 28-2808E SAFETY ARTHROGRAM 22GX3,5 28-AR1SFA SAFETY ARTHROGRAM TRAY 28-2961G SDI ARTHROGRAM TRAY 28-0879F 28-0879G STND CAN ARTHROGRAM TRAY SOP30AR25C",
+          "codes": "SAN29ARCCG UDI-DI 10885425719082 Kit lots 240398 278802 311040 323017 377599 416046 450046 473003 511262 535732 583959 605539 639491 683323 703013 28-AR1COA UDI-DI 10197106059661 Kit lots 509672 509869 510246 510551 510947 511080 511663 511679 511680 512187 512334 512364 512632 512675 513067 513068 513087 513088 513268 513325 514030 514031 514174 514175 514225 514232 514308 514459 514608 514653 514692 514760 515160 515635 515818 515855 515890 515916 516131 516682 516683 516697 516698 516791 517173 517685 518449 518791 519024 519025 519096 519100 519112 519113 519251 519252 519287 519384 519678 519749 519938 520350 520460 520600 520771 521321 521323 521325 521326 521328 SAN29ARCCH UDI-DI 1019",
+          "recallNumber": "Z-0464-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets ANGIOGRAPHY DRAPE PACK SAN26ADM28 SAN26ADM30 SAN26ADM31 SAN26ADM32 SAN26ADM33 SAN26ADM34 SAN26ADM35 SAN26ADM37 SAN26ADM38 SAN26ADM39 SAN26ADM40 SAN26ADM41 SAN26ADM42 SAN26ADM43 SAN26ADM44 SAN26ADM45 SAN26ADM46 SAN26ADM47 SAN26ADM48 SAN26ADM49 SAN26ADM50 SAN26ADMHS SAN26ADMHT SAN26ADMHU ANGIOGRAPHY PACK PALI MOMI SAN55ANPMH ARTHROGRAM PROCEDURE TRAY 28-1143D ARTHROGRAM TRAY 28-5420I DIAGNOSTIC RADIOLOGY PACK SAN7ADRPNI SAN7ADRPNJ SAN7ADRPNK IVC ANGIO LIGHT PACK SAN56ALIVA IVC ANGIO PACK SAN56APIV6 SAN56APIV7 SAN56APIVA SAN56APIVB MYELOGRAM PACK SAN5CMPGSF MYELOGRAM TRAY SAN42MGL10 SAN42MGL11 SAN42MGL12 SAN42MGLCC PTC LINE TRAY SAN57PT004 SAN57PT00A",
+          "codes": "SAN26ADM28 UDI-DI 10197106827727 Kit lot 514093 SAN26ADM30 UDI-DI 10197106941447 Kit lot 515573 SAN26ADM31 UDI-DI 10197106889589 Kit lot 514927 SAN26ADM32 UDI-DI 10197106944622 Kit lot 515615 SAN26ADM33 UDI-DI 10198956025233 Kit lot 516462 SAN26ADM34 UDI-DI 10198956025431 Kit lot 516461 SAN26ADM35 UDI-DI 10198956114708 Kit lot 517770 SAN26ADM37 UDI-DI 10198956234031 Kit lot 519574 SAN26ADM38 UDI-DI 10198956238541 Kit lot 519592 SAN26ADM39 UDI-DI 10198956243712 Kit lot 519645 SAN26ADM40 UDI-DI 10198956269545 Kit lot 519840 SAN26ADM41 UDI-DI 10198956269804 Kit lot 519839 SAN26ADM42 UDI-DI 10198956289628 Kit lot 520070 SAN26ADM43 UDI-DI 10198956304529 Kit lot 520256 SAN26ADM44 UDI-DI 1019895630",
+          "recallNumber": "Z-0452-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets 20IN EXTENSION TBG PACK SAN76ETMDI",
+          "codes": "SAN76ETMDI UDI-DI 10195594230456 Kit lots 276274 378811",
+          "recallNumber": "Z-0456-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets MPT HSG IR PACK 41-6606D 41-6606E 41-6606G 41-6606H ULTRASOUND TRAY 41-8095B 41-8095C 41-8095D",
+          "codes": "41-6606D UDI-DI 10197106449301 Kit lots 413943 434835 505458 554305 41-6606E UDI-DI 10198956150164 Kit lot 579365 41-6606G UDI-DI 10198956178304 Kit lot 654119 41-6606H UDI-DI 10198956254107 Kit lot 657225 41-8095B UDI-DI 10195594705220 Kit lots 509564 510534 511507 511604 511858 511948 512047 513402 514008 514343 514863 515284 515450 515657 515895 516022 516648 517326 517438 517464 518601 519068 41-8095C UDI-DI 10198956315044 Kit lot 520383 41-8095D UDI-DI 10198956344327 Kit lot 20647",
+          "recallNumber": "Z-0463-2027"
+        },
+        {
+          "name": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets AMNIOCENTESIS TRAY 29-3485A CUSTOM AMNIOCENTESIS TRAY 29-6604A STND CAN OB/GYN AMNIOCENTESIS 07-5687A",
+          "codes": "29-3485A UDI-DI 10198956345973 Kit lots 730245 732267 757607 29-6604A UDI-DI 10888439858372 Kit lot 509436 07-5687A UDI-DI 10197106708217 Kit lot 424981",
+          "recallNumber": "Z-0462-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100050",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Vacuum mixing bowl for PMMA bone cement",
+      "brand": "Summit Medical Ltd.",
+      "description": "Vacuum mixing bowl for bone cement has scraper components that, due to a processing error, may lead finished device endotoxin levels to be out of specification.",
+      "reason": "Vacuum mixing bowl for bone cement has scraper components that, due to a processing error, may lead finished device endotoxin levels to be out of specification.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the state of IN.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI-DI: 15060238200070. Lots: 35080, 35081. Expiration: 06/09/2029",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Vacuum mixing bowl for PMMA bone cement",
+          "codes": "UDI-DI: 15060238200070. Lots: 35080, 35081. Expiration: 06/09/2029",
+          "recallNumber": "Z-0471-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100086",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers. 1. Azurion 3 M12, Model Numbers: 722063, 722221. 2. Azurion 3 M15, Model Numbers: 722064, 722222. 3. Azurion 5 M12, Model Number",
+      "brand": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+      "description": "When a power supply failure occurs during a start or restart, the Power Distribution Unit does not provide the required direct current power to essential system components. As a result, the system does not successfully complete the (re-)start, imaging functionality is unavailable, and the system remains unavailable for clinical use.",
+      "reason": "When a power supply failure occurs during a start or restart, the Power Distribution Unit does not provide the required direct current power to essential system components. As a result, the system does not successfully complete the (re-)start, imaging functionality is unavailable, and the system remains unavailable for clinical use.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the countries of Afghanistan, Albania, Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Bolivia, Brazil, Brunei Darussal, Bulgaria, Canada, Chile, China, Colombia, Costa Rica, Croatia, Cyprus, Czech Republic, Denmark, Ecuador, Egypt, Estonia, Finland, France, French Polynesia, Germany, Ghana, Greece, Hong Kong, Hungary, India, Indonesia, Iran, Iraq, Ireland, Israel, Italy, Japan, Jordan, Kazakhstan, Kenya, Korea, Republic of, Kosovo, Kuwait, Lao, Latvia, Lebanon, Lithuania, Malaysia, Mexico, Mongolia, Morocco, Myanmar, Nepal, Netherlands, New Zealand, Nicaragua, Nigeria, Norway, Oman, Pakistan, Palestine, Panama, Peru, Philippines, Poland, Portugal, Puerto Rico, Reunion, Romania, Russian Fed., Saudi Arabia, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Syria, Taiwan, Thailand, Tunisia, Turrkiye, Turkmenistan, Ukraine, United Kingdom, United Arab Emirates, Uzbekistan, Vietnam, Yemen.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "1. Azurion 3 M12, Model Number (UDI) Serial Numbers: 722063 ((01)00884838085275(21)122, (01)00884838085275(21)131, (01)00884838085275(21)132, (01)00884838085275(21)96, (01)00884838085275(21)108, (01)00884838085275(21)145, (01)00884838085275(21)146, (01)00884838085275(21)43, (01)00884838085275(21)149, (01)00884838085275(21)144, (01)00884838085275(21)120, (01)00884838085275(21)110, (01)00884838085275(21)97, (01)00884838085275(21)127, (01)00884838085275(21)101, (01)00884838085275(21)143, (01)00884838085275(21)116, (01)00884838085275(21)151, (01)00884838085275(21)141, (01)00884838085275(21)137, (01)00884838085275(21)150, (01)00884838085275(21)128, (01)00884838085275(21)105, (01)00884838085275(21",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers. 1. Azurion 3 M12, Model Numbers: 722063, 722221. 2. Azurion 3 M15, Model Numbers: 722064, 722222. 3. Azurion 5 M12, Model Number: 722227. 4. Azurion 5 M20, Model Number: 722228. 5. Azurion 7 B12, Model Numbers: 722067, 722225. 6. Azurion 7 B20, Model Numbers: 722068, 722226. 7. Azurion 7 M12, Model Numbers: 722078, 722223. 8. Azurion 7 M20, Model Numbers: 722079, 722224.",
+          "codes": "1. Azurion 3 M12, Model Number (UDI) Serial Numbers: 722063 ((01)00884838085275(21)122, (01)00884838085275(21)131, (01)00884838085275(21)132, (01)00884838085275(21)96, (01)00884838085275(21)108, (01)00884838085275(21)145, (01)00884838085275(21)146, (01)00884838085275(21)43, (01)00884838085275(21)149, (01)00884838085275(21)144, (01)00884838085275(21)120, (01)00884838085275(21)110, (01)00884838085275(21)97, (01)00884838085275(21)127, (01)00884838085275(21)101, (01)00884838085275(21)143, (01)00884838085275(21)116, (01)00884838085275(21)151, (01)00884838085275(21)141, (01)00884838085275(21)137, (01)00884838085275(21)150, (01)00884838085275(21)128, (01)00884838085275(21)105, (01)00884838085275(21",
+          "recallNumber": "Z-0482-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99980",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Roche cobas c 303 analytical unit, Material Number 09793194001, clinical chemistry analyzer",
+      "brand": "Roche Diagnostics Operations, Inc.",
+      "description": "Premature deterioration of the vacuum tubing in the cell rinse unit due to excess bending stress, which may cause pinholes, cracks or tubing rupture, and fluid to drop into random reaction cells without any system alarm, increasing the risk of erroneous patient and QC results.",
+      "reason": "Premature deterioration of the vacuum tubing in the cell rinse unit due to excess bending stress, which may cause pinholes, cracks or tubing rupture, and fluid to drop into random reaction cells without any system alarm, increasing the risk of erroneous patient and QC results.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution and territory of PR.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI/DI 07613336220153, All units up to and including SN (Serial Number) 7696-10",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Roche cobas c 303 analytical unit, Material Number 09793194001, clinical chemistry analyzer",
+          "codes": "UDI/DI 07613336220153, All units up to and including SN (Serial Number) 7696-10",
+          "recallNumber": "Z-0481-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100090",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "MicroScan LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR): Catalog Number C82964 LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR) Catalog C90384 LabPro V5.0 Maintenance Update 1 w/ Panel ",
+      "brand": "Beckman Coulter Inc.",
+      "description": "Software defects that may affect antimicrobial susceptibility testing.",
+      "reason": "Software defects that may affect antimicrobial susceptibility testing.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "International distribution in the countries of Argentina, Bahrain, Belgium, Botswana, Brazil, Chile, Colombia, Czechia, Ecuador, France, Germany, Ghana, Greece, Guadeloupe, Hong Kong, India, Italy, Jordan, Kazakhstan, Korea Republic of, Kuwait, Martinique, Morocco, Namibia, Paraguay, Peru, Philippines, Poland, Portugal, Romania, Russian Federation, Saudi Arabia, South Africa, Spain, Switzerland, Thailand, United Arab Emirates, United Kingdom of Great Britain and Northern Ireland, Uruguay, Vietnam.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Catalog Number C82964 LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR) Catalog C90384 LabPro V5.0 Maintenance Update 1 w/ Panel Update 09 (MR), Electronic",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "MicroScan LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR): Catalog Number C82964 LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR) Catalog C90384 LabPro V5.0 Maintenance Update 1 w/ Panel Update 09 (MR), Electronic",
+          "codes": "Catalog Number C82964 LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR) Catalog C90384 LabPro V5.0 Maintenance Update 1 w/ Panel Update 09 (MR), Electronic",
+          "recallNumber": "Z-0472-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99982",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Voalte Nurse Call, powered communication system used in healthcare facilities to transmit and receive patient calls, alerts, and related communications between patients and caregivers, Software Version 4.1.21x, 4.2.000, ",
+      "brand": "Baxter Healthcare Corporation",
+      "description": "A software defect could delay staff assistance or emergency response.",
+      "reason": "A software defect could delay staff assistance or emergency response.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of Florida, Indiana, Louisiana, Nebraska, Nevada, New Mexico, and New York.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI-DI software versions 4.1: 00887761979017 UDI-DI software versions 4.2: 00887761943131",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Voalte Nurse Call, powered communication system used in healthcare facilities to transmit and receive patient calls, alerts, and related communications between patients and caregivers, Software Version 4.1.21x, 4.2.000, and 4.2.10x",
+          "codes": "UDI-DI software versions 4.1: 00887761979017 UDI-DI software versions 4.2: 00887761943131",
+          "recallNumber": "Z-0446-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100131",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 795240, 795241, 795242, 795244, 795245, 795247, 795248, 795251, 795253, 795257, 795258, 795263.",
+      "brand": "Philips Ultrasound, LLC",
+      "description": "Diagnostic ultrasound systems have slide controls that adjust brightness range of gain compensation over a unique 2D image region, which may become unresponsive after multiple system start-ups/reboots. Rebooting systems may not recover TGC Slide Controls. The technical solution to correct affected systems was released on 15-Mar-2024.",
+      "reason": "Diagnostic ultrasound systems have slide controls that adjust brightness range of gain compensation over a unique 2D image region, which may become unresponsive after multiple system start-ups/reboots. Rebooting systems may not recover TGC Slide Controls. The technical solution to correct affected systems was released on 15-Mar-2024.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution including in the states and territory of NY, CT, FL, IL, AL, CA, VA, OH, MN, AZ, IN, KY, MI, WI, MA, MO, WV, NC, GA, DC, TX, TN, PA, MD, KS, MT, HI, NH, SC, AR, ME, NE, WA, NJ, RI, CO, OK, MS, UT, PR and the countries of India, France, China, Mexico, Australia, New Zealand, Japan, Thailand, Spain, South Korea, Switzerland, Taiwan, Poland, Indonesia, Iran, Singapore, Austria, Italy, Germany, Greece, Portugal, Canada, United Kingdom, Egypt, Iceland, South Africa, Romania, Czech Republic, Costa Rica, Brazil, Lebanon, Ireland, Malaysia, Sweden, Netherlands, Slovakia, Bangladesh.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI-DI: 00884838106703, 00884838106741, 00884838107441, 00884838107502, 00884838107519, 00884838107526, 00884838107533, 00884838107540, 00884838108271, 00884838108288, 00884838108301, 00884838108318, 00884838108332, 00884838108349, 00884838108370, 00884838108394, 00884838109995, 00884838110090, 00884838110755, 0088483811100, 00884838111059, 00884838111066, 00884838111097, 00884838112162, 00884838112179. See main system label - Systems manufactured between 2023-09-18 to 2023-11-08.",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 795240, 795241, 795242, 795244, 795245, 795247, 795248, 795251, 795253, 795257, 795258, 795263.",
+          "codes": "UDI-DI: 00884838106703, 00884838106741, 00884838107441, 00884838107502, 00884838107519, 00884838107526, 00884838107533, 00884838107540, 00884838108271, 00884838108288, 00884838108301, 00884838108318, 00884838108332, 00884838108349, 00884838108370, 00884838108394, 00884838109995, 00884838110090, 00884838110755, 0088483811100, 00884838111059, 00884838111066, 00884838111097, 00884838112162, 00884838112179. See main system label - Systems manufactured between 2023-09-18 to 2023-11-08.",
+          "recallNumber": "Z-0473-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100093",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "RAYSEARCH LABORATORIES AB: 9 recalled products",
+      "brand": "RAYSEARCH LABORATORIES AB",
+      "description": "Potential for dose deformation after using a deformable registration that expands outwards near the boundary of the original dose grid, possibly causing the clinically relevant dose to be lost.",
+      "reason": "Potential for dose deformation after using a deformable registration that expands outwards near the boundary of the original dose grid, possibly causing the clinically relevant dose to be lost.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "RayStation 10B. Model/Build Number: 10.1.0.613 Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Number: 10.1.0.613. UDI: 0735000201031020201216. GTIN: 07350002010310. Serial Numbers: 10.1.0.613. Software Revision: RayStation 10B. Expiration Date: 2025-12-23. No products are currently placed on the US market",
+          "recallNumber": "Z-0486-2027"
+        },
+        {
+          "name": "RayStation Systems: RayStation 11A, RayStation 11A SP1, RayStation 11A SP2. Model/Build Numbers: 11.0.0.951, 11.0.1.29, 11.0.3.116 Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Numbers: 11.0.0.951, 11.0.1.29, 11.0.3.116. UDI: 0735000201038920210518, 0735000201043320210610, 0735000201044020210916. GTIN: 07350002010389, 07350002010433, 07350002010440. Serial Numbers: 11.0.0.951, 11.0.1.29, 11.0.3.116. Software Revision: RayStation 11A, RayStation 11A SP1, RayStation 11A SP2. Expiration Date: 2026-05-25, 2026-06-17, 2026-10-14.",
+          "recallNumber": "Z-0487-2027"
+        },
+        {
+          "name": "RayStation Systems: RayStation 12A, RayStation 12A SP1. Model/Build Numbers: 13.0.0.1547, 13.1.0.144. Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Numbers: 13.0.0.1547, 13.1.0.144. UDI: 0735000201054920220616, 0735000201067920221007. GTIN: 07350002010549, 07350002010679. Serial Numbers: 13.0.0.1547, 13.1.0.144. Software Revision: RayStation 12A, RayStation 12A SP1. Expiration Date: 2027-06-29, 2027-10-24.",
+          "recallNumber": "Z-0489-2027"
+        },
+        {
+          "name": "RayStation Systems: RayStation 7, RayStation 8A, RayStation 8A SP1, RayStation 8B SP1, RayStation 8B SP2, RayStation 9A. Model/Build Numbers: 7.0.0.19, 8.0.0.61, 8.0.1.10, 8.1.1.8, 8.1.2.5, 9.0.0.113. Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Numbers: 7.0.0.19, 8.0.0.61, 8.0.1.10, 8.1.1.8, 8.1.2.5, 9.0.0.113. UDI: 0735000201006820171130, 0735000201011220180608, 0735000201013620180918, 0735000201020420190214, 0735000201023520190524, 0735000201017420190612 GTIN: 07350002010068, 07350002010112, 07350002010136, 07350002010204, 07350002010235, 07350002010174. Serial Numbers: 7.0.0.19, 8.0.0.61, 8.0.1.10, 8.1.1.8, 8.1.2.5, 9.0.0.113. Software Revision: RayStation 7, RayStation 8A, RayStation 8A SP1, RayStation 8B SP1, RayStation 8B SP2, RayStation 9A. Expiration Date: 2022-12-08, 2023-06-20, 2023-10-04, 2024-02-18, 2023-06-05, 2023-06-25",
+          "recallNumber": "Z-0484-2027"
+        },
+        {
+          "name": "RayStation Systems: RayStation 6.1.1, RayStation 6 SP2. Model/Build Numbers: 6.1.1.2, 6.2.0.7. Software Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Numbers: 6.1.1.2, 6.2.0.7. UDI: 0735000201008220170529, 0735000201007520170630. GTIN: 07350002010082, 07350002010075. Serial Numbers: 6.1.1.2, 6.2.0.7. Software Revision: RayStation 6.1.1, RayStation 6 SP2. Expiration Date: 2022-06-01, 2022-06-30.",
+          "recallNumber": "Z-0483-2027"
+        },
+        {
+          "name": "RayStation 2024A SP3. Model/Build Number: 15.1.3.10. Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Number: 15.1.3.10. UDI: 0735000201088420250129. GTIN: 07350002010884. Serial Numbers: 15.1.3.10. Software Revision: RayStation 2024A SP3. Expiration Date: 2030-02-21.",
+          "recallNumber": "Z-0491-2027"
+        },
+        {
+          "name": "RayStation Systems: RayStation 9B SP1, RayStation 10A SP1. Model/Build Numbers: 9.2.0.483, 10.0.1.52. Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Numbers: 9.2.0.483, 10.0.1.52. UDI: 0735000201029720200310, 0735000201036520200526. GTIN: 07350002010297, 07350002010365. Serial Numbers: 9.2.0.483, 10.0.1.52. Software Revision: RayStation 9B SP1, RayStation 10A SP1. Expiration Date: 2025-03-31, 2025-11-11.",
+          "recallNumber": "Z-0485-2027"
+        },
+        {
+          "name": "RayStation Systems: RayStation 11B, RayStation 11B SP2, RayStation 11B SP3, RayStation 11B SP1, RayStation 11B SPT1. Model/Build Numbers: 12.0.0.932, 12.0.3.68, 12.0.4.12, 12.1.0.1221, 12.3.0.119. Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Numbers: 12.0.0.932, 12.0.3.68, 12.0.4.12, 12.1.0.1221, 12.3.0.119. UDI: 0735000201042620211208, 0735000201050120220422, 0735000201060020220620, 07350002010495, 0735000201057020221222. GTIN: 07350002010426, 07350002010501, 07350002010600, 07350002010495, 0735000201057. Serial Numbers: 12.0.0.932, 12.0.3.68, 12.0.4.12, 12.1.0.1221, 12.3.0.119. Software Revision: RayStation 11B, RayStation 11B SP2, RayStation 11B SP3, RayStation 11B SP1, RayStation 11B SPT1. Expiration Date: 2026-12-16, 2027-04-27, 2027-06-23, 2027-03-18, 2028-03-20.",
+          "recallNumber": "Z-0488-2027"
+        },
+        {
+          "name": "RayStation 2023B. Model/Build Number: 14.0.0.3338. Radiation Therapy Treatment Planning System",
+          "codes": "Model/Build Number: 14.0.0.3338. UDI: 0735000201055620230630. GTIN: 07350002010556. Serial Numbers: 14.0.0.3338. Software Revision: RayStation 2023B. Expiration Date: 2028-07-07.",
+          "recallNumber": "Z-0490-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100069",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Sryker EVOLVE TRIAD Drill Guide REf: 49510109 Rxonly",
+      "brand": "Wright Medical Technology, Inc.",
+      "description": "The drill guide was not manufactured to specification, which may result in the drill guide fracturing under less force than intended during use.",
+      "reason": "The drill guide was not manufactured to specification, which may result in the drill guide fracturing under less force than intended during use.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of AZ, CA, CA, CO, CT, FL, IA, IL, ID, IN, KS, LA, MA, MI, MN, MO, MT, NC, NH, NJ, NM, NV, NY, OH, OK, OR, PA, TX, UT, VA, WA, WI.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI: 00889797016858/ Lot: 2567314 and 3350650",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Sryker EVOLVE TRIAD Drill Guide REf: 49510109 Rxonly",
+          "codes": "UDI: 00889797016858/ Lot: 2567314 and 3350650",
+          "recallNumber": "Z-0447-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99973",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Generic Name: Halyard Generic Name: Laparoscopy Comprehensive Pack II Model/Catalog Number: 49332 Software Version: N/A Product Description: Laparoscopy Comprehensive Pack II Component: Not a component",
+      "brand": "O&M HALYARD INC",
+      "description": "Inconsistent latex free labeling. The laparoscopy comprehensive pack contains a component that contains \"Nature Rubber Latex\", but product labeling indicates \"Not made with natural rubber latex\".",
+      "reason": "Inconsistent latex free labeling. The laparoscopy comprehensive pack contains a component that contains \"Nature Rubber Latex\", but product labeling indicates \"Not made with natural rubber latex\".",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution in the states of CA and MI.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot Code: Model No.#49332; UDI-DI: 10680651493320 (units); 30680651493324 (case) Lot #1: GL25271CXA ; Exp Date: 2029/03/30 Lot #2: GL25296CXA ; Exp Date: 2029/03/30 Lot #3: GL26076CXA ; Exp Date: 2029/05/31",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: Halyard Generic Name: Laparoscopy Comprehensive Pack II Model/Catalog Number: 49332 Software Version: N/A Product Description: Laparoscopy Comprehensive Pack II Component: Not a component",
+          "codes": "Lot Code: Model No.#49332; UDI-DI: 10680651493320 (units); 30680651493324 (case) Lot #1: GL25271CXA ; Exp Date: 2029/03/30 Lot #2: GL25296CXA ; Exp Date: 2029/03/30 Lot #3: GL26076CXA ; Exp Date: 2029/05/31",
+          "recallNumber": "Z-0467-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99987",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "V8 Serum Protein SPE Kit, Cat. No.: 1805, containing V8 SPE Diluent, Product No.: 552512",
+      "brand": "Helena Laboratories, Corp.",
+      "description": "Serum protein kit has a diluent that may produce a decrease in the albumin fraction with a corresponding increase in the beta and gamma globulin fractions. Quality control may fail, with no results reported and repeat sample needed. An incorrect report could lead to unnecessary clinical workup or could mask a mild true elevation in albumin.",
+      "reason": "Serum protein kit has a diluent that may produce a decrease in the albumin fraction with a corresponding increase in the beta and gamma globulin fractions. Quality control may fail, with no results reported and repeat sample needed. An incorrect report could lead to unnecessary clinical workup or could mask a mild true elevation in albumin.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution in the states of MI, CA, TN, MS, MO, TX, IN, FL and the countries of PRY, CAN, ISR, PHL, TTO.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Catalog No. 1805, Kit Lot 4-26-1805, expiration date 2028-05-31, UDI-DI: M52518050. Affected component Product No. 552512, Lot 3-26-552512",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "V8 Serum Protein SPE Kit, Cat. No.: 1805, containing V8 SPE Diluent, Product No.: 552512",
+          "codes": "Catalog No. 1805, Kit Lot 4-26-1805, expiration date 2028-05-31, UDI-DI: M52518050. Affected component Product No. 552512, Lot 3-26-552512",
+          "recallNumber": "Z-0469-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99752",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "LIFEPAK 35 REF (Catalog Number/GTIN Part/GTIN): U.S. 70335-000035 V35-2-000005 00883873766279 700335-000038 V35-7-000009 00883873765661 70335-000039 V35-7-000009 00883873765661 70335-000040 V35-7-000010 00883873765630 70",
+      "brand": "Physio-Control, Inc.",
+      "description": "Monitor/defibrillator may not display warning message as intended, which could result in users not receiving the expected visual notifications, which could delay treatment.",
+      "reason": "Monitor/defibrillator may not display warning message as intended, which could result in users not receiving the expected visual notifications, which could delay treatment.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - U.S. Nationwide distribution including in the state and territory of AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, GU, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV and WY. The countries of Australia, Canada, Netherlands.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Catalog Number/GTIN Part/GTIN): U.S. 70335-000035 V35-2-000005 00883873766279 Serial Numbers: 51001020 51043472 51148980 51629206 51660422 51691615 51691663 51691701 51693147 55006743 55009213 55009926 55240075 55273480 55322721 55322729 55331356 55348116 55348136 55356243 55356245 55356246 55356260 70335-000038 V35-7-000009 00883873765661 Serial Numbers: 51708323 51709320 51713971 51715060 51724888 55009927 55356261 55360964 55360965 55360966 55360967 70335-000039 V35-7-000009 00883873765661 Serial Numbers: 55004093 55004094 55004095 55004097 55004098 55004099 55004101 55004102 55004104 55004107 55004109 55004110 55006027 55006741 55006746 55006747 55007691 55007693 55007694 55007695 550077",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "LIFEPAK 35 REF (Catalog Number/GTIN Part/GTIN): U.S. 70335-000035 V35-2-000005 00883873766279 700335-000038 V35-7-000009 00883873765661 70335-000039 V35-7-000009 00883873765661 70335-000040 V35-7-000010 00883873765630 70335-000042 V35-7-000011 00883873765609 70335-000043 V35-7-000012 00883873765586 70335-000044 V35-7-000013 00883873765456 70335-000046 V35-7-000014 00883873765425 70335-000224 V35-7-000036 00883873031919 70335-000229 V35-7-000040 00883873032008 99335-000013 V35-7-000007 00883873772652 99335-000028 V35-7-000008 00883873766255 99335-000029 V35-7-000009 00883873765661 99335-000030 V35-7-000010 00883873765630 99335-000031 V35-7-000011 00883873765609 99335-000032 V35-7-000012 00883873765586 99335-000033 V35-7-000013 00883873765456 99335-000034 V35-7-000014 00883873765425 99335-000036 V35-7-000012 00883873765586 99335-000139 V35-7-000036 00883873031919 99335-000141 V35-7-000011 00883873765609 99335-000142 V35-7-000039 00883873031988 99335-000143 V35-7-000040 00883873032008 O.U.S. 70335-000016 V35-5-000012 00883873767849 70335-000017 V35-5-000013 00883873767825 70335-000018 V35-5-000014 00883873767801 70335-000034 V35-5-000010 00883873767894 70335-000048 V35-5-000024 00883873765036 70335-000081 V35-5-000045 00883873764497 70335-000084 V35-5-000048 00883873764435 70335-000088 V35-5-000045 00883873764497 70335-000101 V35-5-000056 00883873764237 70335-000107 V35-5-000063 00883873764053 70335-000115 V35-5-000067 00883873763926 70335-000162 V35-5-000099 00883873763131 70335-000180 V35-7-000016 00883873762134 70335-000181 V35-7-000017 00883873762110 70335-000183 V35-7-000019 00883873762073 70335-000184 V35-7-000020 00883873762059 70335-000185 V35-7-000021 00883873762035 99335-000014 V35-5-000010 00883873767894 99335-000016 V35-5-000012 00883873767849 99335-000017 V35-5-000013 00883873767825 99335-000018 V35-5-000014 00883873767801 99335-000026 V35-5-000022 00883873767603 99335-000035 V35-7-000015 00883873765302 99335-000036 V35-5-000024 00883873765036 99335-000037 V35-5-000025 00883873765012 99335-000040 V35-5-000028 00883873764954 99335-000042 V35-5-000030 00883873764916 99335-000044 V35-5-000032 00883873764831 99335-000047 V35-5-000035 00883873764770 99335-000054 V35-5-000042 00883873764596 99335-000057 V35-5-000045 00883873764497 99335-000058 V35-5-000046 00883873764473 99335-000059 V35-5-000047 00883873764459 99335-000060 V35-5-000048 00883873764435 99335-000061 V35-5-000049 00883873764411 99335-000064 V35-5-000052 00883873764312 99335-000065 V35-5-000053 00883873764299 99335-000066 V35-5-000054 00883873764275 99335-000067 V35-5-000055 00883873764251 99335-000068 V35-5-000056 00883873764237 99335-000070 V35-5-000058 00883873764190 99335-000071 V35-5-000059 00883873764138 99335-000072 V35-5-000060 00883873764114 99335-000075 V35-5-000063 00883873764053 99335-000077 V35-5-000065 00883873764015 99335-000078 V35-5-000066 00883873763940 99335-000079 V35-5-000067 00883873763926 99335-000081 V35-5-000069 00883873763889 99335-000082 V35-5-000070 00883873763865 99335-000089 V35-5-000077 00883873763681 99335-000093 V35-5-000081 00883873763568 99335-000095 V35-5-000083 00883873763520 99335-000096 V35-5-000084 00883873763506 99335-000100 V35-5-000088 00883873763384 99335-000103 V35-5-000091 00883873763322 99335-000111 V35-5-000099 00883873763131 99335-000118 V35-5-000106 00883873762950 99335-000121 V35-7-000016 00883873762134 99335-000122 V35-7-000017 00883873762110 99335-000123 V35-7-000018 00883873762097 99335-000124 V35-7-000019 00883873762073 99335-000126 V35-7-000021 00883873762035 The LIFEPAK 35 (LP35) monitor/defibrillator is a portable multifunction device that is intended to provide defibrillation therapy, synchronized cardioversion, non-invasive pacing, and monitoring functions.",
+          "codes": "Catalog Number/GTIN Part/GTIN): U.S. 70335-000035 V35-2-000005 00883873766279 Serial Numbers: 51001020 51043472 51148980 51629206 51660422 51691615 51691663 51691701 51693147 55006743 55009213 55009926 55240075 55273480 55322721 55322729 55331356 55348116 55348136 55356243 55356245 55356246 55356260 70335-000038 V35-7-000009 00883873765661 Serial Numbers: 51708323 51709320 51713971 51715060 51724888 55009927 55356261 55360964 55360965 55360966 55360967 70335-000039 V35-7-000009 00883873765661 Serial Numbers: 55004093 55004094 55004095 55004097 55004098 55004099 55004101 55004102 55004104 55004107 55004109 55004110 55006027 55006741 55006746 55006747 55007691 55007693 55007694 55007695 550077",
+          "recallNumber": "Z-0468-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100148",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Hemodialysis Bloodlines STREAMLINE BLOODLINE SET FOR DIALOG+. Material Number: SL-2010M2096. STREAMLINE BLOODLINE SET FOR DIALOG",
+      "brand": "B Braun Medical Inc",
+      "description": "Potential inadequate bonding of the arterial tubing connection to the dialyzer connector may result in detachment, separation, or leaking of the arterial tubing during priming or dialysis treatment.",
+      "reason": "Potential inadequate bonding of the arterial tubing connection to the dialyzer connector may result in detachment, separation, or leaking of the arterial tubing during priming or dialysis treatment.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide distribution in the US.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Material Number: SL-2010M2096; UDI-DI Primary: 04046964367786; UDI-DI Unit: 04046964367779; Lot Number (Expiration date): A2600099 (07JAN2029), A2600128 (Exp 07JAN2029), A2600136 (07FEB2029).",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Hemodialysis Bloodlines STREAMLINE BLOODLINE SET FOR DIALOG+. Material Number: SL-2010M2096. STREAMLINE BLOODLINE SET FOR DIALOG",
+          "codes": "Material Number: SL-2010M2096; UDI-DI Primary: 04046964367786; UDI-DI Unit: 04046964367779; Lot Number (Expiration date): A2600099 (07JAN2029), A2600128 (Exp 07JAN2029), A2600136 (07FEB2029).",
+          "recallNumber": "Z-0313-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100039",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Philips EPIQ Elite Diagnostic Ultrasound System, Model: 795125",
+      "brand": "Philips Ultrasound, LLC",
+      "description": "Due to software issue with ultrasound system, doppler sample is displayed shallower than its actual measurement location, potentially causing inaccurate blood flow velocity measurements and misdiagnosis.",
+      "reason": "Due to software issue with ultrasound system, doppler sample is displayed shallower than its actual measurement location, potentially causing inaccurate blood flow velocity measurements and misdiagnosis.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "International distribution to the country of Switzerland.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "All Philips EPIQ Elite Ultrasound Systems running software version 14.0, UDI-DI: 00884838114234",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Philips EPIQ Elite Diagnostic Ultrasound System, Model: 795125",
+          "codes": "All Philips EPIQ Elite Ultrasound Systems running software version 14.0, UDI-DI: 00884838114234",
+          "recallNumber": "Z-0470-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99911",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "SIGNA Artist SIGNA Artist Evo",
+      "brand": "GE Healthcare LLC",
+      "description": "Due to an exposed sharp edge inside electronic cabinet that could damage power cables which could potentially pose an electrical fault such as an arc flash",
+      "reason": "Due to an exposed sharp edge inside electronic cabinet that could damage power cables which could potentially pose an electrical fault such as an arc flash",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - U.S. Nationwide distribution including in the states of AK, AL, AR, AZ, CA, CO, CT, DE, FL, GA, IA, ID, IL, IN, KS, KY, LA, MA, MD, MI, MN, MO, MT, NC, ND, NE, NJ, NM, NY, OH, OK, OR, PA, SC, SD, TN, TX, UT, VA, VT, WA, WI and the countries of Austria, Belgium, Brazil, Canada, Chile, Costa Rica, Czech Republic, Denmark, Estonia, Fiji, Germany, Greece, Italy Japan, Mexico, New Zealand, Panama, Peru, Poland, Serbia, Spain, Taiwan, United Kingdom and Vietnam.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "SIGMA Artist Product - 1.5T SIGNA ARTIST EVO UPGRADE Serial Number / System ID / UDI code: IPGEV2400140SC 630833MRI (01)00195278117021(11)241000(21)IPGEV2400140SC IPGEV2300012SC 937641MR (01)00195278117021(11)230300(21)IPGEV2300012SC IPGEV2300013SC HPAD01MR01 (01)00195278117021(11)230300(21)IPEV2300013SC IPGEV2400170SC MR00290 (01)00195278117021(11)241200(21)IPGEV2400170SC Product - 1.5T SIGNA ARTIST FLO IPM Serial Number / System ID / UDI code: IPGAR2500009SC 13829180 (01)00195278117021(11)250300(21)IPGAR2500009SC IPGEV2400101SC 019022MR01 (01)00195278117021(11)240700(21)IPGEV2400101SC IPGEV2400098SC 019022MR07 (01)00195278117021(11)240700(21)IPGEV2400098SC PGRART2500008 0853270243 (01)0019",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "SIGNA Artist SIGNA Artist Evo",
+          "codes": "SIGMA Artist Product - 1.5T SIGNA ARTIST EVO UPGRADE Serial Number / System ID / UDI code: IPGEV2400140SC 630833MRI (01)00195278117021(11)241000(21)IPGEV2400140SC IPGEV2300012SC 937641MR (01)00195278117021(11)230300(21)IPGEV2300012SC IPGEV2300013SC HPAD01MR01 (01)00195278117021(11)230300(21)IPEV2300013SC IPGEV2400170SC MR00290 (01)00195278117021(11)241200(21)IPGEV2400170SC Product - 1.5T SIGNA ARTIST FLO IPM Serial Number / System ID / UDI code: IPGAR2500009SC 13829180 (01)00195278117021(11)250300(21)IPGAR2500009SC IPGEV2400101SC 019022MR01 (01)00195278117021(11)240700(21)IPGEV2400101SC IPGEV2400098SC 019022MR07 (01)00195278117021(11)240700(21)IPGEV2400098SC PGRART2500008 0853270243 (01)0019",
+          "recallNumber": "Z-0448-2027"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11078",
+      "section": "products",
+      "category": "Furniture & home",
+      "title": "HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "brand": "Foshan Yuekangkanghu Equipment Co., Ltd., of China",
+      "description": "This recall involves HOMEAL-branded adult portable bed rails. The gray or black steel bed rails measure about 40 inches tall by 12 inches wide and have rounded gray foam rubber handle grips and a black fabric pouch. “Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the bed rail’s fabric pouch.",
+      "reason": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation.",
+      "action": "Consumers should stop using the bed rails immediately and contact HOMEAL US for a full refund. Consumers will be asked to cut the black storage bag and straps and to cut the foam padding on the bed rails, write “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to Homealrecall@outlook.com. Consumers should then dispose of the recalled product.",
+      "date": "2026-11-25",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from December 2025 through October 2026 for about $48.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "products": [
+        {
+          "name": "HOMEAL Adult Portable Bed Rails",
+          "codes": "",
+          "recallNumber": "27104"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11075",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+      "brand": "Shenzhen Yale Innovation Technology Co., Ltd., doing business as YALE-Direct, of China",
+      "description": "This recall involves Yatorp Youth All-Terrain Vehicles (ATVs), models MXMOTO MX49-A2 and MXRACING MX49-A1. The youth ATVs come in red and blue colors and have either “MXMOTO” and “MX49” or “MXRACING” and “MX49-A1” decals on the ATV’s main body. The ATVs have an identification plate with the model numbers “MX49-A2” or “MX49-A1” under the front fender attached to the frame. The recalled ATVs were sold with safety gear including chest protector, elbow pads, and knee pads.",
+      "reason": "The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension and maximum speed requirements for ATVs intended for children ages six and older, posing a high-speed crash hazard. Additionally, the youth ATVs are missing safety reflectors, reducing visibility of the youth ATVs to other vehicles, posing a deadly crash hazard. The youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, including free rider training, dissemination of safety information, age recommendations and other safety measures.",
+      "action": "Consumers should stop using the recalled youth ATVs immediately and contact YALE-Direct for a full refund. Consumers will be asked to go to https://wqqkqa-dk.myshopify.com/pages/cpsc-recall or contact yaletech2021@outlook.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up from consumers’ homes and transportation to a designated destruction facility.",
+      "date": "2026-11-25",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from March 2026 through July 2026 for about $611.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+      "products": [
+        {
+          "name": "YATORP MXMOTO and MXRACING Youth All-Terrain Vehicles (ATVs)",
+          "codes": "",
+          "recallNumber": "27101"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11076",
+      "section": "products",
+      "category": "Furniture & home",
+      "title": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "brand": "",
+      "description": "This recall involves Easymake-branded adult portable bed rails, Model HC030-3. The recalled bed rails have a white frame with gray foam rubber grips or black foam rubber grips. The bed rails measure about 31.31 inches wide and 39.37 inches high. “Brand: easymake” and “Model: HC030-3” are printed on the packaging and on a white label on the bottom rail of the product.",
+      "reason": "The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels.",
+      "action": "Consumers should stop using the recalled adult portable bed rails immediately and contact YiHe-US for a full refund. Consumers will be asked to cut the black safety strap in half, write “RECALLED” on the upper portion of the bed rail with a permanent marker and email a photo of the marked bed rail to FWproductrecall@163.com. Consumers should then dispose of the destroyed product.",
+      "date": "2026-11-25",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Amazon.com from March 2026 through July 2026 for about $60. Yihebaozhuangsheji(shenzhen)youxiangongsi (Shenzhen Yi He Packaging Design Co., Ltd.) dba YiHe-US, of China",
+      "retailers": [
+        "Amazon",
+        "H-E-B"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "products": [
+        {
+          "name": "Easymake Adult Portable Bed Rails",
+          "codes": "",
+          "recallNumber": "27106"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11077",
+      "section": "products",
+      "category": "Sports & outdoors",
+      "title": "YY Vertical Recalls VerticalBase Hangboard Doorway Mount Holders Due to Risk of Serious Injury or Death from Fall Hazard",
+      "brand": "YY Vertical, of Saint Vincent de Mercuze, France",
+      "description": "This recall involves the VerticalBase doorframe mounted support system designed to hold a climbing training hangboard for hanging exercises. The system includes safety clamps and the hangboard is sold separately. The products were sold as ASIN B0FNS2SNSX and EAN 3760305272935 which are printed on the side of the product packaging.",
+      "reason": "The expansion system can lose pressure over time, causing the recalled doorframe mount to detach during use, posing a risk of serious injury or death from a fall hazard.",
+      "action": "Consumers should stop using the recalled doorframe mount immediately and contact YY Vertical for free repair kit, including shipping at no cost to the consumer. The repair kit consists of replacement safety clamps, with availability beginning in late January 2027. If the replacement safety clamps are not suitable for a consumer’s installation, the consumer will receive a full refund. Consumers should email yyvertical.mkp@gmail.com and provide their name, full mailing address, telephone number, Amazon order number (if available), installation details including the doorframe trim thickness and width or the hallway width and a photo of the installed product. A receipt is not required to participate in the recall.",
+      "date": "2026-11-25",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from November 2025 through October 2026 for about $300.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "products": [
+        {
+          "name": "YY Vertical VerticalBase Hangboard Doorway Mount Holders",
+          "codes": "",
+          "recallNumber": "27105"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11074",
+      "section": "products",
+      "category": "Pet products",
+      "title": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to Risk of Serious Injury or Death from Failure to Alert Consumers to Hazardous Levels of Gas and CO",
+      "brand": "",
+      "description": "This recall involves the Steadfast Haven CO and natural gas detectors models KH158 and GC03. The detectors are 4-in-1 plug in CO and natural gas detectors. The KH158 model is rounded at the top and bottom and has a matte gray or a white plastic housing with a glossy black digital display in front. The Steadfast logo is printed on the front of units with gray housing. The GC03 model is rectangular, with a black housing and a glossy black digital display in front. The model number is located on the white label on the back (plug side).",
+      "reason": "The detectors can fail to alert consumers to the presence of hazardous levels of CO posing a risk of serious injury or death.",
+      "action": "Consumers should contact Zenara immediately for a free replacement and continue to use the recalled detectors until they install the replacement. Consumers will be asked to register at www.truststeadfast.com/pages/recall, write in permanent marker the word “RECALLED” and their initials on the product and upload a photograph of the marked product to the registration page. Once registration is confirmed, consumers should dispose of the product in their household trash.",
+      "date": "2026-11-25",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: truststeadfast.com from February 2026 through September 2026 for between $48 and $70. Zenara Commerce LLC, of Sheridan, Wyoming",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
+      "products": [
+        {
+          "name": "4-in-1 Plug in Steadfast Haven CO and natural gas detectors",
+          "codes": "",
+          "recallNumber": "27109"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11079",
+      "section": "products",
+      "category": "Sports & outdoors",
+      "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+      "brand": "Zero Motorcycles, Inc., of Scotts Valley, California",
+      "description": "This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. “Zero” and the model are printed on the motorcycles’ frame.",
+      "reason": "The recalled motorcycles’ cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard.",
+      "action": "Consumers should stop using the motorcycles, also known as dirt bikes, immediately and contact an authorized Zero Motorcycles dealer to schedule a free repair. A qualified technician will install updated cruise control operating firmware.",
+      "date": "2026-11-25",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold At: Zero Motorcycles dealers nationwide and online at zeromotorcycles.com from April 2025 through October 2026 for between $4,400 and $6,000.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+      "products": [
+        {
+          "name": "Zero XB and XE Electric Off-Road Motorcycles",
+          "codes": "",
+          "recallNumber": "27107"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100345",
+      "section": "food",
+      "category": "Human food",
+      "title": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+      "brand": "Shanghai Sanniu Food Co., Ltd",
+      "description": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
+      "reason": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Not Yet Classified",
+      "severity": 2,
+      "states": [
+        "CA",
+        "IL",
+        "MA",
+        "NY"
+      ],
+      "distribution": "Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York.",
+      "retailers": [],
+      "allergens": [
+        "milk",
+        "shellfish"
+      ],
+      "codes": "Best by date: MAR/26/2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+          "codes": "Best by date: MAR/26/2027",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-99984",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991",
+      "brand": "LEESAR, INC",
+      "description": "Lack of Assurance of Steriliry: FDA inspection",
+      "reason": "Lack of Assurance of Steriliry: FDA inspection",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Not Yet Classified",
+      "severity": 2,
+      "states": [
+        "FL"
+      ],
+      "distribution": "Distributed in Florida",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: SUCCI12020260727, BUD 10/25/2026; SUCC12020260729, BUD 10/27/2026; SUCC12020260730, BUD 10/28/2026.",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991",
+          "codes": "Lot #: SUCCI12020260727, BUD 10/25/2026; SUCC12020260729, BUD 10/27/2026; SUCC12020260730, BUD 10/28/2026.",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11073",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans",
+      "brand": "",
+      "description": "This recall includes Justforjoyful Refrigerator Magnets with 24 pieces, model JJ0212. The rubber magnets are available in various colors and depict farm animals, farm-related figures and farm children. The model number JJ0212 is printed on the outer polybag packaging. Each magnet features a fully magnetic backing.",
+      "reason": "The refrigerator magnets contain levels of lead that exceed the federal lead content ban and levels of phthalates that exceed the federal phthalates ban. Lead and phthalates are toxic if ingested by young children and can cause adverse health issues.",
+      "action": "Consumers should stop using the recalled Refrigerator Magnets immediately and contact Justforjoyful for refund. Consumers will be asked to send photos of the refrigerator magnets in a sealed bag marked “RECALLED” to JustforJoyful@outlook.com and then dispose of the magnets in accordance with their local waste disposal requirements.",
+      "date": "2026-11-25",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from September 2024 through July 2025 for about $17. Shenzhen Jijia Trading Co., Ltd., dba Justforjoyful, of China",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans",
+      "products": [
+        {
+          "name": "Justforjoyful Farm Animals Refrigerator Magnets",
+          "codes": "",
+          "recallNumber": "27103"
+        }
+      ]
+    },
     {
       "id": "cpsc-11068",
       "section": "products",
@@ -579,7 +2045,7 @@
       "reason": "Potential E. coli and Salmonella contamination",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-11-18",
-      "status": "Completed",
+      "status": "Terminated",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -2078,42 +3544,6 @@
       ]
     },
     {
-      "id": "fda-food-99839",
-      "section": "food",
-      "category": "Human food",
-      "title": "Branch Manager, Dietary Supplement for Men 18+, packaged in single capsule blister card, 24 individual blister cards per retail box; UPC 672713228585. Labeled serving size: one capsule; proprietary blend 1600 mg; directi",
-      "brand": "SUPPLX.com",
-      "description": "FDA laboratory analysis confirmed that the product contains yohimbine that is not declared on the product labels.",
-      "reason": "FDA laboratory analysis confirmed that the product contains yohimbine that is not declared on the product labels.",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-11-18",
-      "status": "Ongoing",
-      "classification": "Not Yet Classified",
-      "severity": 2,
-      "states": [
-        "FL",
-        "GA",
-        "NY",
-        "TN",
-        "TX",
-        "VA",
-        "WI"
-      ],
-      "distribution": "The products were sold to 9 consignees by internet sales through SUPPLX.com to Florida, Georgia, New York, Tennessee, Texas, Virginia, and Wisconsin. No wholesale, distributor, or retail-store distribution occurred during the recall period.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "All lots and expiration or best-by dates distributed from September 16, 2023, through June 11, 2026, which includes: Lot 11031152, BEST BY DEC 2025",
-      "source": "FDA Food Enforcement Report",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
-      "products": [
-        {
-          "name": "Branch Manager, Dietary Supplement for Men 18+, packaged in single capsule blister card, 24 individual blister cards per retail box; UPC 672713228585. Labeled serving size: one capsule; proprietary blend 1600 mg; directions state one capsule 20 minutes before sexual activity",
-          "codes": "All lots and expiration or best-by dates distributed from September 16, 2023, through June 11, 2026, which includes: Lot 11031152, BEST BY DEC 2025",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
       "id": "cpsc-11063",
       "section": "products",
       "category": "Appliances & electronics",
@@ -2522,6 +3952,38 @@
           "name": "Gelatelli NATURALLY FLAVORED COFFEE & VANILLA GELATO WITH COFFEE SAUCE & COOKIE PIECES 16FL OZ (1PT) 475 mL UPC 4 056489 722458 DISTRIBUTED BY: LIDL US, LLC, ARLINGTON, VA 22202 PRODUCT OF ITALY",
           "codes": "LOT: 085261 BEST BY: MAR/26/2028",
           "recallNumber": "H-0193-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100230",
+      "section": "food",
+      "category": "Human food",
+      "title": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
+      "brand": "Slate Craft Goods, Inc.",
+      "description": "Inaccurate Nutrition Facts label declaration on the outer shrink wrap of the case.",
+      "reason": "Inaccurate Nutrition Facts label declaration on the outer shrink wrap of the case.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-11",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "FL",
+        "MA",
+        "NJ"
+      ],
+      "distribution": "MA, NJ, FL with further downstream distribution to other states",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot: 11182721KG: best by Nov 18, 2027; 12082767KM: best by Dec 8, 2027; 12092767KM: best by Dec 9, 2027; 12102721KM: best by Dec 10, 2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
+          "codes": "Lot: 11182721KG: best by Nov 18, 2027; 12082767KM: best by Dec 8, 2027; 12092767KM: best by Dec 9, 2027; 12102721KM: best by Dec 10, 2027",
+          "recallNumber": "H-0234-2027"
         }
       ]
     },
@@ -4157,36 +5619,6 @@
           "name": "Hemochron Jr., Whole Blood Microcoagulation System, Activated Partial Thromboplastin Time (APTT) Test Cuvette, REF: J103",
           "codes": "UDI-DI: 10711234103012, Lot(Expiration): B6JCA005(02/28/2027), C6JCA008(03/31/2027), D6JCA011(04/30/2027), K5JCA041(10/31/2026), C6JCA007(03/31/2027)",
           "recallNumber": "Z-0317-2027"
-        }
-      ]
-    },
-    {
-      "id": "fda-drug-99896",
-      "section": "products",
-      "category": "Medicines & medical devices",
-      "title": "Glutathione 200mg/mL (pf) Injection Solution, Rx Only, This is a compounded product by: Premium Health Care Pharmacy 2400 SW 69th Ave Miami",
-      "brand": "Premium Health Care LLC",
-      "description": "Microbial Contamination of Sterile Products: Out of specifications results were obtained for bacterial endotoxin.",
-      "reason": "Microbial Contamination of Sterile Products: Out of specifications results were obtained for bacterial endotoxin.",
-      "action": "Stop using the affected product and follow the official recall instructions.",
-      "date": "2026-11-11",
-      "status": "Ongoing",
-      "classification": "Not Yet Classified",
-      "severity": 2,
-      "states": [
-        "US"
-      ],
-      "distribution": "Nationwide within the United States",
-      "retailers": [],
-      "allergens": [],
-      "codes": "Lot#: 1732207, Beyond Use Date: 6/11/2026; Lot # 1737548, Beyond Use Date: 6/18/2026.",
-      "source": "FDA Drug Enforcement Report",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
-      "products": [
-        {
-          "name": "Glutathione 200mg/mL (pf) Injection Solution, Rx Only, This is a compounded product by: Premium Health Care Pharmacy 2400 SW 69th Ave Miami",
-          "codes": "Lot#: 1732207, Beyond Use Date: 6/11/2026; Lot # 1737548, Beyond Use Date: 6/18/2026.",
-          "recallNumber": ""
         }
       ]
     },
@@ -6912,7 +8344,7 @@
       "reason": "Salmonella",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-10-28",
-      "status": "Ongoing",
+      "status": "Terminated",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -22904,7 +24336,7 @@
       "reason": "Product may be contaminated with Salmonella.",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-09-02",
-      "status": "Ongoing",
+      "status": "Terminated",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -23527,7 +24959,7 @@
       "reason": "Software issue may cause measurements to be displayed inaccurately.",
       "action": "Stop using the affected product and follow the official recall instructions.",
       "date": "2026-09-02",
-      "status": "Ongoing",
+      "status": "Completed",
       "classification": "Class II",
       "severity": 4,
       "states": [
@@ -24170,9 +25602,15 @@
     },
     {
       "month": "2026-11",
-      "food": 30,
+      "food": 42,
       "pet_food": 0,
-      "products": 124
+      "products": 153
+    },
+    {
+      "month": "2026-12",
+      "food": 0,
+      "pet_food": 0,
+      "products": 0
     }
   ]
 }
