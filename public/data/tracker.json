@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:27:54.237147Z",
+  "generatedAt": "2026-12-04T21:52:44.852364Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -35,7 +35,7 @@
     {
       "name": "CPSC",
       "ok": true,
-      "records": 978,
+      "records": 984,
       "url": "https://www.cpsc.gov/Recalls"
     },
     {
@@ -54,6 +54,193 @@
     }
   ],
   "records": [
+    {
+      "id": "cpsc-11080",
+      "section": "products",
+      "category": "Furniture & home",
+      "title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
+      "brand": "Fantasia Trading LLC, of Ontario, Canada",
+      "description": "This recall involves AnkerWork S500 Portable Conference Speakers. The portable conference speakers have a rounded, low-profile design, featuring a black upper surface with a speaker grille, metallic-silver side housing, and four front control buttons. Each unit bears a unique serial number (\"SN\"), and the Model number A3305 printed on the back of the product. Only products with model number A3305 are included in this recall.",
+      "reason": "The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.",
+      "action": "Consumers should stop using the recalled AnkerWork S500 Portable Conference Speakers immediately and contact Fantasia Trading to receive a full cash refund of the original purchase price via PayPal. Consumers may alternatively receive a gift card in the amount of $249.99, approximately $30 more than the original purchase price, that can be used for the purchase of any Anker, Soundcore or Eufy products. Consumers will need to submit a photo of their recalled speaker showing the model number, serial number and the word “Recalled” written on the speaker in permanent marker. Consumers will be asked to dispose of the speaker in accordance with applicable laws and regulations before receiving a refund or gift card. Note: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+      "date": "2026-12-03",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold At: Online at Amazon.com, walmart.com, ebay.com, as well as through a limited number of smaller third-party distributors and retailers from December 2022 through August 2024 for about $220.",
+      "retailers": [
+        "Amazon",
+        "Walmart"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+      "products": [
+        {
+          "name": "AnkerWork S500 Portable Conference Speakers",
+          "codes": "",
+          "recallNumber": "27116"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11081",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs",
+      "brand": "Shanghaiyizhenwenhuayishuyouxiangongsi dba Harppa, of China",
+      "description": "This recall involves Harppa branded 4-in-1 convertible high chairs (Model BHC001). They were sold in green, pink and gray and have a matching plastic seat frame, metal legs, a tray, cushioned seat insert and a footrest. The high chair converts into a toddler arm chair, baby dining chair, and baby rocking chair.",
+      "reason": "The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs. Specifically, the high chairs were sold without the required attached restraint system, posing a serious risk of falls to children. In addition, a child’s head can become trapped in the opening created between the seat and the tray, posing a deadly entrapment hazard",
+      "action": "Consumers should stop using the high chairs immediately and contact Harppa for a replacement high chair. Consumers should email recall@harppababy.com and provide the order number, order date, or photo of the tracking label located on the seatback. Upon verification of the recalled product, Harppa will plan for the replacement high chair to be delivered to the consumer. To destroy the recalled high chair, consumers should disassemble the high chair, cut the restraints and seat cover, and email photos of the disassembled and destroyed parts. Consumers must provide proof that the recalled product has been destroyed.",
+      "date": "2026-12-03",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from November 2023 through March 2025 for between $67 and $110.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+      "products": [
+        {
+          "name": "Harppa 4-in-1 Convertible High Chairs",
+          "codes": "",
+          "recallNumber": "27112"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11084",
+      "section": "products",
+      "category": "Sports & outdoors",
+      "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
+      "brand": "Hunt Arsenal, LLC, of Frankenmuth, Michigan",
+      "description": "This recall involves MAXX STEP Double and Triple Climbing Stick Aiders. The products are tree ladders that come with two or three step plates connected by a support rope. The double step plates are Model 1352 and the triple step plates are Model 1353. The model numbers can be found on the packaging. “MAXX STEP AIDER” is printed on the front of each step, and the serial number is engraved on the underside. The first four digits of the serial number indicate the month and year of production. For example, 0726-00530, “0726” indicates July 2026. All MAXX STEP aiders with serial numbers whose first four digits end in “26” are included in the recall.",
+      "reason": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
+      "action": "Consumers should stop using the recalled double and triple climbing stick aiders immediately and register at https://www.huntarsenal.com/pages/recall for a free repair kit. The kit consists of a pre-assembled 3.5 mm rope, written instructions and a video to demonstrate the installation, free of charge. Consumers will be asked to upload a photograph of their aider and of the cut recalled ropes on the firm’s website. After installing the replacement ropes, consumers should throw the recalled ropes away in their household trash.",
+      "date": "2026-12-03",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold At: Scheels, Bass Pro Shops and sporting goods stores nationwide and online at huntarsenal.com and MidwayUSA.com, June 2026 through October 2026 for between $59 and $69.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "products": [
+        {
+          "name": "MAXX STEP Double and Triple Climbing Stick Aiders",
+          "codes": "",
+          "recallNumber": "27117"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11083",
+      "section": "products",
+      "category": "Other consumer products",
+      "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+      "brand": "",
+      "description": "This recall involves Sonew One Step Hair Dryer and Styler, model number XR-8801. The hair dryers are black hot air dryer paddle brushes with pink brush bristles. There are three heat settings on the hair dryers. XRUI and the model name XR-8801 are printed on the top of the product packaging.",
+      "reason": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of death or serious injury from electrocution or shock if the hair dryers fall into water while plugged in.",
+      "action": "Consumers should unplug and stop using the recalled hair dryers immediately and contact Yucenan to receive a full refund. Consumers will be asked to cut the power cord and provide a photo of the destroyed product to SonewRecall@outlook.com.",
+      "date": "2026-12-03",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from September 2026 to October 2026 for about $30. Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+      "products": [
+        {
+          "name": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+          "codes": "",
+          "recallNumber": "27113"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11082",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
+      "brand": "LeMieux, of the United Kingdom",
+      "description": "This recall involves LeMieux Junior Vector Balance Stirrups. The stirrups are made of aluminum and feature a hinged release arm on the outer side that is designed to open in the event of some falls. The recalled stirrups were sold in one junior size and in aluminum (gray), black, and rose gold colors.",
+      "reason": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the release arm opens, posing a risk of serious injury from fall hazard.",
+      "action": "Consumers should stop using the recalled stirrups immediately and contact LeMieux for a full refund or a LeMieux gift voucher at lemieux.com. Consumers will be asked to register at https://www.lemieux.com/us/product-recall to choose the refund method and receive a prepaid shipping label to return the recalled stirrups to LeMieux.",
+      "date": "2026-12-03",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 3,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold At: Equestrian retailers nationwide and at lemieux.com from February 2025 through November 2026 for about $240.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+      "products": [
+        {
+          "name": "LeMieux Junior Vector Balance Stirrups",
+          "codes": "",
+          "recallNumber": "27115"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11085",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban",
+      "brand": "Teton Outfitters LLC, dba 509, a Polaris subsidiary, of Rigby, Idaho",
+      "description": "This recall involves 509 branded Youth Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Black Camouflage, Black Legacy (Black), Black/Red, Emerald (Teal/Black), Legacy (Black/White), Sharkskin (Blue/Red), Speedsta Coral (Black/Teal/Coral), and Teal Maroon. The 509 logo and “FIVE O NINE” are printed on the 509 helmets. This recall also involves 509 for Polaris Youth branded Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Gray, Black/Red, and Black. The 509 logo and “Polaris” are printed on the 509 for Polaris helmets.",
+      "reason": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
+      "action": "Consumers should stop using the “509” branded Youth Tactical 2.0 helmet immediately and contact 509 for instructions on how to determine if their helmet is included in the recall, and how to participate in the recall. Consumers will receive their choice of a refund (if purchased online) or a credit to be used on 509’s website. Consumers should stop using the “509 for Polaris” branded Youth Tactical 2.0 helmet immediately and contact Polaris for instructions on how to determine if their helmet is included in the recall, and how to participate in the recall. Consumers will receive a credit to use at a Polaris dealership or on the Polaris website or a replacement helmet. All recalled helmets should be discarded in the local household trash following the online destruction procedures. Consumers will be required to provide three photos of the destroyed helmet.",
+      "date": "2026-12-03",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Ride509.com and Polaris.com and at 509 and Polaris dealers nationwide from January 2022 through August 2026 for between $110 and $130.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+      "products": [
+        {
+          "name": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
+          "codes": "",
+          "recallNumber": "27102"
+        }
+      ]
+    },
     {
       "id": "fda-food-100106",
       "section": "food",
@@ -23579,7 +23766,7 @@
       "month": "2026-12",
       "food": 0,
       "pet_food": 0,
-      "products": 0
+      "products": 6
     }
   ]
 }
