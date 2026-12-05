@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:52:44.852364Z",
+  "generatedAt": "2026-12-05T04:08:38.267846Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -17,19 +17,19 @@
     {
       "name": "FDA Food",
       "ok": true,
-      "records": 2973,
+      "records": 2903,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Drug",
       "ok": true,
-      "records": 1687,
+      "records": 1673,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Device",
       "ok": true,
-      "records": 5914,
+      "records": 5846,
       "url": "https://open.fda.gov/apis/"
     },
     {
@@ -23620,9 +23620,9 @@
   "trends": [
     {
       "month": "2024-12",
-      "food": 47,
+      "food": 41,
       "pet_food": 0,
-      "products": 121
+      "products": 91
     },
     {
       "month": "2025-01",
