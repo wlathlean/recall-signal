@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T04:05:12.885881Z",
+  "generatedAt": "2026-12-08T03:23:52.014166Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -17,19 +17,19 @@
     {
       "name": "FDA Food",
       "ok": true,
-      "records": 2903,
+      "records": 2924,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Drug",
       "ok": true,
-      "records": 1673,
+      "records": 1676,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Device",
       "ok": true,
-      "records": 5846,
+      "records": 5921,
       "url": "https://open.fda.gov/apis/"
     },
     {
@@ -242,6 +242,1804 @@
       ]
     },
     {
+      "id": "fda-food-100272",
+      "section": "food",
+      "category": "Human food",
+      "title": "Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label; Natural Food Ingredients Inc., Corona, CA 92878; NO UPC",
+      "brand": "NATURAL FOOD INGREDIENTS INC",
+      "description": "Organic Date Powder positive for Salmonella",
+      "reason": "Organic Date Powder positive for Salmonella",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "CA",
+        "IL",
+        "MN",
+        "NC"
+      ],
+      "distribution": "Product was packaged in bulk containers and distributed to 6 direct accounts located in North Carolina, California, Illinois, and Minnesota, and used for further processing.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot: NFI26265ODP Best By: 09/28",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label; Natural Food Ingredients Inc., Corona, CA 92878; NO UPC",
+          "codes": "Lot: NFI26265ODP Best By: 09/28",
+          "recallNumber": "H-0232-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-99809",
+      "section": "food",
+      "category": "Human food",
+      "title": "Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tablet in the morning with 8 oz. of water and 1 PM tablet at night before bedtime with 8 oz. of water; never exceed the recommended do",
+      "brand": "Ana Salazar Modela Tu Cuerpo",
+      "description": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets and 2,4-dinitrophenol in the nighttime (pm) tablets not listed on the product label.",
+      "reason": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets and 2,4-dinitrophenol in the nighttime (pm) tablets not listed on the product label.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [],
+      "distribution": "Sold in the United States through direct-to-consumer online sales, according to the reconciled customer list.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot 25M12F, expiration date 09/2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tablet in the morning with 8 oz. of water and 1 PM tablet at night before bedtime with 8 oz. of water; never exceed the recommended dose.",
+          "codes": "Lot 25M12F, expiration date 09/2027",
+          "recallNumber": "H-0228-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100284",
+      "section": "food",
+      "category": "Human food",
+      "title": "Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption. Refrigerated. Packaged in a Flexible plastic bag. 24oz (12 tortillas). UPC: 7 503007 867025",
+      "brand": "Salazar Tortilleria, LLC",
+      "description": "The ingredients statement declares flour but not wheat.",
+      "reason": "The ingredients statement declares flour but not wheat.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Completed",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "CO"
+      ],
+      "distribution": "Recalled product was distributed to retail and restaurant consignees in CO.",
+      "retailers": [],
+      "allergens": [
+        "wheat"
+      ],
+      "codes": "No Code",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption. Refrigerated. Packaged in a Flexible plastic bag. 24oz (12 tortillas). UPC: 7 503007 867025",
+          "codes": "No Code",
+          "recallNumber": "H-0231-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100384",
+      "section": "food",
+      "category": "Human food",
+      "title": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC 742676401100",
+      "brand": "REPUBLIC OF TEA",
+      "description": "May contain Cranberry Spice Hibiscus herbal tea instead of the tea blend labeled on the tin. This packaging error means the tea name and ingredient statement on the affected tins do not accurately describe the tea inside. The herbal tea that could be in the tin contains hibiscus, cinnamon, ginger, carob bits, apple bits, sweet blackberry leaves, cardamom seeds, natural flavors, chicory root, pepper, cloves, cranberry bits and star anise.",
+      "reason": "May contain Cranberry Spice Hibiscus herbal tea instead of the tea blend labeled on the tin. This packaging error means the tea name and ingredient statement on the affected tins do not accurately describe the tea inside. The herbal tea that could be in the tin contains hibiscus, cinnamon, ginger, carob bits, apple bits, sweet blackberry leaves, cardamom seeds, natural flavors, chicory root, pepper, cloves, cranberry bits and star anise.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide and Canada",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot code 07142026; Best If Used By Jul 14 2028",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC 742676401100",
+          "codes": "Lot code 07142026; Best If Used By Jul 14 2028",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100264",
+      "section": "food",
+      "category": "Human food",
+      "title": "ONCE UPON A FARM PBC: 8 recalled products",
+      "brand": "ONCE UPON A FARM PBC",
+      "description": "Potential choking hazard due to product formulation.",
+      "reason": "Potential choking hazard due to product formulation.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "NE",
+        "NH",
+        "NJ",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI"
+      ],
+      "distribution": "Domestic: AL, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, NE, NH, NJ, NV, NY, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, and Puerto Rico. Foreign: Not applicable.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (5 bars; 10 bars) UPC 5 bars/carton: 810003512611 UPC 10 bars/carton: 810003512932",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0250-2027"
+        },
+        {
+          "name": "Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (10 bars) and Apple, Sweet Potato & Spinach (10 bars) and Banana, Pumpkin & Cauliflower (10 bars) Strawberry, Pumpkin & Beet (16-5 bars) and Apple, Sweet Potato & Spinach (16-5 bars) and Banana, Pumpkin & Cauliflower (16-5 bars) UPC 30 bars/case: 810003512925 UPC 48 bars/case: 810003512949",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0254-2027"
+        },
+        {
+          "name": "Once Upon A Farm Tractor Wheels Apple, Sweet Potato & Spinach (5 bars; 10 bars) UPC 5 bars/carton: 810003512604 UPC 10 bars/carton: 810003512840",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0251-2027"
+        },
+        {
+          "name": "Once Upon A Farm Organic Baby & Toddler Ultimate Snack Sampler 15-Piece 3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potato & Spinach (5 count) Banana, Pumpkin & Cauliflower (5 count) 1 Smart Wheels: Rasp-Berry, Beet &Kale 3 Organic Fruit & Veggie Puffs: Strawberry, Sweet Potato & Coconut Mango, Carrot & Coconut Apple, Sweet Potato & Coconut 3 Organic & Dairy-Free Coconut Melts: Mango Ba-nilla Mixed Berry Strawberry Banana 2 Organic Smoothie Melts: Tropical Greens Blueberry Burst 3 Organic Soft-Baked Bar: Apple & Oat Banana Chocolate Chip Mixed Berry UPC: 10810003513687",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0257-2027"
+        },
+        {
+          "name": "Once Upon A Farm Organic Baby & Toddler Snack Sampler 9-Piece 3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potato & Spinach (5 count) Banana, Pumpkin & Cauliflower (5 count) 3 Organic Fruit & Veggie Puffs: Strawberry, Sweet Potato & Coconut Mango, Carrot & Coconut Apple, Sweet Potato & Coconut 3 Organic & Dairy-Free Coconut Melts: Mango Ba-nilla Mixed Berry Strawberry Banana UPC: 10810003513670",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0255-2027"
+        },
+        {
+          "name": "Once Upon A Farm Tractor Wheels Banana, Pumpkin & Cauliflower (5 bars) UPC 5 bars/carton: 810003512628",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0252-2027"
+        },
+        {
+          "name": "Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (10 bars) and Apple, Sweet Potato & Spinach (10 bars) UPC 20 bars/carton: 810003512918",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0253-2027"
+        },
+        {
+          "name": "Once Upon A Farm Organic Baby & Toddler Snack Sampler 12-Piece 3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potato & Spinach (5 count) Banana, Pumpkin & Cauliflower (5 count) 1 Smart Wheels: Rasp-Berry, Beet &Kale 3 Organic Fruit & Veggie Puffs: Strawberry, Sweet Potato & Coconut Mango, Carrot & Coconut Apple, Sweet Potato & Coconut 3 Organic & Dairy-Free Coconut Melts: Mango Ba-nilla Mixed Berry Strawberry Banana 2 Organic Smoothie Melts: Tropical Greens Blueberry Burst UPC: 10810003513694",
+          "codes": "Best by: 10/30/2026 to 8/26/2027",
+          "recallNumber": "H-0256-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100385",
+      "section": "food",
+      "category": "Human food",
+      "title": "Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz., UPC 850054166005, 6 retail units per case, case labeled as Turtle Dandy",
+      "brand": "Ethel's Bakery, LLC",
+      "description": "Undeclared soy lecithin",
+      "reason": "Undeclared soy lecithin",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "FL",
+        "GA",
+        "HI",
+        "IL",
+        "IN",
+        "KY",
+        "MI",
+        "MN",
+        "MO",
+        "NC",
+        "NE",
+        "NH",
+        "NJ",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "PA",
+        "TX",
+        "UT",
+        "WI",
+        "WY"
+      ],
+      "distribution": "AR AZ CA CO CT FL GA HI IL IN KY MI MN MO NC NE NH NJ NV NY OH OK PA TX UT WI WY",
+      "retailers": [],
+      "allergens": [
+        "soy"
+      ],
+      "codes": "26-259",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz., UPC 850054166005, 6 retail units per case, case labeled as Turtle Dandy",
+          "codes": "26-259",
+          "recallNumber": "H-0237-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100383",
+      "section": "food",
+      "category": "Human food",
+      "title": "ALDI INC.: 2 recalled products",
+      "brand": "ALDI INC.",
+      "description": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
+      "reason": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "AL",
+        "GA",
+        "NC",
+        "SC"
+      ],
+      "distribution": "The recalled products were sold at select ALDI stores in Alabama, Georgia, North Carolina and South Carolina",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
+          "codes": "T9101926 Best if Used By 12/18/2026",
+          "recallNumber": "H-0260-2027"
+        },
+        {
+          "name": "Priano Protein Herb & Cheese Tortelloni, 9 oz. plastic unit GTIN 4069366428190",
+          "codes": "T9101926 Best if Used By 12/18/2026",
+          "recallNumber": "H-0261-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-99494",
+      "section": "food",
+      "category": "Human food",
+      "title": "ilum Sex Chocolate, UPC 1002448578911",
+      "brand": "Gear Isle",
+      "description": "FDA analysis has found the product to be tainted with tadalafil.",
+      "reason": "FDA analysis has found the product to be tainted with tadalafil.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "The products were distribution nationwide through internet sales",
+      "retailers": [],
+      "allergens": [],
+      "codes": "No lot number, Expires: 12/25/2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "ilum Sex Chocolate, UPC 1002448578911",
+          "codes": "No lot number, Expires: 12/25/2027",
+          "recallNumber": "H-0226-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100387",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; Distributed by: Breckenridge Pharmaceutical, Inc., Berkeley H",
+      "brand": "Breckenridge Pharmaceutical, Inc.",
+      "description": "Presence of Foreign Substance: metal contamination identified as austenitic stainless steel",
+      "reason": "Presence of Foreign Substance: metal contamination identified as austenitic stainless steel",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Distributed nationwide within the United States",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: PK25110035, Exp Date: 05/2029",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; Distributed by: Breckenridge Pharmaceutical, Inc., Berkeley Heights, NJ 07922. NDC: 51991-817-01",
+          "codes": "Lot #: PK25110035, Exp Date: 05/2029",
+          "recallNumber": "D-0194-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100408",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217. NDC Carton: 68084-354-01; NDC Blister Card: ",
+      "brand": "American Health Packaging",
+      "description": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
+      "reason": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: 1032815, Exp. Date 06/30/2028",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217. NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11",
+          "codes": "Lot #: 1032815, Exp. Date 06/30/2028",
+          "recallNumber": "D-0195-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100170",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Diversatek Healthcare: 2 recalled products",
+      "brand": "Diversatek Healthcare",
+      "description": "Guidewires from the affected lots are more flexible than expected.",
+      "reason": "Guidewires from the affected lots are more flexible than expected.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "SafeGuide Marked Spring Tip Guidewires, Reusable, Model Number 1214-02, 2 per case; Dilator, esophageal",
+          "codes": "UDI/DI 00816734020975, Lot Number 244736",
+          "recallNumber": "Z-0515-2027"
+        },
+        {
+          "name": "SafeGuide Marked Spring Tip Guidewires, Reusable, Model Number 1214-02D, 6 per case; Dilator, esophageal",
+          "codes": "UDI/DI 00816734021507, Lot Numbers: 245290, 245321",
+          "recallNumber": "Z-0516-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100123",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Evoke SCS System Evoke Closed Loop Stimulator Model/Catalog Number: 3042, 1042 Stimulator, spinal-cord, totally implanted for pain relief",
+      "brand": "SALUDA MEDICAL PTY. LTD.",
+      "description": "Product may have short circuits which lead to inability to charge or unintended stimulation during charging.",
+      "reason": "Product may have short circuits which lead to inability to charge or unintended stimulation during charging.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the countries of AUSTRIA, BELGIUM, GERMANY, LUXEMBOURG, NETHERLANDS, SPAIN, UNITED KINGDOM, AUSTRALIA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Model No. 3042 UDI-DI 09352307001572 Serial Numbers 21121E 21121D 21121C 2112D2 2112D1 211217 211215 211213 211212 211210 21120F 21120E 21120C 21120B 211208 211207 2112CC 211206 211203 211200 2111FF 21120A 211209 2111F8 2111FA 2111F5 2111F4 2111FC 211239 2112D3 2111F7 2112D0 2112CE 2112CD 2112CB 2112CA 2112C8 2112A8 2112A7 2112C6 2112C5 2112C0 2112BF 2112BE 2112BD 2112BB 2112BA 2112B9 2112B5 2112B4 2112B1 2112B0 2112AF 2112AE 2112AC 2112AB 2112A9 2112A4 2112A3 2112A6 2112A5 2112C9 211303 211304 211307 211298 21129F 21127E 2111F1 211280 211282 211283 211285 2112A1 21124D 21129A 211299 211224 211223 211221 211228 211227 21122A 21122E 21122D 211232 211231 211233 211271 211265 21127A 21126A 2112",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Evoke SCS System Evoke Closed Loop Stimulator Model/Catalog Number: 3042, 1042 Stimulator, spinal-cord, totally implanted for pain relief",
+          "codes": "Model No. 3042 UDI-DI 09352307001572 Serial Numbers 21121E 21121D 21121C 2112D2 2112D1 211217 211215 211213 211212 211210 21120F 21120E 21120C 21120B 211208 211207 2112CC 211206 211203 211200 2111FF 21120A 211209 2111F8 2111FA 2111F5 2111F4 2111FC 211239 2112D3 2111F7 2112D0 2112CE 2112CD 2112CB 2112CA 2112C8 2112A8 2112A7 2112C6 2112C5 2112C0 2112BF 2112BE 2112BD 2112BB 2112BA 2112B9 2112B5 2112B4 2112B1 2112B0 2112AF 2112AE 2112AC 2112AB 2112A9 2112A4 2112A3 2112A6 2112A5 2112C9 211303 211304 211307 211298 21129F 21127E 2111F1 211280 211282 211283 211285 2112A1 21124D 21129A 211299 211224 211223 211221 211228 211227 21122A 21122E 21122D 211232 211231 211233 211271 211265 21127A 21126A 2112",
+          "recallNumber": "Z-0507-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100194",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Hologic Inc: 2 recalled products",
+      "brand": "Hologic Inc",
+      "description": "The potential risk of sudden, unexpected freefall due to significant wear on the vertical lift nut of the C-Arm assembly on affected systems.",
+      "reason": "The potential risk of sudden, unexpected freefall due to significant wear on the vertical lift nut of the C-Arm assembly on affected systems.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide TBD.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Selenia Dimensions Mammography Systems; System Name (Model/Catalog Number): 1. Selenia Dimensions 2D System Avia 3000/ (SDA-SYS-3000-2D-HTC), 2. Selenia Dimensions 2D System Avia 3000/ (SDA-SYS-3000-3D), 3. Selenia Dimensions 2D System 6000/ (SDM-SYS-6000-2D), 4. Selenia Dimensions 3D System 6000/ (SDM-SYS-6000-3D), 5. Selenia Dimensions Mammography System, Full Field Digital Mammography System, 2D (SDM-00001-2D), 6. Selenia Dimensions Mammography System 3D (SDM-00001-3D), 7. Selenia Dimensions Mammography System (SDM-00001-M2D), 8. Selenia Dimensions Mammography System (SDM-00001-M3D), 9. Selenia Dimensions FFDM System, 2D Avia, Fixed Height 5000, w/2MP Grayscale (SDM-05000-2A2), 10. Selenia Dimensions FFDM System, 2D Avia, Fixed Height 5000, w/3MP Grayscale (SDM-05000-2A3), 11. Selenia Dimensions FFDM System, 2D Avia, Fixed Height 5000, w/2MP Color (SDM-05000-2AC), 12. Selenia Dimensions Mammography System, Standard, 2D w/2MP Grayscale (SDM-05000-2D2), 13. Selenia Dimensions Mammography System, Standard, 2D w/3MP Grayscale (SDM-05000-2D3), 14. Selenia Dimensions Mammography System, Standard, 2D w/2MP Color (SDM-05000-2DC), 15. Selenia Dimensions Mammography System, Standard, 3D w/2MP Grayscale (SDM-05000-3D2), 16. Selenia Dimensions Mammography System, Standard, 3D w/3MP Grayscale (SDM-05000-3D3), 17. Selenia Dimensions Mammography System, Standard, 3D w/2MP Color (SDM-05000-3DC), 18. Selenia Dimensions 9000 System 2D (SDM-SYS-9000-2D), 19. Selenia Dimensions 9000 System 3D (SDM-SYS-9000-3D), 20. Selenia Dimensions Mammography System, 2D (SDA-SYS-3000-2D), 21. Selenia Dimensions 2D 9000 Package (SDM-SYS-9000-3D-HTC), 22. Selenia Dimensions 2D System 6000 (SDM-SYS-6000-2D-HTC), 23. Selenia Dimensions 3D System 6000 (SDM-SYS-6000-3D-HTC); Software Version: N/A Product Description: Selenia Dimensions Mammography System Component: N/A",
+          "codes": "**All currently active and in use serial numbers** 1. System Name (Model/Catalog Number): Selenia Dimensions 2D System Avia 3000/ (SDA-SYS-3000-2D-HTC); UDI-DI: 15420045510616; 2. System Name (Model/Catalog Number): Selenia Dimensions 2D System Avia 3000/ (SDA-SYS-3000-3D); UDI-DI: 15420045517783; 3. System Name (Model/Catalog Number): Selenia Dimensions 2D System 6000/ (SDM-SYS-6000-2D); UDI-DI: 15420045510753; 4. System Name (Model/Catalog Number): Selenia Dimensions 3D System 6000/ (SDM-SYS-6000-3D); UDI-DI: 15420045510760; 5. System Name (Model/Catalog Number): Selenia Dimensions Mammography System, Full Field Digital Mammography System, 2D (SDM-00001-2D); UDI-DI: 15420045510623; 6. Syst",
+          "recallNumber": "Z-0520-2027"
+        },
+        {
+          "name": "Generic Name: 3DIMENSIONS MAMMOGRAPHY SYSTEM; System Name (Model/Catalog Number): 1. 3Dimensions System 2D International//(3DM-SYS-INTL2D), 2. 3Dimensions System 2D International Mobile//(3DM-SYS-INTL2D-MOB), 3. 3Dimensions System 2D International No Shield//(3DM-SYS-INTL2D-NS), 4. 3Dimensions System 3D International//(3DM-SYS-INTL3D), 5. 3Dimensions System 3D International Mobile//(3DM-SYS-INTL3D-MOB), 6. 3Dimensions System 3D International No Shield/(3DM-SYS-INTL3D-NS), 7. 3Dimensions System 3D Standard/(3DM-SYS-STD), 8. 3Dimensions System 3D Standard Mobile/ (3DM-SYS-STD-MOB), 9. 3Dimensions System 3D Standard No Shield/(3DM-SYS-STD-NS); Software Version: N/A Product Description: 3Dimensions Mammography System Component: N/A",
+          "codes": "***All currently active and in use serial numbers*** 1. System Name (Model/Catalog Number): 3Dimensions System 2D International//(3DM-SYS-INTL2D); UDI-DI: 15420045510609; 2. System Name (Model/Catalog Number): 3Dimensions System 2D International Mobile//(3DM-SYS-INTL2D-MOB); UDI-DI: 15420045510593; 3. System Name (Model/Catalog Number): 3Dimensions System 2D International No Shield//(3DM-SYS-INTL2D-NS); UDI-DI: 15420045510586; 4. System Name (Model/Catalog Number): 3Dimensions System 3D International//(3DM-SYS-INTL3D); UDI-DI: 15420045510579; 5. System Name (Model/Catalog Number): 3Dimensions System 3D International Mobile//(3DM-SYS-INTL3D-MOB); UDI-DI: 15420045510562; 6. System Name (Model/",
+          "recallNumber": "Z-0521-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100155",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Generic Name: BruxZirÂ¿ Generic Name: BruxZirÂ¿ NOW SRC for InclusiveÂ¿ Tapered Implant System Â¿4.7/5.2 mm,A3 Model/Catalog Number: 70-1185-NOW0117 Product Description: BruxZirÂ¿ NOW SRC is a pre-manufactured two-piece ",
+      "brand": "Prismatik Dentalcraft, Inc.",
+      "description": "Due to incorrectly packaging titanium screw into a prosthetic rehabilitation kit.",
+      "reason": "Due to incorrectly packaging titanium screw into a prosthetic rehabilitation kit.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of Florida, New York, Michigan, Alabama, Massachusetts, New Jersey, Washington, Ohio, Connecticut, Nevada, California.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot Code: Product Catalog Number (SKU#): 70-1185-NOW0117 UDI: +D745701185NOW01170/$6274017/16D20250818S Lot Number: 6274017 Manufacture Date: 08/18/2025",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: BruxZirÂ¿ Generic Name: BruxZirÂ¿ NOW SRC for InclusiveÂ¿ Tapered Implant System Â¿4.7/5.2 mm,A3 Model/Catalog Number: 70-1185-NOW0117 Product Description: BruxZirÂ¿ NOW SRC is a pre-manufactured two-piece hybrid abutment crown composed of a fully sintered zirconia superstructure and a pre-installed Ti-base (titanium base) that is used with the glidewell.io\" In-Office Solution. The zirconia and Ti-base components make up a two-piece abutment, which is used in conjunction with endosseous dental implants to restore chewing function. The CAD/CAM software is intended to design the final abutment shape including anatomic features and facilitate in-office milling. BruxZirÂ¿ NOW SRC consists of a fully sintered zirconia superstructure; central screw access hole; pre-cemented titanium abutment; plastic mandrel and abutment screw. The Ti-base of BruxZirÂ¿ NOW SRC is pre-cemented to a post-sintered zirconia superstructure, which is to be designed and fabricated to support screw-retained prosthetic restorations. After machining in the fastmill.io\" In-Office Mill, this two-piece abutment is mounted onto the implant and fixed with a screw. BruxZirÂ¿ NOW SRC can be milled in-office by a dental professional. Component: No",
+          "codes": "Lot Code: Product Catalog Number (SKU#): 70-1185-NOW0117 UDI: +D745701185NOW01170/$6274017/16D20250818S Lot Number: 6274017 Manufacture Date: 08/18/2025",
+          "recallNumber": "Z-0548-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100224",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "PuraGel; Reference Code (Volume): 1. 651-004 (1 mL), 2. 651-005 (3 mL);",
+      "brand": "3-D Matrix, Inc.",
+      "description": "The instruction for use was missing additions FDA requested during the final interactive review of the premarket submission.",
+      "reason": "The instruction for use was missing additions FDA requested during the final interactive review of the premarket submission.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of FL, IN, LA, NJ, SC TX.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "1. Reference Code (Volume): 1. 651-004 (1 mL); UDI-DI: 00860007400315; Lot numbers: 32525, 08223; 2. Reference Code (Volume): 651-005 (3 mL); UDI-DI: 00860007400308; Lot numbers: 05124, 28625;",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "PuraGel; Reference Code (Volume): 1. 651-004 (1 mL), 2. 651-005 (3 mL);",
+          "codes": "1. Reference Code (Volume): 1. 651-004 (1 mL); UDI-DI: 00860007400315; Lot numbers: 32525, 08223; 2. Reference Code (Volume): 651-005 (3 mL); UDI-DI: 00860007400308; Lot numbers: 05124, 28625;",
+          "recallNumber": "Z-0525-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100227",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Discovery RF180GMM equipped with Thales RF or FL4 detectors",
+      "brand": "General Medical Merate S.p.A.",
+      "description": "GMM's Discovery RF180GMM equipped with Thales RF or FL4 detectors, system software does not display the air kerma rate (AKR) when the device is operated in a specific setting using detector's Logical Mode 11 at an image acquisition frequency greater than six images per second.",
+      "reason": "GMM's Discovery RF180GMM equipped with Thales RF or FL4 detectors, system software does not display the air kerma rate (AKR) when the device is operated in a specific setting using detector's Logical Mode 11 at an image acquisition frequency greater than six images per second.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Serial Number 01129 and Serial Number 01946",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Discovery RF180GMM equipped with Thales RF or FL4 detectors",
+          "codes": "Serial Number 01129 and Serial Number 01946",
+          "recallNumber": "Z-0551-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100254",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Ambra PACS (InteleShare) System, Image Processing, Radiological",
+      "brand": "INTELERAD MEDICAL SYSTEMS INCORPORATED",
+      "description": "Two issues affect certain versions of the software: 1. Incomplete study duplication, and 2. Incomplete image archival. Either issue could result in a reader acting on an incomplete examination, which could result in misdiagnosis, delay in diagnosis or treatment, or require additional imaging.",
+      "reason": "Two issues affect certain versions of the software: 1. Incomplete study duplication, and 2. Incomplete image archival. Either issue could result in a reader acting on an incomplete examination, which could result in misdiagnosis, delay in diagnosis or treatment, or require additional imaging.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the countries of Australia, Belgium, Bermuda, Brazil, Canada, France, Germany, India, Ireland, Italy, Jamaica, New Zealand, Norway, Sweden, Switzerland, and United Kingdom.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "All InteleShare releases from 3.23.3.0 through 3.26.3.0. UDI-DI B228INTELESHARE0",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Ambra PACS (InteleShare) System, Image Processing, Radiological",
+          "codes": "All InteleShare releases from 3.23.3.0 through 3.26.3.0. UDI-DI B228INTELESHARE0",
+          "recallNumber": "Z-0527-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100283",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Pulmodyne Inc.: 3 recalled products",
+      "brand": "Pulmodyne Inc.",
+      "description": "Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.",
+      "reason": "Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "CA",
+        "CO",
+        "FL",
+        "IN",
+        "MN",
+        "NJ",
+        "NY",
+        "OH",
+        "TX",
+        "VA"
+      ],
+      "distribution": "US Distribution: FL, OH, MN, TX, VA, NY, NJ, CA, CO, IN.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Intersurgical Smoothbore Breathing Systems, Model Numbers: 1) REF: 5025000, 22mm Smoothbore single heated wire breathing system with water trap, e 1.6m; 2) REF: 5025310, 22mm Smoothbore single heated wire breathing system with water trap and auto-fill chamber, e 1.6m; 3) REF: 5026000, 22mm Smoothbore dual heated wire breathing system, e 1.6m; 4) REF: 5191850, 22mm Smoothbore exhalation valve heated wire breathing system with monitoring line and extra limb, e 1.6m; 5) REF: 5194850, 22mm Smoothbore exhalation valve heated wire breathing system with extra limb, e 1.6m; heated wire breathing system",
+          "codes": "1) REF: 5025000 UDI/DI: Single unit: 5030267069101; Case: 05030267033683, Lot Numbers: 32522651; 2) REF: 5025310 UDI/DI: Single unit: 5030267069132; Case: 05030267096374, Lot Numbers: 32526115; 3) REF: 5026000 UDI/DI: Single unit: 5030267069163; Case: 05030267033676, Lot Numbers: 32525551; 4) REF: 5191850 UDI/DI: Single unit: 5030267069897; Case: 05030267045952, Lot Numbers: 32521551, 32521655; 5) REF: 5194850 UDI/DI: Single unit: 5030267069972; Case: 05030267045884, Lot Numbers: 32518127.",
+          "recallNumber": "Z-0492-2027"
+        },
+        {
+          "name": "Intersurgical Smoothbore Breathing Systems, Model Numbers: 1) REF: 5183000, 22mm Smoothbore breathing system with monitoring line and exhalation valve, e 1.6m; 2) REF: 5191000, 22mm Smoothbore breathing system with monitoring line and exhalation valve, single limb, 1.8m; non-breathing valve",
+          "codes": "REF: 5183000 UDI/DI Single unit: 5030267069750; Case: 05030267154050, Lot Numbers: 32527207; REF: 5191000 UDI/DI Single unit: 5030267069866; Case: 05030267045969, Lot Numbers: 32520670, 32522190, 32522802.",
+          "recallNumber": "Z-0494-2027"
+        },
+        {
+          "name": "Intersurgical Smoothbore Breathing Systems, Model Numbers: 1) REF: 5018000, 22mm Smoothbore tube with soft end connectors, 22F-22F, e 1.8m; 2) REF: 5804000, 22mm Smoothbore bilevel breathing system with swivel COÂ¿ leak port, e 1.8m; 3) REF: 5805000, 22mm Smoothbore bilevel breathing system with monitoring line and swivel COÂ¿ leak port, e1.6m; 4) REF: 5805030, 22mm Smoothbore bilevel breathing system with swivel COÂ¿ leak port and Clear-Guard Midi filter e1.8m; breathing circuit",
+          "codes": "REF: 5018000 UDI/DI Single unit: 5030267068944; Case: 05030267028597, Lot Codes: 32511811; REF: 5804000 UDI/DI Single unit: 5030267070480; Case: 05030267028559, Lot Codes: 32508034, 32509327, 32510909, 32516895, 32518659, 32519175, 32525543; REF: 5805000 UDI/DI Single unit: 5030267070534; Case: 05030267153558, Lot Codes: 32516315, 32517877; REF: 5805030 UDI/DI Single unit: 5030267156030; Case: 05030267156047, Lot Codes: 32505469, 32506841, 32513929, 32514276, 32515579, 32518484, 32519342, 32519468, 32519979, 32522143, 32522415, 32523651, 32525498, 32525628, 32526171, 32526270, 32527299, 32528409.",
+          "recallNumber": "Z-0493-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100182",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Medline Industries, LP: 2 recalled products",
+      "brand": "Medline Industries, LP",
+      "description": "Medical procedure kits contain reprocessed components which were recall subsequent to the distribution of the kits.",
+      "reason": "Medical procedure kits contain reprocessed components which were recall subsequent to the distribution of the kits.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of MD, NY, OK.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Medline Medical procedure kits, labeled as: 1. GYN/LAVH, Medline Kit SKU DYNJ902279F; 2. KIT ROBOTIC GENERAL, Medline Kit SKU DYNJ907646A.",
+          "codes": "1. Medline Kit SKU DYNJ902279F: UDI/DI 10198459318481 (each) 40198459318482 (case), Lot number 26EBF915; 2. Medline Kit SKU DYNJ907646A: UDI/DI 10195327093044 (each) 40195327093045 (case), Lot number 26EBJ287.",
+          "recallNumber": "Z-0519-2027"
+        },
+        {
+          "name": "Medline Medical procedure kits, labeled as: 1. KIT GEN SURG LAP COLORECTAL, Medline Kit SKU DYKMBNDL73F; 2. LAP CHOLE, Medline Kit SKU DYNJ905570C.",
+          "codes": "1. Medline Kit SKU DYKMBNDL73F: UDI/DI 10198459735943 (each) 40198459735944 (case), Lot Number 26DBP769; 2. Medline Kit SKU DYNJ905570C: UDI/DI 10198459552380 (each) 40198459552381 (case), Lot Number 26EBK557.",
+          "recallNumber": "Z-0518-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100246",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "IntelePACS, software application versions: 1) PACS-5-2-1; 2) PACS-5-3-1; 3) PACS-5-4-1; 4) PACS-5-5-1; 5) PACS-5-6-1; 6) PACS-5-7-1; 7) PACS-5-8-1; 8) PACS-5-9-1; Radiological Image Processing System",
+      "brand": "INTELERAD MEDICAL SYSTEMS INCORPORATED",
+      "description": "Software issue which may delete studies outside of defined deletion criteria",
+      "reason": "Software issue which may delete studies outside of defined deletion criteria",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of Alabama, Arizona, California, Colorado, Connecticut, Illinois, Indiana, Kentucky, Missouri, New Hampshire, New Jersey, North Carolina, Oregon, Wyoming.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "1) PACS-5-2-1, R43 to R97, 1st affected release date 2021/12/15; 2) PACS-5-3-1, R29 to R132, 1st affected release date 2021/12/08; 3) PACS-5-4-1, R13 to R112, 1st affected release date 2021/12/13; 4) PACS-5-5-1, R1 to R97, 1st affected release date 2022/01/05; 5) PACS-5-6-1, R1 to R92, 1st affected release date 2022/07/08; 6) PACS-5-7-1, R1 to R70, 1st affected release date 2023/04/25; 7) PACS-5-8-1, R1 to R46, 1st affected release date 2024/06/18; 8) PACS-5-9-1, R1 to R21, 1st affected release date 2025/06/30.",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "IntelePACS, software application versions: 1) PACS-5-2-1; 2) PACS-5-3-1; 3) PACS-5-4-1; 4) PACS-5-5-1; 5) PACS-5-6-1; 6) PACS-5-7-1; 7) PACS-5-8-1; 8) PACS-5-9-1; Radiological Image Processing System",
+          "codes": "1) PACS-5-2-1, R43 to R97, 1st affected release date 2021/12/15; 2) PACS-5-3-1, R29 to R132, 1st affected release date 2021/12/08; 3) PACS-5-4-1, R13 to R112, 1st affected release date 2021/12/13; 4) PACS-5-5-1, R1 to R97, 1st affected release date 2022/01/05; 5) PACS-5-6-1, R1 to R92, 1st affected release date 2022/07/08; 6) PACS-5-7-1, R1 to R70, 1st affected release date 2023/04/25; 7) PACS-5-8-1, R1 to R46, 1st affected release date 2024/06/18; 8) PACS-5-9-1, R1 to R21, 1st affected release date 2025/06/30.",
+          "recallNumber": "Z-0526-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99858",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Generic Name: iLet Bionic Pancreas Generic Name: iLet ACE Pump Model/Catalog Number: BB1001 UDI-DI code: 00850050080015 Software Version: (Color Rev E v. 3.3.11; Monochromatic Rev I v. 1.6.6.). Product Description: iLet ",
+      "brand": "Beta Bionics, Inc.",
+      "description": "Certain iLet Bionic Pancreas firmware versions have a software defect that impacts an internal dose counter of the insulin pump after approximately 7 11 months of use and causes the device to stop delivering insulin. When this occurs, the pump becomes unresponsive and, after 30 minutes, triggers an \"iLet Malfunction (57)\" alarm that disables the pump until it is manually restarted. Restarting the pump temporarily resolves the issue, but the defect will eventually recur. This problem was an unintended consequence of a prior software update that was originally intended to fix a separate bug. If left untreated, interrupted insulin delivery can lead to high blood sugar (hyperglycemia) and diabetic ketoacidosis (DKA).",
+      "reason": "Certain iLet Bionic Pancreas firmware versions have a software defect that impacts an internal dose counter of the insulin pump after approximately 7 11 months of use and causes the device to stop delivering insulin. When this occurs, the pump becomes unresponsive and, after 30 minutes, triggers an \"iLet Malfunction (57)\" alarm that disables the pump until it is manually restarted. Restarting the pump temporarily resolves the issue, but the defect will eventually recur. This problem was an unintended consequence of a prior software update that was originally intended to fix a separate bug. If left untreated, interrupted insulin delivery can lead to high blood sugar (hyperglycemia) and diabetic ketoacidosis (DKA).",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot Code: Software Versions: Color Rev E v. 3.3.11; Monochromatic Rev I v. 1.6.6. The quantities of affected devices manufactured and distributed are the same and represent the total population within the scope of the recall because the affected firmware versions were both implemented in manufacturing and made available as software upgrades to devices already in distribution. UDI-DI codes: 00850050080015 Device Version: Picante Firmware: 3.3.11 Serial Numbers: A120152 A120379 A120387 A120396 A120397 A120398 A120404 A120409 A120410 A120414 A120434 A120438 A120444 A120452 A120453 A120455 A120467 A120469 A120470 A120481 A120482 A120490 A120491 A120496 A120500 A120501 A120505 A120507 A120515 A12",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: iLet Bionic Pancreas Generic Name: iLet ACE Pump Model/Catalog Number: BB1001 UDI-DI code: 00850050080015 Software Version: (Color Rev E v. 3.3.11; Monochromatic Rev I v. 1.6.6.). Product Description: iLet ACE Pump Component: Firmware for iLet ACE Pump",
+          "codes": "Lot Code: Software Versions: Color Rev E v. 3.3.11; Monochromatic Rev I v. 1.6.6. The quantities of affected devices manufactured and distributed are the same and represent the total population within the scope of the recall because the affected firmware versions were both implemented in manufacturing and made available as software upgrades to devices already in distribution. UDI-DI codes: 00850050080015 Device Version: Picante Firmware: 3.3.11 Serial Numbers: A120152 A120379 A120387 A120396 A120397 A120398 A120404 A120409 A120410 A120414 A120434 A120438 A120444 A120452 A120453 A120455 A120467 A120469 A120470 A120481 A120482 A120490 A120491 A120496 A120500 A120501 A120505 A120507 A120515 A12",
+          "recallNumber": "Z-0531-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100175",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Medline Industries, LP: 6 recalled products",
+      "brand": "Medline Industries, LP",
+      "description": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
+      "reason": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the countries of CA, FL, GA, IA, IN, KS, KY, NV, NY, and TX.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Medline Convenience Kits Containing ICU Medical IV Tubing Set Drip Chambers CARDIOVASCULAR PACK LJ-LF DYNJ49635G THORACIC ROBOTICS DYNJ908777C VASCULAR CDS DYNJ902880M CABG DYNJ906563G CABG-LF CDS984339M CARDIOVASCULAR PACK LJ-LF DYNJ49635C DYNJ49635D DYNJ49635F CAROTID DYNJ906561F HEART DRAPE L J PACK-LF DYNJ49636C DYNJ49636D DYNJ49636F VALVE DYNJ906564F",
+          "codes": "DYNJ49635G UDI-DI 10198459433498 Lots 25GMJ192 25JMB562 25JMD154 25KMJ390 25LMI005 26AMG099 26BMC955 26FMB240 26GMM881 DYNJ908777C UDI-DI 10198459725067 Lots 26GBL378 26IBG342 DYNJ902880M UDI-DI 10198459725074 Lots 26GBD412 26HBI506 DYNJ906563G UDI-DI 10198459147166 Lots 26DMG450 26DMI435 26EMD905 26EMH956 26EMI126 26FMG413 26FMK540 26GMC489 26GME547 26GML948 26IMB126 CDS984339M UDI-DI 10195327112776 Lots 24JLB060 25ALB046 25BLA290 25BLA707 25CLA832 25ELA035 25ELA189 25ELA360 25ELA988 25FLA712 25GLA653 25HLA318 25HLA417 25HLA943 DYNJ49635C UDI-DI 10193489823905 Lot 22NBF914 DYNJ49635D UDI-DI 10195327127930 Lots 22DBI912 22FMA130 DYNJ49635F UDI-DI 10195327191405 Lots 22IMD161 22IMH472 22IMI32",
+          "recallNumber": "Z-0556-2027"
+        },
+        {
+          "name": "Medline Convenience Kits Containing ICU Medical IV Tubing Set Drip Chambers 10 YEARS AND UP ADULT CIRCUIT DYNJAP9865B 8 TO 11 YEARS OLD PEDS CIRC DYNJAP9864B DENTAL RESTORATIONS DYNJ906653A DRAWER 4 ACC010373C DRAWER 5 TUBING/IV SOLUTION ACC011139 GI PRE-OP KIT DYKS1109 PRE OP KIT DYKS1363",
+          "codes": "DYNJAP9865B UDI-DI 10198459834448 Lots 26GBH739 26HBH541 DYNJAP9864B UDI-DI 10198459834455 Lots 26GBE242 26GBV351 DYNJ906653A UDI-DI 10193489494266 Lots 22KDA139 22KDB563 ACC010373C UDI-DI 10198459135200 Lots 26ADB003 26GDA433 26GDA522 ACC011139 UDI-DI 10198459721335 Lots 26EDB227 26FDA186 DYKS1109 UDI-DI 10888277791961 Lots 22AME859 22BME468 22EMF343 22FMD370 22HMG889 22JMD198 22LMF711 23EME793 23FMC718 23FMG264 23HMB550 23IME052 23IME917 23JMA359 23JMH165 23KMI308 24BMA667 DYKS1363 UDI-DI 10195327174934 Lots 22HBH422 22HBM258 22JBS992",
+          "recallNumber": "Z-0558-2027"
+        },
+        {
+          "name": "Medline Convenience Kits Containing ICU Medical IV Tubing Set Drip Chambers 10 YEARS AND UP ADULT CIRCUIT DYNJAP9865A 8 TO 11 YEARS OLD PEDS CIRC DYNJAP9864A CARDIAC ANES VCH DYNJ39265I",
+          "codes": "DYNJAP9865A UDI-DI 10888277872943 Lots 21KBB065 21LBJ200 22BBR826 22CBM921 22EBT661 22GBY067 22IBT343 23ABA861 23ABS746 23BBR456 23CBW149 23DBG905 23FBL821 23GBT937 23HBE475 23IBS302 23JBN435 23KBG660 23LBV397 24CBI254 24EBD599 24GBD178 24GBR709 24HBN932 24IBR211 24JBL083 24KBL996 25ABO991 25CBF170 25DBJ600 25EBV555 25GBD712 25HBO762 25KBB166 25KBR530 26ABB971 26ABT605 26BBT623 26EBT213 DYNJAP9864A UDI-DI 10888277872936 Lots 21KBY459 21LBM857 22CBL756 22FBH318 22GBY066 22IBT422 22JBP539 23CBI117 23DBH976 23FBF503 23GBU138 23HBU899 23KBG670 24ABU871 24EBC651 24FBH092 24GBM291 24IBR042 24KBR439 25ABP731 25CBJ267 25DBK958 25EBN627 25HBC222 25IBA257 25JBH497 25LBO431 26BBJ224 26DBR422 DYNJ39265I",
+          "recallNumber": "Z-0555-2027"
+        },
+        {
+          "name": "Medline Convenience Kits Containing ICU Medical IV Tubing Set Drip Chambers HEART DRAPE L J PACK-LF DYNJ49636G",
+          "codes": "UDI-DI 10198459227301 Lots 25BMC645 25CMC209 25EMB342 25FMC789 25GMF759 25IMA683 25LMI384 26AMJ502 26CME254 26EMB843 26GMM882 26IMG085",
+          "recallNumber": "Z-0559-2027"
+        },
+        {
+          "name": "Medline Convenience Kits Containing ICU Medical IV Tubing Set Drip Chambers INH MAJOR DYNJ912527",
+          "codes": "UDI-DI 10198459726149 Lot 26GMB442",
+          "recallNumber": "Z-0557-2027"
+        },
+        {
+          "name": "Medline Convenience Kits Containing ICU Medical IV Tubing Set Drip Chambers GI PRE-OP KIT DYKS1109A DYKS2008 DYKS2008A PRE OP KIT DYKS1363A DYKS1444 DYKS1444A",
+          "codes": "DYKS1109A UDI-DI 10195327633073 Lots 24BMI303 24CMH902 24DMH782 24EMJ112 24IMA101 24KMJ239 25BMG013 25DMI158 25FMB046 25HMA389 25IMJ135 25JMF139 25LMD671 26AME831 26CME769 26EMI937 26GMJ200 DYKS2008 UDI-DI 10198459118579 Lots 24JMG330 24JMH996 24LMF232 25AMG584 25CMG472 25CMG859 25CMI183 DYKS2008A UDI-DI 10198459326578 Lots 25DMC307 25DMH135 25EMD448 25EMG119 25FMB897 25HMJ668 26AMF398 26DMA558 26EMI933 26GMC094 26HMM635 DYKS1363A UDI-DI 10195327277284 Lots 23ABJ217 23BBU162 23CBR960 23DBQ089 23EBS184 23GBN395 23IBH961 23JBS962 23KBX468 24ABX407 24BBN787 24DBC023 24EBK802 24HBK716 24JBE039 24KBK529 25ABR551 25CBH344 25DBT733 25FBQ857 25IBI708 25KBN669 26CBG444 26EBC279 26GBJ769 DYKS1444 UDI-",
+          "recallNumber": "Z-0560-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100262",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "ARROW INTERNATIONAL, LLC: 6 recalled products",
+      "brand": "ARROW INTERNATIONAL, LLC",
+      "description": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, which may result in inflammation, thrombosis, ischemia, tissue injury, stroke, further intervention.",
+      "reason": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, which may result in inflammation, thrombosis, ischemia, tissue injury, stroke, further intervention.",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide Distribution: (US nationwide) CA, SC, GA, AZ, CO, MO, LA, AR, TX, UT, MT, IA, MA, AL, WY, NJ, VA, PA, WV, DE, OH, NE, IN, FL, TN, NY, NH, MS, MD, MI, KS, NM, KY, OK, ME, NC, ID, WA, HI, NV, RI, OR, VT, IL, WI, SD, MN, DC, CT; (OUS countries of): Australia, Brunei, Canada, Chile, China, Colombia, India, Japan, South Korea, Mexico, Malaysia, Nepal, New Zealand, Philippines, Singapore, Thailand, Taiwan, and Vietnam.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Pressure Injectable Arrowg+ard Blue Advance One-Lumen PICC Kit pre-loaded with Arrow VPS Precision Stylet, REF: ASK-45541-CHS; Pressure Injectable Arrowg+ard Blue Advance Two-Lumen PICC Kit pre-loaded with Arrow VPS Precision Stylet, REF: ASK-45552-CHS; Pressure Injectable Arrowg+ard Blue Advance One-Lumen PICC with 130 cm Hydrophilic-Coated Nitinol Guidewire, REF: PR-45541-HPHNL",
+          "codes": "REF/UDI-DI/Lot: ASK-45541-CHS/10801902223477/33F26A1422; ASK-45552-CHS/10801902223484/33F26A1395, 33F26G0411; PR-45541-HPHNL/10801902215786, 10801902188516/33F25B0399, 33F25G0030, 33F26A0137, 33F26B0738, 33F26C0475, 33F26D0315, 33F26E0189, 33F26F0344, 33F26G0135;",
+          "recallNumber": "Z-0498-2027"
+        },
+        {
+          "name": "Pressure Injectable Arrowg+ard Blue Advance One-Lumen JACC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: JRT-43541-HPHNM; Pressure Injectable Arrowg+ard Blue Advance Three-Lumen JACC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: JRT-43563-HPHNM; Pressure Injectable Arrowg+ard Blue Advance Two-Lumen JACC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: JRT-43552-HPHNM",
+          "codes": "REF/UDI-DI/Lot: JRT-43541-HPHNM/10801902188646/33F26B0042; JRT-43563-HPHNM/10801902188653/33F26B0312; JRT-43552-HPHNM/10801902188387/33F24L0169, 33F26B0026, 33F26C0089, 33F26E0341",
+          "recallNumber": "Z-0503-2027"
+        },
+        {
+          "name": "Arrow Marked Guidewire Hydrophilic-Coated Nitinol, REF: PW-16130-HN, PW-18080-HN; Arrow Marked Guidewire Hydrophilic-Coated Stainless Steel, REF: PW-18080-HS",
+          "codes": "REF/UDI-DI/Lot: PW-16130-HN/10801902198454/9009415807, 9009904088, 9009904222, 9010049063, 9010231250, 9010263357, 9010385479, 9010597691, 9010862144, 9014937817, 9014965239, 9015165211, 9015540289, 9017299759, 9017600765, 9017704999, 9018380779, 9018819619, 9020445153, 9021346112; PW-18080-HN/10801902198461/9009092217, 9009415801, 9009415803, 9009415804, 9009415806, 9009791247, 9009791255, 9009841780, 9009841782, 9009841783, 9009862528, 9010023487, 9010142293, 9010231248, 9010385477, 9010597685, 9010805397, 9014671424, 9014695804, 9014843191, 9015119844, 9015791555, 9016851511, 9016971267, 9017106139, 9017188555, 9017261912, 9017299806, 9017349872, 9017600754, 9017669852, 9017842462, 901801",
+          "recallNumber": "Z-0499-2027"
+        },
+        {
+          "name": "Pressure Injectable Arrowg+ard Blue Advance Two-Lumen PICC Kit pre-loaded with Arrow VPS Precision Stylet, REF: ASK-45052-MC",
+          "codes": "REF/UDI-DI/Lot: ASK-45052-MC/10801902223347/33F25G0463, 33F26D0568",
+          "recallNumber": "Z-0502-2027"
+        },
+        {
+          "name": "Pressure Injectable Three-Lumen PICC with 80 cm Wire, REF: PR-34063-HPHNM, PR-35052-HPHNM",
+          "codes": "REF/UDI-DI/Lot: PR-34063-HPHNM/10801902195637/33F25A0361, 33F25B0323, 33F25E1160, 33F26B0046; PR-35052-HPHNM/10801902192643/33F24M0060, 33F24M0083, 33F25A0372, 33F25B0072, 33F25C0516, 33F25C0560, 33F25C0602, 33F25D0024, 33F25D0074, 33F25D0212, 33F25E0323, 33F25E0336, 33F25E0351, 33F25F0470, 33F25G0644, 33F25H0343, 33F25H0716, 33F25H0874, 33F25J1046, 33F25K0217, 33F25M0505, 33F26A0259, 33F26A1286, 33F26B0691, 33F26C0715, 33F26D0270, 33F26D0427, 33F26E0621, 33F26E0708",
+          "recallNumber": "Z-0501-2027"
+        },
+        {
+          "name": "Pressure Injectable Arrowg+ard Blue Advance One-Lumen PICC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: PR-45541-HPHNM; Pressure Injectable Arrowg+ard Blue Advance Three-Lumen PICC with 130 cm Hydrophilic-Coated Nitinol Guidewire, REF: PR-45563-HPHNL; Pressure Injectable Arrowg+ard Blue Advance Two-Lumen PICC with 130 cm Hydrophilic-Coated Nitinol Guidewire, REF: PR-45552-HPHNL; Pressure Injectable Arrowg+ard Blue Advance Two-Lumen PICC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: PR-45552-HPHNM, PR-45563-HPHNM; Pressure Injectable One-Lumen PICC, REF: PR-35541-NL; Pressure Injectable One-Lumen PICC with 130 cm Wire, REF: PR-34041-NL, PR-35541-HPHNL; Pressure Injectable One-Lumen PICC with 80 cm Wire, REF: PR-34041-HPHNM, PR-34041-NM, PR-35041-HPHNM, PR-35541-HPHNM; Pressure Injectable Three-Lumen PICC, REF: PR-34063-NM, PR-35563-NL; Pressure Injectable Three-Lumen PICC with 130 cm Wire, REF: PR-34063-NL, PR-35563-HPHNL; Pressure Injectable Three-Lumen PICC with 80 cm Wire, REF: PR-35563-HPHNM; Pressure Injectable Two-Lumen PICC, REF: PR-34052-NM, PR-35552-NL; Pressure Injectable Two-Lumen PICC with 130 cm Wire, REF: PR-34052-NL, PR-35552-HPHNL; Pressure Injectable Two-Lumen PICC with 80 cm Wire, REF: PR-34052-HPHNM, PR-35552-HPHNM",
+          "codes": "REF/UDI-DI/Lot: PR-45541-HPHNM/10801902215847/33F25B0397, 33F25D0286, 33F25J1024, 33F26B0704, 33F26E0190; PR-45563-HPHNL/10801902215809, 10801902188530/33F25B0394, 33F25C0409, 33F25D0686, 33F25E0345, 33F25H0230, 33F26B0091, 33F26C0570, 33F26D0436, 33F26E0192, 33F26G0312, 33F26H0514; PR-45552-HPHNL/10801902215793/33F25C0001, 33F25C0068, 33F25C0566, 33F25D0022, 33F25K0383, 33F25M0506, 33F26C0055, 33F26D0070, 33F26D0553, 33F26E0582, 33F26G0136, 33F26G1061, 33F26H0677, 33S24B0614, 33S25B0614; PR-45552-HPHNM/10801902188554/33F25B0395, 33F25B0402, 33F25C0059, 33F25D0075, 33F25H0305, 33F26A0045, 33F26C0476, 33F26C0523, 33F26D0672, 33F26E0188, 33F26F0608, 33F26G0134, 33F26G0458, 33F26G0956, 33F26H02",
+          "recallNumber": "Z-0500-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100287",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Maquet Cardiopulmonary Gmbh: 5 recalled products",
+      "brand": "Maquet Cardiopulmonary Gmbh",
+      "description": "An issue can cause the device to stop charging the battery after the battery operation mode has been utilized. Further investigation identified a software problem.",
+      "reason": "An issue can cause the device to stop charging the battery after the battery operation mode has been utilized. Further investigation identified a software problem.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the countries of Angola, Australia, Austria, Azerbaijan, Bahamas, Bangladesh, Belgium, Bosnia and Herzegovina, Brazil, Brunei Darussalam, Bulgaria, Canada, Cayman Islands, Chile, China, Colombia, Costa Rica, Croatia, Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Greece, Hong Kong, Hungary, Iceland, India, Iran, Iraq, Ireland, Israel, Italy, Japan, Jordan, Kenya, Korea, Republic of (South Korea), Luxembourg, Macao, Malaysia, Mauritania, Mexico, Moldova, Republic of, Netherlands, New Zealand, Nicaragua, Norway, Oman, Pakistan, Philippines, Poland, Portugal, Qatar, Romania, Russian Federation, Saudi Arabia, Singapore, Slovakia, Slovenia, South Africa, Spain, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Republic Of China, Thailand, Turkey, Ukraine, United Arab Emirates, United Kingdom, Uruguay, Venezuela, Vietnam.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "ROTAFLOW Centrifugal Pump System; RotaFlow English EU-Plug ICU; Model Number: 701051696; Software Version: 1.4 (RotaFlow Power Supply Unit);",
+          "codes": "Model Number: 701051696; UDI-DI: 4037691682297; ***All serial numbers affected***",
+          "recallNumber": "Z-0545-2027"
+        },
+        {
+          "name": "ROTAFLOW Centrifugal Pump System; RotaFlow English/US US-Plug ICU; Model Number: 701051712; Software Version: 1.4 (RotaFlow Power Supply Unit);",
+          "codes": "Model Number: 701051712; UDI-DI: 4037691679013; ***All serial numbers affected***",
+          "recallNumber": "Z-0544-2027"
+        },
+        {
+          "name": "ROTAFLOW Centrifugal Pump System; MCP00706303#RotaFlow En/North Am US-Plug; Model Number: 701046412; Software Version: 1.4 (RotaFlow Power Supply Unit);",
+          "codes": "Model Number: 701046412; UDI-DI: N/A; ***All serial numbers affected***",
+          "recallNumber": "Z-0543-2027"
+        },
+        {
+          "name": "ROTAFLOW Centrifugal Pump System; MCP00706035#RotaFlow English/US US-Plug; Model Number: 701043292; Software Version: 1.4 (RotaFlow Power Supply Unit);",
+          "codes": "Model Number: 701043292; UDI-DI: 4037691562445; ***All serial numbers affected***",
+          "recallNumber": "Z-0542-2027"
+        },
+        {
+          "name": "ROTAFLOW Centrifugal Pump System; MCP00706053#RotaFlow Portuguese EU-Plug; Model Number: 701043298; Software Version: 1.4 (RotaFlow Power Supply Unit);",
+          "codes": "Model Number: 701043298; UDI-DI: 4058863018713; ***All serial numbers affected***",
+          "recallNumber": "Z-0546-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100312",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Incisive CT, Product Codes: 728143, and 728144.",
+      "brand": "Philips Healthcare (Suzhou) Co., Ltd.",
+      "description": "Philips has identified software issues on Philips Incisive CT system with software V4.5 and/or VS.0 that could affect the Precise Position function and/or Bolus Tracking exam of your CT system{s).",
+      "reason": "Philips has identified software issues on Philips Incisive CT system with software V4.5 and/or VS.0 that could affect the Precise Position function and/or Bolus Tracking exam of your CT system{s).",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "U.S. and U.S. Territories.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDIs: (01)00884838085015, and (01)00884838105508",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Incisive CT, Product Codes: 728143, and 728144.",
+          "codes": "UDIs: (01)00884838085015, and (01)00884838105508",
+          "recallNumber": "Z-0410-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100151",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Abbott Diabetes Care, Inc.: 3 recalled products",
+      "brand": "Abbott Diabetes Care, Inc.",
+      "description": "Due to two issues: 1. Security vulnerability issue. 2. Extended Signal Loss - users may experience extended signal loss, meaning their sensor loses connection with the app and does not reconnect.",
+      "reason": "Due to two issues: 1. Security vulnerability issue. 2. Extended Signal Loss - users may experience extended signal loss, meaning their sensor loses connection with the app and does not reconnect.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the countries of Andorra, Austria, Belgium, Switzerland, Germany, Denmark, Spain, Finland, France, United Kingdom, Italy, Lichtenstein, Luxembourg, Netherlands, Norway, San Marino, Sweden, Qatar, Saudi Arabia, Australia, New Zealand, and Canada.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Lingo Biosensor App Model/Catalog Number: 78783-01 UDI-DI code: 00357599849009 Software versions: Versions 1.6.0 through 1.12.2 Model/Catalog Number: 78782-01 UDI-DI code: 00357599850005 Software versions: Versions 1.9.0 through 1.12.2 The Lingo Glucose System is an over-the-counter (OTC) integrated Continuous Glucose Monitor (iCGM) intended to continuously measure, record, analyze and display glucose values in people 18 years and older not on insulin.",
+          "codes": "Model/Catalog Number: 78783-01 UDI-DI code: 00357599849009 Lot/Serial Numbers: N/A Software versions: Versions 1.6.0 through 1.12.2 Model/Catalog Number: 78782-01 UDI-DI code: 00357599850005 Lot/Serial Numbers: N/A Software versions: Versions 1.9.0 through 1.12.2",
+          "recallNumber": "Z-0537-2027"
+        },
+        {
+          "name": "Libre App Model/Catalog Number: 78745-01 UDI-DI code: 00357599840006 Software versions: Versions 1.1.0 through 1.4.0 Model/Catalog Number: 78746-01 UDI-DI code: 00357599850005 Software versions: Versions 1.1.0 through 1.4.0 The FreeStyle Libre 3 Continuous Glucose Monitoring System is a real time continuous glucose monitoring (CGM) device with alarms capability indicated for the management of diabetes in persons age 4 and older. It is intended to replace blood glucose testing for diabetes treatment decisions, unless otherwise indicated.",
+          "codes": "Model/Catalog Number: 78745-01 UDI-DI code: 00357599840006 Lot/Serial Numbers: N/A Software versions: Versions 1.1.0 through 1.4.0 Model/Catalog Number: 78746-01 UDI-DI code: 00357599841003 Lot/Serial Numbers: N/A Software versions: Versions 1.1.0 through 1.4.0",
+          "recallNumber": "Z-0538-2027"
+        },
+        {
+          "name": "FreeStyle Libre 3 App Software versions: Versions 3.2.0 through 3.6.8 Model/Catalog Number: 72077-01 UDI-DI code: 00357599817008 Model/Catalog Number: 72075-01 UDI-DI code: 00357599816001 The FreeStyle Libre 3 Continuous Glucose Monitoring System is a real time continuous glucose monitoring (CGM) device with alarms capability indicated for the management of diabetes in persons age 4 and older. It is intended to replace blood glucose testing for diabetes treatment decisions, unless otherwise indicated.",
+          "codes": "Model/Catalog Number: 72077-01 UDI-DI code: 00357599817008 Serial/Lot Numbers: N/A Software Versions: Versions 3.2.0 through 3.6.8 Model/Catalog Number: 72075-01 UDI-DI code: 00357599816001 Serial/Lot Numbers: N/A Software Versions: Versions 3.2.0 through 3.6.7",
+          "recallNumber": "Z-0536-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100344",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Medline SENSICARE PI Surgical Gloves, Size 9.0 MSG9090H, Item Number PI-SG-MED-OW-OPI, Medline Product Number/SKU MSG9090 (MSG9090H)",
+      "brand": "Medline Industries, LP",
+      "description": "Product did not undergo the required sterilization.",
+      "reason": "Product did not undergo the required sterilization.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of MN, ID, MI, WI, MO, KS, IN, IL, SD.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI 10888277347939 (each) 40888277347930 (case), lot number 5110336890",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Medline SENSICARE PI Surgical Gloves, Size 9.0 MSG9090H, Item Number PI-SG-MED-OW-OPI, Medline Product Number/SKU MSG9090 (MSG9090H)",
+          "codes": "UDI 10888277347939 (each) 40888277347930 (case), lot number 5110336890",
+          "recallNumber": "Z-0562-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100133",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Boston Scientific Corporation: 6 recalled products",
+      "brand": "Boston Scientific Corporation",
+      "description": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, reduced blood flow, arrhythmia, myocardial infarction, cardiac arrest, and other serious injury.",
+      "reason": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, reduced blood flow, arrhythmia, myocardial infarction, cardiac arrest, and other serious injury.",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and Territories and the countries of EMEA, Canada, Japan, LATAM and Asia Pacific countries/regions.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "OptiCross 6 Coronary Imaging Catheter, Material Numbers/UPN: H7495181260, H7495181160, H7495181360, H7495181460",
+          "codes": "GTIN: 08714729904779, 08714729904762, 08714729904755, 08714729904717, 00191506035433, 00191506035440; All non-expired batches",
+          "recallNumber": "Z-0509-2027"
+        },
+        {
+          "name": "OptiCross HD Coronary Imaging Catheter, Material Numbers/UPN: H74939352010, H74939352020, H74939352030, H74939352040, H74939352050, H74939352060",
+          "codes": "GTIN: 08714729960744, 08714729960751, 08714729960768, 08714729960737, 00191506035419, 00191506035426; All non-expired batches",
+          "recallNumber": "Z-0510-2027"
+        },
+        {
+          "name": "OptiCross Coronary Imaging Catheter, Material Numbers/UPN: H749518100, H749518120, H749518080120, H749518110, H749518130, H749518140",
+          "codes": "GTIN: 08714729842248, 08714729890393, 08714729841531, 08714729938415, 08714729847878, 00191506035396, 00191506035402; All non-expired batches",
+          "recallNumber": "Z-0508-2027"
+        },
+        {
+          "name": "OptiCross 18 Peripheral Imaging Catheter, Material Numbers/UPN: H7493932800180, H749305900180, H7493932700180",
+          "codes": "GTIN: 08714729904366, 08714729904809, 08714729904748; All non-expired batches",
+          "recallNumber": "Z-0512-2027"
+        },
+        {
+          "name": "OptiCross 6 HD Coronary Imaging Catheter, Material Numbers/UPN: H74939354050, H74939354060, H74939354080, H74939354090, H74939354100",
+          "codes": "GTIN: 08714729960782, 08714729960799, 08714729960805, 08714729960775, 00191506035457, 00191506035464; All non-expired batches",
+          "recallNumber": "Z-0511-2027"
+        },
+        {
+          "name": "OptiCross 35 Peripheral Imaging Catheter, Material Numbers/UPN: H7493932800350, H7493932801350, H7493932802350",
+          "codes": "GTIN: 08714729984542, 08714729997153, 08714729997160; All non-expired batches",
+          "recallNumber": "Z-0513-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100107",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "FlexLab X; Model/Version: FXX; Component (Description): 1. MEE0074 (Power Cable End Plug at the Automation Track Head, at T Turn Module and L Turn Module), 2. MEE0075 (Power Cable End Socket at the Automation Track Head,",
+      "brand": "Inpeco S.A.",
+      "description": "Certain power cables used in the system may have loose electrical connections due to screws or terminals that were not tightened to the required level. This could affect one or more of the cable's internal wires, and may result in the system malfunctioning, causing delays in sample processing or potentially injuring laboratory staff.",
+      "reason": "Certain power cables used in the system may have loose electrical connections due to screws or terminals that were not tightened to the required level. This could affect one or more of the cable's internal wires, and may result in the system malfunctioning, causing delays in sample processing or potentially injuring laboratory staff.",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution in the states of MO and the countries of Denmark, Egypt, France, Greece, Hungary, Italy, Japan, Malaysia, Netherlands, Romania, Saudi Arabia, Spain, Switzerland, Turkey.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Model/Version: FXX; UDI-DI: 07640172344002; Serial Numbers: FXX.0062, FXX.0065, FXX.0067, FXX.0068, FXX.0069, FXX.0070, FXX.0071, FXX.0072, FXX.0073, FXX.0074, FXX.0075, FXX.0076, FXX.0077, FXX.0082, FXX.0083, FXX.0084, FXX.0085, FXX.0086, FXX.0087, FXX.0088, FXX.0089, FXX.0090, FXX.0092, FXX.0093, FXX.0098, FXX.0099, FXX.0100, FXX.0101, FXX.0103, FXX.0104, FXX.0105, FXX.0106, FXX.0107, FXX.0108, FXX.0110;",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "FlexLab X; Model/Version: FXX; Component (Description): 1. MEE0074 (Power Cable End Plug at the Automation Track Head, at T Turn Module and L Turn Module), 2. MEE0075 (Power Cable End Socket at the Automation Track Head, at T Turn Module and L Turn Module), 3. MEE0082 (Power Cable Central Power Junction Box at the Automation Track and Track T Module);",
+          "codes": "Model/Version: FXX; UDI-DI: 07640172344002; Serial Numbers: FXX.0062, FXX.0065, FXX.0067, FXX.0068, FXX.0069, FXX.0070, FXX.0071, FXX.0072, FXX.0073, FXX.0074, FXX.0075, FXX.0076, FXX.0077, FXX.0082, FXX.0083, FXX.0084, FXX.0085, FXX.0086, FXX.0087, FXX.0088, FXX.0089, FXX.0090, FXX.0092, FXX.0093, FXX.0098, FXX.0099, FXX.0100, FXX.0101, FXX.0103, FXX.0104, FXX.0105, FXX.0106, FXX.0107, FXX.0108, FXX.0110;",
+          "recallNumber": "Z-0550-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100015",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Generic Name: ESENTA Generic Name: Stomahesive Paste Model/Catalog Number: 183910 Software Version: N/A Product Description: StomahesiveÂ¿ Paste is a hydrocolloid based protective barrier. It is designed for use in conju",
+      "brand": "ConvaTec, Inc",
+      "description": "Due to quality issue involving presence of foreign material in product.",
+      "reason": "Due to quality issue involving presence of foreign material in product.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - U.S. Nationwide distribution including in the states of Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nebraska, Nevada, New Jersey, New Mexico, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Virginia, Washington, West Virginia, and Wisconsin. The countries of Argentina, Bahrain, Belgium, Bosnia-Herz, Brazil, Canada, Chile, China, Colombia, Croatia, Czech Republic, Denmark, Ecuador, Estonia, Finland, Germany, Greece, Hong Kong, Hungary, Iceland, India, Iran, Ireland, Israel, Italy, Kenya, Lebanon, Lithuania, Luxembourg, Macedonia, Malta, Mexico, Netherlands, New Zealand, Norway, Poland, Portugal, Qatar, Romania, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Thailand, Tunisia, Turkey, United Kingdom, and UAE",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot Code: US Affected Product Only Product Name: ESENTA S/HESIVE PASTE 1TUBEX56.7G Primary UDI: 00768455209255 Product Code: 183910 Lot: 5J04201, 5K00858, 5L00433, 5L02930, 6A03082, 6B00827, 6E01386, 6E03598",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: ESENTA Generic Name: Stomahesive Paste Model/Catalog Number: 183910 Software Version: N/A Product Description: StomahesiveÂ¿ Paste is a hydrocolloid based protective barrier. It is designed for use in conjunction with StomahesiveÂ¿ and DurahesiveÂ¿ skin barrier/ wafers in the protection of the skin around the stoma. It is used as a filler or caulking substance to increase skin barrier wear time by providing a flat pouching surface and helping prevent leakage under the skin barrier. Component: N/A",
+          "codes": "Lot Code: US Affected Product Only Product Name: ESENTA S/HESIVE PASTE 1TUBEX56.7G Primary UDI: 00768455209255 Product Code: 183910 Lot: 5J04201, 5K00858, 5L00433, 5L02930, 6A03082, 6B00827, 6E01386, 6E03598",
+          "recallNumber": "Z-0553-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100129",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Medline Industries, LP: 7 recalled products",
+      "brand": "Medline Industries, LP",
+      "description": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed accessories.",
+      "reason": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed accessories.",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US distribution nationwide, including Puerto Rico. OUS distribution to the following countries/territories: AMERICAN SAMOA CANADA CAYMAN ISLANDS CHILE CHINA COSTA RICA EL SALVADOR GUAM HONDURAS INDIA MEXICO NICARAGUA PANAMA SAUDI ARABIA TRINADAD AND TOBAGO TURKS AND CAICOS UAE VIETNAM VIRGIN ISLANDS",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Medline Brand beds, including homecare beds, bariatric beds, and long-term-care beds, and their associated pendants, accessories, replacement parts, and bed-containing order packages BAR,ASSIST,FLIP DOWN FOR FCE1232 BED FCE1232ABN DBD-ADJUSTABLE LENGTH HOME STYLE,3 BAR1 MDS89696N",
+          "codes": "ALL LOTS. FCE1232ABN UDI-DI 40884389106427 MDS89696N UDI-DI 193489003133",
+          "recallNumber": "Z-0480-2027"
+        },
+        {
+          "name": "Medline Brand beds, including homecare beds, bariatric beds, and long-term-care beds, and their associated pendants, accessories, replacement parts, and bed-containing order packages ALTERRA MAXX UNIVERSAL BED FCEALTMAXX BED ONLY, FCE1130, HI/LOW FCE1130B BED ONLY,4-MOTOR,HI/LOW,34.5W,LOCK FCE1385B DBD-ALTERRA QUICK RELEASE SIDE RAILS FCEQRSIDE DBD-BED ONLY, 3-MOTOR, FULL ELEC., 34.5\" FCE1100B DBD-BED ONLY,4-MOTOR,HI/HOW,39\"W FCE1233B DBD-BED ONLY,4-MOTOR,HI/LOW,34.5\",LITE FCE1200B DBD-BED ONLY,4-MOTOR,HI/LOW,34.5\"W,LOCK FCE1232BL DBD-BED ONLY,4-MOTOR,HI/LOW,34.5W FCE1232B DBD-BED PKG,SOFT RAILS,H-F,QUARTERED OAK FCE1200SRQO DBD-BED,4 MOTOR,HEAD/FOOT-QRTR OAK FCE1200NRQO DBDBED,FULL ELEC,29RAILS,H-F,QUARTERED FCE1100QO DBD-BED,FULL ELEC,HI/LOW,CENTRAL LK,5 FN FCE1232BL-5 DBD-BED,HI/LOW,LOCK, H-F BOARD, QRTR OAK FCE1232BLNRQO DBD-BED,HI-LOW,ELECT,ALTERRA,CONTAINER O FCE1232BX DBD-BED,PKG,HI/LOW,LOCK,H-F BOARD,QRTR FCE1385NRQO DBD-BED,PKG,HI-LOW,29RLS,H-F BOARD,QTRD FCE1232QO DBD-BED,PKG,HI-LOW,H-F BOARD,QTRD OAK FCE1232NRQO DBD-BED,PKG,HI-LOW,SFTRLS,H-F BOARD,QTRD FCE1232SRQO DBD-BED,PKG,LOCK,SOFT RLS,H-F BOARD,AM C FCE1130SRAC DBD-BED,PKG,LOCK,SOFT RLS,H-F BOARD,QTRD FCE1130SRQO FCE1385SRQO DBD-BED,PKG,MAXX,SOFT RLS, SOLAR OAK HFB FCEALTMAXXQO DBD-BED,PKG,SOFT RLS,36\" HFB CHERRY,42\"W FCE1385QC2 DBD-BED,PKG,SOFT RLS,36\" HFB OAK,42\"W KI FCE1385QC1 DBD-RAIL, XTRA TALL(SOLD AS PAIR),F/FCE FCE1232RSRXT DBD-RAIL,SIDE,HEAD SECTION,SOLD AS PAIR FCE1232RSR DBS-BED ONLY,4-MOTOR,HI/LOW,39\"W,L FCE1233BL DBS-BEDPKG,LOCK,SOFT RLS,H-F BOARD,QTRD FCE1232BLSRQO RAIL,SIDE,HEAD SECTION,SOFT TOUCH FCE1232RSRN",
+          "codes": "FCEALTMAXX UDI-DI 10888277651838 FCE1130B UDI-DI 10888277694521 FCE1385B UDI-DI 10888277100022 FCEQRSIDE UDI-DI 10884389104507 FCE1100B UDI-DI 10080196313709 FCE1233B UDI-DI 40884389106496 FCE1200B UDI-DI 10080196564606 FCE1232BL UDI-DI 40884389117270 FCE1232B UDI-DI 40080196289067 FCE1200SRQO UDI-DI 10888277195684 FCE1200NRQO UDI-DI 10884389195680 FCE1100QO UDI-DI 10888277145016 FCE1232BL-5 UDI-DI 10080196995363 FCE1232BLNRQO UDI-DI 10884389195697 FCE1232BX No UDI-DI (Discontinued) FCE1385NRQO UDI-DI 10888277136939 FCE1232QO UDI-DI 10888277145030 FCE1232NRQO UDI-DI 10884389195703 FCE1232SRQO UDI-DI 10888277195707 FCE1130SRAC No UDI-DI (Discontinued) FCE1130SRQO No UDI-DI (Discontinued) FCE1",
+          "recallNumber": "Z-0475-2027"
+        },
+        {
+          "name": "Medline Brand beds, including homecare beds, bariatric beds, and long-term-care beds, and their associated pendants, accessories, replacement parts, and bed-containing order packages DBD-36X77X6 BEHAVIORAL FOCONVOLUTED MATT MSC36776BEHAV DBD-36X80X6 BEHAVIORAL FOCONVOLUTED MATT MSC36806BEHAV DBD-ENTENDER,MATTRESS,NYLEX, 48X5X10 MDTGAP48510 DBD-ENTENDER,MATTRESS,NYLEX, 54X5X10 MDTGAP54510 DBD-ENTENDER,MATTRESS,NYLEX, 54X5X6 MDTGAP5456 DBD-FOAM 42X80 FOAM/BOXSPRING MDT23FSET4280 DBD-FOAM MATTRESS 36X80 MSCADV80NC DBD-FOAM MATTRESS, 36X80X5 MSCADV805GC DBD-KIT, EXTENDS 39\" MATTRESS INTO 48\" M MDTEXT48KIT DBD-KIT, EXTENDS 39\" MATTRESS INTO 54\" M MDTEXT54KIT DBD-MAT, FOAM, NYLEX, NO VENTS, 35X80X3 MDT35803F DBD-MATT. ODYSSEY ELITE W/FIRE BAR. 36X8 MDT360084FBA DBD-MATTRESS ADVANTAGE CON 36X76X7 ARMGR MSCCON176A MSCCON176ARE DBD-MATTRESS ADVANTAGE CON 36X80X7 ARMGR MSCCON180ARE DBD-MATTRESS ADVANTAGE CON 36X84X7 ARMGR MSCCON184A MSCCON184ARE DBD-MATTRESS BARI ADV GRAPHITE 1000# 47X MSCADVG8B4280 DBD-MATTRESS BARIATRIC, 1000LB,RE,48X80 MDT23B148807R DBD-MATTRESS BARIATRIC, 1000LBS,F/B,54X8 MDT23B154807F DBD-MATTRESS CVR,ADVANTAGE BARI,800LB.,3 MSCADV8B3580C DBD-MATTRESS CVR,ADVANTAGE BARI,800LB.,4 MSCADV8B488C DBD-MATTRESS EXTENDER, 35X8X4 MDTEXTEND8 DBD-MATTRESS EXTENDER, FIRM, 3X80X6, NYL MDT239945 DBD-MATTRESS GAP PROTECTOR 36\" 6\"HIGH MDT23NOGAP2 DBD-MATTRESS GAP PROTECTOR 80\"LONG 6\"HIG MDT23NOGAP DBD-MATTRESS GEN,BULK SLCT BARI,42X80,RE MSCGENB4280RN DBD-MATTRESS GEN,BULK SLCT BARIMATT,39X8 MSCGENB3980X DBD-MATTRESS GEN,BULK SLCT BARIMATT,42X8 MSCGENB4280X MSCGENB4284X DBD-MATTRESS GEN,BULK SLCT BARIMATT,48X8 MSCGENB4880X DBD-MATTRESS GEN,BULK SLCT BARIMATT,54X8 MSCGENB5480X DBD-MATTRESS GEN,CTM SLCT BARIMATT,39X80 MSCGENB3980 DBD-MATTRESS GEN,CTM SLCT BARIMATT,42X80 MSCGENB4280 MSCGENB4280R MSCGENB4280RX MSCGENBAR542F DBD-MATTRESS GEN,CTM SLCT BARIMATT,42X84 MSCGENB4284 MSCGENB4284R MSCGENB4284RX DBD-MATTRESS GEN,CTM SLCT BARIMATT,42X86 MSCGENB4286X DBD-MATTRESS GEN,CTM SLCT BARIMATT,48X80 MSCGENB4880 MSCGENBAR148F DBD-MATTRESS GEN,CTM SLCT BARIMATT,48X86 MSCGENB4886X DBD-MATTRESS GEN,CTM SLCT BARIMATT,54X80 MSCGENB5480 DBD-MATTRESS NYLEX PREVENT F/B 36X80X6 MDT239980FA DBD-MATTRESS ODYSSEY ELITE 80\" RE/FB MDT360080REF DBD-MATTRESS ODYSSEY ELITE 84\" RE/FB MDT360084REF DBD-MATTRESS ODYSSEY ELITE, 36X76 FB MDT360076FBA DBD-MATTRESS THERATECH 5500 36X80X6.5 MSCT5580 DBD-MATTRESS THERATECH 5500 36X80X6.5, R MSCT5580R DBD-MATTRESS THERATECH 5500,29X72X6.5\",P MSCT5572PSYC DBD-MATTRESS THERATECH 5500,30X74X6.5\" MSCT553074 DBD-MATTRESS THERATECH 5500,34X84X6\" MSCT553484 DBD-MATTRESS THERATECH 5500,35X80X6\" MSCT5535806 DBD-MATTRESS THERATECH 5500,35X84X6.5\" MSCT553584 DBD-MATTRESS THERATECH 5500,36X75X6.5\" MSCT5575 DBD-MATTRESS THERATECH 5500,36X78X6.5,AR MSCT5578A DBD-MATTRESS THERATECH 5500,36X79X6.5\" MSCT5579 DBD-MATTRESS THERATECH 5500,37X79X6.5\" MSCT553779 DBD-MATTRESS THERATECH 5500,38X82X6.5\",P MSCT5582PSY DBD-MATTRESS THERATECH 5500,39X80X6.5 MSCT553980 DBD-MATTRESS TWIN NYLEX II CONV. FB 39X7 MDT23117539F DBD-MATTRESS W/RAISE EDGE,ADVTGE,36X80X5 MSCADV0380FSR DBD-MATTRESS, 31X88X6 PSYCH MSC31886PSY DBD-MATTRESS, ADV DIRECT, HOMECARE, 36X3 MSCADVDR3636 DBD-MATTRESS, ADVANTAGE, CON, 60X80X7, R MSCCON6080 DBD-MATTRESS, ADVANTAGE, GROUP I, 36X76X MSCADV0376F DBD-MATTRESS, ADVANTAGE, GROUP I, 36X80X MSCADV0380F MSCADV0380FS DBD-MATTRESS, ADVANTAGE, GROUP I, 36X84X MSCADV0384F DBD-MATTRESS, ADVANTAGE, HOMECARE, 36X80 MSCADVHC80 DBD-MATTRESS, ADVANTAGE300, 36X80X6, FB MSCADV0380FR DBD-MATTRESS, BARIATRIC, 1000LB, FIRE B, MDT23B139807F DBD-MATTRESS, BARIATRIC, 650LBS F/B, 48X MDT23B548846F DBD-MATTRESS, BARIATRIC,42X80, RE, 650LB MDT23B542806R DB",
+          "codes": "ALL LOTS. MSC36776BEHAV No UDI-DI (Discontinued) MSC36806BEHAV No UDI-DI (Discontinued) MDTGAP48510 UDI-DI 10080196382354 MDTGAP54510 UDI-DI 10080196382385 MDTGAP5456 UDI-DI 10080196382392 MDT23FSET4280 No UDI-DI (Discontinued) MSCADV80NC No UDI-DI (Discontinued) MSCADV805GC No UDI-DI (Discontinued) MDTEXT48KIT No UDI-DI (Discontinued) MDTEXT54KIT No UDI-DI (Discontinued) MDT35803F UDI-DI 10080196372775 MDT360084FBA UDI-DI 10080196372911 MSCCON176A No UDI-DI (Discontinued) MSCCON176ARE No UDI-DI (Discontinued) MSCCON180ARE No UDI-DI (Discontinued) MSCCON184A No UDI-DI (Discontinued) MSCCON184ARE No UDI-DI (Discontinued) MSCADVG8B4280 No UDI-DI (Discontinued) MDT23B148807R UDI-DI 100801963707",
+          "recallNumber": "Z-0477-2027"
+        },
+        {
+          "name": "Medline Brand beds, including homecare beds, bariatric beds, and long-term-care beds, and their associated pendants, accessories, replacement parts, and bed-containing order packages DBD-INFLATOR,QUICK,FOR DPS,W/ CONNECTOR MDT24QUICKD DBD-KIT LAL MAT 36X80X8, CUSH 18X18 MDT24SUPRDPSK DBD-MATTRESS ONLY, BARI, ALT PRESS, 42\" MSCAPM42MAT DBD-MATTRESS, EQUALIZE AIRE 12000, MINI MDTEMINI DBD-MATTRESS, SERENE AIR \"TRUE\" LAL 48X8 MDT24SER48 DBD-MATTRESS,BARI,ALT PRESS,42X80X10 MSCBARIAPL42 MSCBARIAPM42 DBD-MATTRESS,BARI,ALT PRESS,42X80X10, RE MSCBARIAPL42R DBD-MATTRESS,BARI,ALT PRESS,48X80X10 MSCBARIAPM48 DBD-MATTRESS,EQAIRE PLUS 12000,35X80X7, MDTEP123580A MDTEP123580AR DBD-MATTRESS,EQAIRE PLUS 12000,35X84X7, MDTEP123584A DBD-MATTRESS,EQAIRE PLUS 12000,42X80X7, MDTEP124280A MDTEP124280AR DBD-MATTRESS,EQAIRE PLUS 12000,42X84X7, MDTEP124284A MDTEP124284AR DBD-MATTRESS,EQAIRE PLUS 9000,35X80X7, A MDTEP93580A DBD-MATTRESS,EQAIRE PLUS 9000,35X80X7, R MDTEP93580AR DBD-MATTRESS,EQAIRE PLUS 9000,35X84X7, A MDTEP93584A DBD-MATTRESS,EQAIRE PLUS 9000,42X80X7, A MDTEP94280A DBD-MATTRESS,EQAIRE PLUS 9000,42X80X7, R MDTEP94280AR DBD-MATTRESS,EQAIRE PLUS 9000,42X84X7, A MDTEP94284A DBD-MATTRESS,FUSION 2K, 36X80X6 MDTFUS2K80 DBD-MATTRESS,FUSION+, 36X80X6 MDTFUSION80 DBD-MATTRESS,FUSION+,36X84X6 MDTFUSION84 DBD-MATTRESS,LOW AIR,ALTERNATING PRESS MDT24SUPRACXC DBD-MATTRESS,REPLACEMENT,SUPRA APL MDT24APLMAT DBD-MATTRESS,REPLACEMENT,SUPRA CXC MDT24CXCMAT DBD-MATTRESS,SYSTEM,A10,LAL/ALTERNATING MDT24A10 DBD-MATTRESS,SYSTEM,MEDTECH MAX,36X80X10 MDT24MEDAIRMX DBD-MATTRESS,SYSTEM,MEDTECH MAX,TRUE,36\" MDT24MEDMXRE DBD-MATTRESS,SYSTEM,MEDTECH,BARI,TRUE,42 MDT24B42 MDT24B42RN DBD-MATTRESS,SYSTEM,MEDTECH,TRUE LAL,36\" MDT24MEDAIRRN DBD-MATTRESS,SYSTEM,MEDTECH,TRUE LAL,36, MDT24MEDRE DBD-MATTRESS,SYSTEM,MEDTECH,TRUE LAL,36X MDT24MEDAIR DBD-MATTRESS,SYSTEM,SERENE,TRUE LAL,36X8 MDT24SER36 DBD-MATTRESS,SYSTEM,SERENE,TRUE LAL,42X8 MDT24SER42 DBD-MATTRESS,SYSTEM,SUPRA APL,LAL/ALT. P MDT24SUPRAAPL DBD-MATTRESS,SYSTEM,SUPRA DPS,LAL/ALT. P MDT24SUPRADPS DBD-MATTRESS,SYSTEM,SUPRA DPS,LAL/ALT.,R MDT24DPSRE DBD-OVERLAY,SYSTEM,GERI CHAIR, ALTERNATI MDT24GERIAP DBD-OVERLAY,SYSTEM,SUPRA EXO,LAL/ALT. PR MDT24SUPRAEXO DBD-PUMP FOR BARI APL ALTERNATING PRES M MSCAPLPUMP DBD-PUMP FOR BARI APM ALTERNATING PRES M MSCAPMPUMP DBD-PUMP,AIR MATTRESS,F/MDT24SUPRACXC MDT24CXCPUMP DBD-PUMP,DYNABEST,SUPRA MATTRESS MDTAPXDPUMP DBD-PUMP,REPLACEMENT,A20,LAL/ALTERNATING MDT24A20PUMP DBD-PUMP,REPLACEMENT,SUPRA EXO,LAL/ALTER MDT24EXOPUMP",
+          "codes": "ALL LOTS. MDT24QUICKD No UDI-DI (Discontinued) MDT24SUPRDPSK No UDI-DI (Discontinued) MSCAPM42MAT UDI-DI 10080196404018 MDTEMINI UDI-DI 10080196380725 MDT24SER48 UDI-DI 4713025004361 MSCBARIAPL42 UDI-DI 10080196568789 MSCBARIAPM42 UDI-DI 10080196404292 MSCBARIAPL42R No UDI-DI (Discontinued) MSCBARIAPM48 UDI-DI 10080196404308 MDTEP123580A UDI-DI 10193489086072 MDTEP123580AR UDI-DI 10193489140293 MDTEP123584A UDI-DI 10193489086089 MDTEP124280A UDI-DI 10193489105964 MDTEP124280AR UDI-DI 10193489140347 MDTEP124284A UDI-DI 10193489105971 MDTEP124284AR UDI-DI 10193489140354 MDTEP93580A UDI-DI 10193489086096 MDTEP93580AR UDI-DI 10193489140378 MDTEP93584A UDI-DI 10193489086102 MDTEP94280A UDI-DI 101",
+          "recallNumber": "Z-0476-2027"
+        },
+        {
+          "name": "Medline Brand beds, including homecare beds, bariatric beds, and long-term-care beds, and their associated pendants, accessories, replacement parts, and bed-containing order packages DBD-36X77X6 BEHAVIORAL FOCONVOLUTED MATT MSC36776BEHAV DBD-36X80X6 BEHAVIORAL FOCONVOLUTED MATT MSC36806BEHAV DBD-ENTENDER,MATTRESS,NYLEX, 48X5X10 MDTGAP48510 DBD-ENTENDER,MATTRESS,NYLEX, 54X5X10 MDTGAP54510 DBD-ENTENDER,MATTRESS,NYLEX, 54X5X6 MDTGAP5456 DBD-FOAM 42X80 FOAM/BOXSPRING MDT23FSET4280 DBD-FOAM MATTRESS 36X80 MSCADV80NC DBD-FOAM MATTRESS, 36X80X5 MSCADV805GC DBD-KIT, EXTENDS 39\" MATTRESS INTO 48\" M MDTEXT48KIT DBD-KIT, EXTENDS 39\" MATTRESS INTO 54\" M MDTEXT54KIT DBD-MAT, FOAM, NYLEX, NO VENTS, 35X80X3 MDT35803F DBD-MATT. ODYSSEY ELITE W/FIRE BAR. 36X8 MDT360084FBA DBD-MATTRESS ADVANTAGE CON 36X76X7 ARMGR MSCCON176A MSCCON176ARE DBD-MATTRESS ADVANTAGE CON 36X80X7 ARMGR MSCCON180ARE DBD-MATTRESS ADVANTAGE CON 36X84X7 ARMGR MSCCON184A MSCCON184ARE DBD-MATTRESS BARI ADV GRAPHITE 1000# 47X MSCADVG8B4280 DBD-MATTRESS BARIATRIC, 1000LB,RE,48X80 MDT23B148807R DBD-MATTRESS BARIATRIC, 1000LBS,F/B,54X8 MDT23B154807F DBD-MATTRESS CVR,ADVANTAGE BARI,800LB.,3 MSCADV8B3580C DBD-MATTRESS CVR,ADVANTAGE BARI,800LB.,4 MSCADV8B488C DBD-MATTRESS EXTENDER, 35X8X4 MDTEXTEND8 DBD-MATTRESS EXTENDER, FIRM, 3X80X6, NYL MDT239945 DBD-MATTRESS GAP PROTECTOR 36\" 6\"HIGH MDT23NOGAP2 DBD-MATTRESS GAP PROTECTOR 80\"LONG 6\"HIG MDT23NOGAP DBD-MATTRESS GEN,BULK SLCT BARI,42X80,RE MSCGENB4280RN DBD-MATTRESS GEN,BULK SLCT BARIMATT,39X8 MSCGENB3980X DBD-MATTRESS GEN,BULK SLCT BARIMATT,42X8 MSCGENB4280X MSCGENB4284X DBD-MATTRESS GEN,BULK SLCT BARIMATT,48X8 MSCGENB4880X DBD-MATTRESS GEN,BULK SLCT BARIMATT,54X8 MSCGENB5480X DBD-MATTRESS GEN,CTM SLCT BARIMATT,39X80 MSCGENB3980 DBD-MATTRESS GEN,CTM SLCT BARIMATT,42X80 MSCGENB4280 MSCGENB4280R MSCGENB4280RX MSCGENBAR542F DBD-MATTRESS GEN,CTM SLCT BARIMATT,42X84 MSCGENB4284 MSCGENB4284R MSCGENB4284RX DBD-MATTRESS GEN,CTM SLCT BARIMATT,42X86 MSCGENB4286X DBD-MATTRESS GEN,CTM SLCT BARIMATT,48X80 MSCGENB4880 MSCGENBAR148F DBD-MATTRESS GEN,CTM SLCT BARIMATT,48X86 MSCGENB4886X DBD-MATTRESS GEN,CTM SLCT BARIMATT,54X80 MSCGENB5480 DBD-MATTRESS NYLEX PREVENT F/B 36X80X6 MDT239980FA DBD-MATTRESS ODYSSEY ELITE 80\" RE/FB MDT360080REF DBD-MATTRESS ODYSSEY ELITE 84\" RE/FB MDT360084REF DBD-MATTRESS ODYSSEY ELITE, 36X76 FB MDT360076FBA DBD-MATTRESS THERATECH 5500 36X80X6.5 MSCT5580 DBD-MATTRESS THERATECH 5500 36X80X6.5, R MSCT5580R DBD-MATTRESS THERATECH 5500,29X72X6.5\",P MSCT5572PSYC DBD-MATTRESS THERATECH 5500,30X74X6.5\" MSCT553074 DBD-MATTRESS THERATECH 5500,34X84X6\" MSCT553484 DBD-MATTRESS THERATECH 5500,35X80X6\" MSCT5535806 DBD-MATTRESS THERATECH 5500,35X84X6.5\" MSCT553584 DBD-MATTRESS THERATECH 5500,36X75X6.5\" MSCT5575 DBD-MATTRESS THERATECH 5500,36X78X6.5,AR MSCT5578A DBD-MATTRESS THERATECH 5500,36X79X6.5\" MSCT5579 DBD-MATTRESS THERATECH 5500,37X79X6.5\" MSCT553779 DBD-MATTRESS THERATECH 5500,38X82X6.5\",P MSCT5582PSY DBD-MATTRESS THERATECH 5500,39X80X6.5 MSCT553980 DBD-MATTRESS TWIN NYLEX II CONV. FB 39X7 MDT23117539F DBD-MATTRESS W/RAISE EDGE,ADVTGE,36X80X5 MSCADV0380FSR DBD-MATTRESS, 31X88X6 PSYCH MSC31886PSY DBD-MATTRESS, ADV DIRECT, HOMECARE, 36X3 MSCADVDR3636 DBD-MATTRESS, ADVANTAGE, CON, 60X80X7, R MSCCON6080 DBD-MATTRESS, ADVANTAGE, GROUP I, 36X76X MSCADV0376F DBD-MATTRESS, ADVANTAGE, GROUP I, 36X80X MSCADV0380F MSCADV0380FS DBD-MATTRESS, ADVANTAGE, GROUP I, 36X84X MSCADV0384F DBD-MATTRESS, ADVANTAGE, HOMECARE, 36X80 MSCADVHC80 DBD-MATTRESS, ADVANTAGE300, 36X80X6, FB MSCADV0380FR DBD-MATTRESS, BARIATRIC, 1000LB, FIRE B, MDT23B139807F DBD-MATTRESS, BARIATRIC, 650LBS F/B, 48X MDT23B548846F DBD-MATTRESS, BARIATRIC,42X80, RE, 650LB MDT23B542806R DB",
+          "codes": "ALL LOTS. MDR107003L UDI-DI 40080196294344 MDR107002L UDI-DI 40080196294320 MDSRAILBAR UDI-DI 10884389957523 MDRBEDBSCFIF UDI-DI 10080196008704 MDRBEDBSCSBH UDI-DI 80196204444 MDR3EFRFM No UDI-DI (Discontinued) MDR3EFRIS No UDI-DI (Discontinued) MDR3EHRFM No UDI-DI (Discontinued) MDR3EHRIS No UDI-DI (Discontinued) MDR2EFR No UDI-DI (Discontinued) MDR2EFRIS No UDI-DI (Discontinued) MDR2EHRFM No UDI-DI (Discontinued) MDR2LHRTM No UDI-DI (Discontinued) MDR2EHRIS No UDI-DI (Discontinued) MDR2EFRFM No UDI-DI (Discontinued) MDR107003E UDI-DI 40080196321002 MDR107003E-4 UDI-DI 193489004031 MDR107003ELO UDI-DI 10080196546992 MDR107003 No UDI-DI (Discontinued) MDR107002P No UDI-DI (Discontinued) MDR1",
+          "recallNumber": "Z-0478-2027"
+        },
+        {
+          "name": "Medline Brand beds, including homecare beds, bariatric beds, and long-term-care beds, and their associated pendants, accessories, replacement parts, and bed-containing order packages BED, BARIATRIC, LIGHTWEIGHT, 42 W MDR107004L DBD-BED PKG, BARIATRIC, HALF RAIL, FOAM MDR004HRFM DBD-BED PKG,BARI,LIGHTWEIGHT,HALF RAI MDR004LHRFM DBD-BED,BARIATRIC,FULL ELECTRIC MDR107004 DBD-FRAME,BED,BARIATRIC,EXPAND,1000LB,37 MDT3948 DBD-RAIL, BARIATRIC HALF BED F/ MDR10700 MDS89697BAR DBD-RAIL, F/ BAR BED MDR107005 MDS89697900 RAIL, HALF, BARIATRIC, F/MDR107004L MDS89697BARL",
+          "codes": "ALL LOTS. MDR107004L UDI-DI 10197344098385 MDR004HRFM No UDI-DI (Discontinued) MDR004LHRFM No UDI-DI (Discontinued) MDR107004 UDI-DI 40080196321019 MDT3948 UDI-DI 10080196373116 MDS89697BAR UDI-DI 10080196321155 MDS89697900 UDI-DI 10197344135448 MDS89697BARL UDI-DI 10197344098392",
+          "recallNumber": "Z-0479-2027"
+        },
+        {
+          "name": "Medline Brand beds, including homecare beds, bariatric beds, and long-term-care beds, and their associated pendants, accessories, replacement parts, and bed-containing order packages DBD-BED ONLY,MANUAL,34.5\"W FCE1000B DBD-BED, MANUAL, MEDLITE MDR107000P DBD-BED,MANUAL,29\"RAILS,HEAD/FOOT-QRTR O FCE1000QO",
+          "codes": "FCE1000B UDI-DI 40080196313694 MDR107000P UDI-DI 80196288284 FCE1000QO UDI-DI 10888277145009 All lots",
+          "recallNumber": "Z-0474-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100214",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Medline BUBBLE CPAP KIT, Medline Kit SKU HUD26007KIT",
+      "brand": "Medline Industries, LP",
+      "description": "Neonatal and infant heated wire breathing circuits may experience sporadic failure. The heated wire connector (pigtail) at the humidifier may exhibit discoloration, melting, smoke, burning odor, or other signs of localized thermal damage.",
+      "reason": "Neonatal and infant heated wire breathing circuits may experience sporadic failure. The heated wire connector (pigtail) at the humidifier may exhibit discoloration, melting, smoke, burning odor, or other signs of localized thermal damage.",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of FL and TX.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI/DI 40195327227198 (each) 40195327227198 (case), Lot Number 25DBT748",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Medline BUBBLE CPAP KIT, Medline Kit SKU HUD26007KIT",
+          "codes": "UDI/DI 40195327227198 (each) 40195327227198 (case), Lot Number 25DBT748",
+          "recallNumber": "Z-0523-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100233",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "The system is intended for head, whole body, cardiac and vascular X-ray Computed Tomography applications.",
+      "brand": "GE Medical Systems, LLC",
+      "description": "During use of certain service tools (Detailed Calibration, Geometry Calibration, Phantom Centering, or Detector Performance), a sequence of events including scan aborts and pressing the Setup button, may allow initiation of X-ray scan without a physical press of the Start Scan button.",
+      "reason": "During use of certain service tools (Detailed Calibration, Geometry Calibration, Phantom Centering, or Detector Performance), a sequence of events including scan aborts and pressing the Setup button, may allow initiation of X-ray scan without a physical press of the Start Scan button.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Serial: PCT8X2600003CN. GTIN: 00198953085950",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "The system is intended for head, whole body, cardiac and vascular X-ray Computed Tomography applications.",
+          "codes": "Serial: PCT8X2600003CN. GTIN: 00198953085950",
+          "recallNumber": "Z-0312-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99746",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "LIFEPAK 35 REF (Catalog Number/GTIN Part/GTIN): 70335-000035 V35-2-000005 00883873766279 70335-000038 V35-7-000009 00883873765661 70335-000039 V35-7-000009 00883873765661 70335-000040 V35-7-000010 00883873765630 70335-00",
+      "brand": "Physio-Control, Inc.",
+      "description": "Due to certain printer and modem access port connectors not being fully seated within the rear housing assembly which may compromise the environmental seal and potentially reduce the device's ability to prevent ingress of water or dust and may impact product performance.",
+      "reason": "Due to certain printer and modem access port connectors not being fully seated within the rear housing assembly which may compromise the environmental seal and potentially reduce the device's ability to prevent ingress of water or dust and may impact product performance.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - U.S. Nationwide distribution including in the states and territory of AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, GU, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV, and WY. The countries of Australia, Canada, and Netherlands.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Catalog Number/GTIN Part/GTIN): 70335-000035 V35-2-000005 00883873766279 Serial Numbers: 51001020 51043472 51148980 51629206 51660422 51691615 51691663 51691701 51693147 55006743 55009213 55009926 55240075 55273480 55322721 55322729 55331356 55348116 55348136 55356243 55356245 55356246 55356260 70335-000038 V35-7-000009 00883873765661 Serial Numbers: 51708323 51709320 51713971 51715060 51724888 55009927 55356261 55360964 55360965 55360966 55360967 70335-000039 V35-7-000009 00883873765661 Serial Numbers: 55004093 55004094 55004095 55004097 55004098 55004099 55004101 55004102 55004104 55004107 55004109 55004110 55006027 55006741 55006746 55006747 55007691 55007693 55007694 55007695 55007702 55",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "LIFEPAK 35 REF (Catalog Number/GTIN Part/GTIN): 70335-000035 V35-2-000005 00883873766279 70335-000038 V35-7-000009 00883873765661 70335-000039 V35-7-000009 00883873765661 70335-000040 V35-7-000010 00883873765630 70335-000042 V35-7-000011 00883873765609 70335-000043 V35-7-000012 00883873765586 70335-000044 V35-7-000013 00883873765456 70335-000046 V35-7-000014 00883873765425 70335-000224 V35-7-000036 00883873031919 70335-000229 V35-7-000040 00883873032008 99335-000013 V35-7-000007 00883873772652 99335-000028 V35-7-000008 00883873766255 99335-000029 V35-7-000009 00883873765661 99335-000030 V35-7-000010 00883873765630 99335-000031 V35-7-000011 00883873765609 99335-000032 V35-7-000012 00883873765586 99335-000033 V35-7-000013 00883873765456 99335-000034 V35-7-000014 00883873765425 99335-000036 V35-7-000012 00883873765586 99335-000139 V35-7-000036 00883873031919 99335-000141 V35-7-000011 00883873765609 99335-000142 V35-7-000039 00883873031988 99335-000143 V35-7-000040 00883873032008 The LIFEPAK 35 (LP35) monitor/defibrillator is a portable multifunction device that is intended to provide defibrillation therapy, synchronized cardioversion, non-invasive pacing, and monitoring functions.",
+          "codes": "Catalog Number/GTIN Part/GTIN): 70335-000035 V35-2-000005 00883873766279 Serial Numbers: 51001020 51043472 51148980 51629206 51660422 51691615 51691663 51691701 51693147 55006743 55009213 55009926 55240075 55273480 55322721 55322729 55331356 55348116 55348136 55356243 55356245 55356246 55356260 70335-000038 V35-7-000009 00883873765661 Serial Numbers: 51708323 51709320 51713971 51715060 51724888 55009927 55356261 55360964 55360965 55360966 55360967 70335-000039 V35-7-000009 00883873765661 Serial Numbers: 55004093 55004094 55004095 55004097 55004098 55004099 55004101 55004102 55004104 55004107 55004109 55004110 55006027 55006741 55006746 55006747 55007691 55007693 55007694 55007695 55007702 55",
+          "recallNumber": "Z-0549-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100056",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "i-STAT hs-TnI cartridge; List Number: 09P81-25;",
+      "brand": "Abbott Point Of Care Inc.",
+      "description": "Variability associated with a component used during reagent manufacturing which may result in falsely elevated cardiac troponin I results which may lead to unnecessary clinical intervention (e.g. cardiac catheterization without true evidence of myocardial injury).",
+      "reason": "Variability associated with a component used during reagent manufacturing which may result in falsely elevated cardiac troponin I results which may lead to unnecessary clinical intervention (e.g. cardiac catheterization without true evidence of myocardial injury).",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the countries of Australia, Germany, Philippines, Austria, Greece, Poland, Bahrain, Hong Kong, Portugal, Belgium, IRELAND, Saudi Arabia, Canada, ITALY, Slovenia, Carribean countries, Kuwait, South Africa, Chile, Lebanon, Sweden, Colombia, Luxembourg, Switzerland, Denmark, Netherlands, UAE, Finland, New Zealand, United Kingdom, France, Norway, Uruguay.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "List Number: 09P81-25; UDI-DI: 00054749003051; Lot Numbers: All lots beginning with: A24XXX, A25XXX, B25XXX, B26XXX, C26XXX, D26XXX;",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "i-STAT hs-TnI cartridge; List Number: 09P81-25;",
+          "codes": "List Number: 09P81-25; UDI-DI: 00054749003051; Lot Numbers: All lots beginning with: A24XXX, A25XXX, B25XXX, B26XXX, C26XXX, D26XXX;",
+          "recallNumber": "Z-0504-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100217",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "R3FLEX Stabilization System Grappler Suture Anchor System REF:: P82-001-1237-SK",
+      "brand": "Paragon 28, Inc.",
+      "description": "Suture Anchor system lacks pre-tied knot which could result in the anchor assembly not properly holding tension.",
+      "reason": "Suture Anchor system lacks pre-tied knot which could result in the anchor assembly not properly holding tension.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution including in the states of AK, AL, AR, AZ, CA, CO, CT, DC, FL, GA, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MT, NC, NE, NJ, NM, NY, OH, OH, OK, OR, SC, SD, TN, TX, TX, UT, VA, WA, WI and the country of Australia.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI: (01)00889795128140/Label Lot Number: 946160817626/ Electronic Lot Number: 6160817626;Label Lot Number: 946160918126/ Electronic Lot Number: 6160918126",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "R3FLEX Stabilization System Grappler Suture Anchor System REF:: P82-001-1237-SK",
+          "codes": "UDI: (01)00889795128140/Label Lot Number: 946160817626/ Electronic Lot Number: 6160817626;Label Lot Number: 946160918126/ Electronic Lot Number: 6160918126",
+          "recallNumber": "Z-0524-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100173",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Aris Transobturator Kit, Catalog Number (SKU Number) 93-4400 (5195512400)",
+      "brand": "Coloplast Manufacturing US, LLC",
+      "description": "One lot of kits is mislabeled. The expiration date on the outer box is later than the expiration date of the individually packaged mesh component.",
+      "reason": "One lot of kits is mislabeled. The expiration date on the outer box is later than the expiration date of the individually packaged mesh component.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI-DI: 05708932442961; Lot Number: 10016125",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Aris Transobturator Kit, Catalog Number (SKU Number) 93-4400 (5195512400)",
+          "codes": "UDI-DI: 05708932442961; Lot Number: 10016125",
+          "recallNumber": "Z-0517-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99877",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "SIMPLY INTERACTIVE SBM IMPLANT ASSEMBLY 3.2mmD X 3.0mmD PLATFORM REF: 653211U UDI-DI code: 10841307106821 Dental implant used to replace, support or enhance the tooth structure.",
+      "brand": "Implant Direct Sybron Manufacturing LLC",
+      "description": "Dental implant were manufacture out of specification and could potentially fracture due to excessive bending force or high insertion torque during placement.",
+      "reason": "Dental implant were manufacture out of specification and could potentially fracture due to excessive bending force or high insertion torque during placement.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution in the states of AR, CA, CO, FL, ID, KS, KY, MI, MN, MO, MS, NC, OH, PA, TX, UT and VA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Part Number: 653211U UDI-DI code: 10841307106821 Lot Number: 15035029",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "SIMPLY INTERACTIVE SBM IMPLANT ASSEMBLY 3.2mmD X 3.0mmD PLATFORM REF: 653211U UDI-DI code: 10841307106821 Dental implant used to replace, support or enhance the tooth structure.",
+          "codes": "Part Number: 653211U UDI-DI code: 10841307106821 Lot Number: 15035029",
+          "recallNumber": "Z-0532-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100213",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "ATTUNE FEMORAL CRUCIATE RETAINING NARROW SIZE 5N RIGHT CEMENTED Femoral Implant ATTUNE CR FEM RT SZ 5 NAR CEM Product number 150400225. Knee prosthesis component.",
+      "brand": "DePuy Orthopaedics, Inc.",
+      "description": "Size 4 implants incorrectly labeled as Size 5N on the outer boxes. If the issue is detected prior to implantation, it may result in a minor surgical delay. Implantation of an oversized device may lead to bone damage, loosening, or poor joint mechanics.",
+      "reason": "Size 4 implants incorrectly labeled as Size 5N on the outer boxes. If the issue is detected prior to implantation, it may result in a minor surgical delay. Implantation of an oversized device may lead to bone damage, loosening, or poor joint mechanics.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of Alabama, California, Connecticut, Illinois, Michigan, North Carolina, Texas, and Utah.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI-DI (GTIN) 10603295041283 Lot MN0418",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "ATTUNE FEMORAL CRUCIATE RETAINING NARROW SIZE 5N RIGHT CEMENTED Femoral Implant ATTUNE CR FEM RT SZ 5 NAR CEM Product number 150400225. Knee prosthesis component.",
+          "codes": "UDI-DI (GTIN) 10603295041283 Lot MN0418",
+          "recallNumber": "Z-0522-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100434",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Lumibird SHRIKE",
+      "brand": "LUMIBIRD INC",
+      "description": "XXX",
+      "reason": "XXX",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "US",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lumibird Part #: SRK120020-013828",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Lumibird SHRIKE",
+          "codes": "Lumibird Part #: SRK120020-013828",
+          "recallNumber": "Z-0547-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100057",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "FilmArray GI Control Panel M238; Model/Catalog Number: M238; Product Description: FilmArrayÂ¿ GI Control Panel M238, P/N M238, is a quality control panel consisting of 2 single use, ready-to-use, liquid controls, FilmArr",
+      "brand": "Maine Molecular Quality Controls, Inc.",
+      "description": "Some devices are mislabeled with \"Research Use Only (ROU).",
+      "reason": "Some devices are mislabeled with \"Research Use Only (ROU).",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the country of Germany.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Model/Catalog Number: M238; UDI: 00852720008275; Lot Number: B04AUG26;",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "FilmArray GI Control Panel M238; Model/Catalog Number: M238; Product Description: FilmArrayÂ¿ GI Control Panel M238, P/N M238, is a quality control panel consisting of 2 single use, ready-to-use, liquid controls, FilmArray GI Control M239, P/N M239, and FilmArray GI Control M240, P/N M240. Each kit of FilmArray GI Control Panel M238 is comprised of 6 tubes of M239 and 6 tubes of M240. Together the 2 controls contain synthetic RNA corresponding to genome segments of all the pathogens detected by the BIOFIREÂ¿ FILMARRAYÂ¿ Gastrointestinal (GI) Panel and BIOFIRE FILMARRAY GI Panel Mid assays, suspended in a non-infectious solution of buffers, preservatives and stabilizers. Each liquid control of FilmArray GI Control Panel M238 is processed separately according to the BIOFIRE GI Panel and BIOFIRE GI Panel Mid manufacturer s Instructions for Use for patient samples, stool samples in Cary Blair transport media obtained from individuals with signs and/or symptoms of gastrointestinal infection. Component: N/A",
+          "codes": "Model/Catalog Number: M238; UDI: 00852720008275; Lot Number: B04AUG26;",
+          "recallNumber": "Z-0505-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100150",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Abre Venous Self-Expanding Stent System, Models: 1) STENT AB9U14060090 ABRE, Catalog Number: AB9U14060090; 2) STENT AB9G14100090 ABRE, Catalog Number: AB9G14100090; 3) STENT AB9U14080090 ABRE, Catalog Number: AB9U1408009",
+      "brand": "Medtronic Inc",
+      "description": "Observed increase in rate of partial stent deployments. Potential harms associated with partial stent deployment include increased procedural time, secondary endovascular procedure, surgical conversion, embolism, occlusion/ischemia, vessel perforation, rupture, and blood loss.",
+      "reason": "Observed increase in rate of partial stent deployments. Potential harms associated with partial stent deployment include increased procedural time, secondary endovascular procedure, surgical conversion, embolism, occlusion/ischemia, vessel perforation, rupture, and blood loss.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "1) AB9U14060090, UDI-DI: 00643169796287, Lot Number: B630518; 2) AB9G14100090, UDI-DI: 00763000547325, Lot Number: B630596; 3) AB9U14080090, UDI-DI: 00643169796294, Lot Number: B630844; 4) AB9U14080090, UDI-DI: 00643169796294, Lot Number: B630845; 5) AB9G14120090, UDI-DI: 00763000547332, Lot Number: B630924; 6) AB9G14150090, UDI-DI: 00763000547349, Lot Number: B631093; 7) AB9G14150090, UDI-DI: 00763000547349, Lot Number: B631195; 8) AB9G16120090, UDI-DI: 00763000547387, Lot Number: B631240; 9) AB9G20120090, UDI-DI: 00763000547486, Lot Number: B631320; 10) AB9G16150090, UDI-DI: 00763000547394, Lot Number: B631551; 11) AB9G16100090, UDI-DI: 00763000547370, Lot Number: B631555; 12) AB9G14080090",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Abre Venous Self-Expanding Stent System, Models: 1) STENT AB9U14060090 ABRE, Catalog Number: AB9U14060090; 2) STENT AB9G14100090 ABRE, Catalog Number: AB9G14100090; 3) STENT AB9U14080090 ABRE, Catalog Number: AB9U14080090; 4) STENT AB9G14120090 ABRE, Catalog Number: AB9G14120090; 5) STENT AB9G14150090 ABRE, Catalog Number: AB9G14150090; 6) STENT AB9G16120090 ABRE, Catalog Number: AB9G16120090; 7) STENT AB9G20120090 ABRE, Catalog Number: AB9G20120090; 8) STENT AB9G16150090 ABRE, Catalog Number: AB9G16150090; 9) STENT AB9G16100090 ABRE, Catalog Number: AB9G16100090; 10) STENT AB9G14080090 ABRE, Catalog Number: AB9G14080090; 11) STENT AB9U12080090 ABRE, Catalog Number: AB9U12080090; 12) STENT AB9G16080090 ABRE, Catalog Number: AB9G16080090; 13) STENT AB9G16060090 ABRE, Catalog Number: AB9G16060090; 14) STENT AB9G18120090 ABRE, Catalog Number: AB9G18120090; 15) STENT AB9G20100090 ABRE, Catalog Number: AB9G20100090; 16) STENT AB9G14060090 ABRE, Catalog Number: AB9G14060090; 17) STENT AB9G18100090 ABRE, Catalog Number: AB9G18100090; 18) STENT AB9G12060090 ABRE, Catalog Number: AB9G12060090; 19) STENT AB9U12120090 ABRE, Catalog Number: AB9U12120090; 20) STENT AB9U16060090 ABRE, Catalog Number: AB9U16060090; 21) STENT AB9G18150090 ABRE, Catalog Number: AB9G18150090; 22) STENT AB9G18080090 ABRE, Catalog Number: AB9G18080090; 23) STENT AB9G12100090 ABRE, Catalog Number: AB9G12100090; 24) STENT AB9G20060090 ABRE, Catalog Number: AB9G20060090; 25) STENT AB9U10040090 ABRE, Catalog Number: AB9U10040090; 26) STENT AB9U12060090 ABRE, Catalog Number: AB9U12060090; 27) STENT AB9U20150090 ABRE, Catalog Number: AB9U20150090; 28) STENT AB9G20080090 ABRE, Catalog Number: AB9G20080090; 29) STENT AB9G18060090 ABRE, Catalog Number: AB9G18060090; 30) STENT AB9U18120090 ABRE, Catalog Number: AB9U18120090; 31) STENT AB9U10080090 ABRE, Catalog Number: AB9U10080090; 32) STENT AB9U12100090 ABRE, Catalog Number: AB9U12100090; 33) STENT AB9U18150090 ABRE, Catalog Number: AB9U18150090; 34) STENT AB9U14150090 ABRE, Catalog Number: AB9U14150090; 35) STENT AB9G10060090 ABRE, Catalog Number: AB9G10060090; 36) STENT AB9G12080090 ABRE, Catalog Number: AB9G12080090; 37) STENT AB9U16080090 ABRE, Catalog Number: AB9U16080090; 38) STENT AB9U16100090 ABRE, Catalog Number: AB9U16100090; 39) STENT AB9U16120090 ABRE, Catalog Number: AB9U16120090; 40) STENT AB9U12150090 ABRE, Catalog Number: AB9U12150090; 41) STENT AB9U20120090 ABRE, Catalog Number: AB9U20120090; 42) STENT AB9U10100090 ABRE, Catalog Number: AB9U10100090; 43) STENT AB9G20150090 ABRE, Catalog Number: AB9G20150090; 44) STENT AB9U14120090 ABRE, Catalog Number: AB9U14120090; 45) STENT AB9U16150090 ABRE, Catalog Number: AB9U16150090; 46) STENT AB9U14100090 ABRE, Catalog Number: AB9U14100090; 47) STENT AB9U18060090 ABRE, Catalog Number: AB9U18060090; 48) STENT AB9G10100090 ABRE, Catalog Number: AB9G10100090; 49) STENT AB9G10120090 ABRE, Catalog Number: AB9G10120090; 50) STENT AB9G10150090 ABRE, Catalog Number: AB9G10150090; 51) STENT AB9G12120090 ABRE, Catalog Number: AB9G12120090; 52) STENT AB9U18100090 ABRE, Catalog Number: AB9U18100090; 53) STENT AB9U20100090 ABRE, Catalog Number: AB9U20100090; 54) STENT AB9U10060090 ABRE, Catalog Number: AB9U10060090; 55) STENT AB9G10080090 ABRE, Catalog Number: AB9G10080090; 56) STENT AB9U18080090 ABRE, Catalog Number: AB9U18080090; 57) STENT AB9U20060090 ABRE, Catalog Number: AB9U20060090; 58) STENT AB9G10040090 ABRE, Catalog Number: AB9G10040090; 59) STENT AB9G12150090 ABRE, Catalog Number: AB9G12150090; 60) STENT AB9U20080090 ABRE, Catalog Number: AB9U20080090; 61) STENT AB9U10120090 ABRE, Catalog Number: AB9U10120090; 62) STENT AB9U10150090 ABRE, Catalog Number: AB9U10150090",
+          "codes": "1) AB9U14060090, UDI-DI: 00643169796287, Lot Number: B630518; 2) AB9G14100090, UDI-DI: 00763000547325, Lot Number: B630596; 3) AB9U14080090, UDI-DI: 00643169796294, Lot Number: B630844; 4) AB9U14080090, UDI-DI: 00643169796294, Lot Number: B630845; 5) AB9G14120090, UDI-DI: 00763000547332, Lot Number: B630924; 6) AB9G14150090, UDI-DI: 00763000547349, Lot Number: B631093; 7) AB9G14150090, UDI-DI: 00763000547349, Lot Number: B631195; 8) AB9G16120090, UDI-DI: 00763000547387, Lot Number: B631240; 9) AB9G20120090, UDI-DI: 00763000547486, Lot Number: B631320; 10) AB9G16150090, UDI-DI: 00763000547394, Lot Number: B631551; 11) AB9G16100090, UDI-DI: 00763000547370, Lot Number: B631555; 12) AB9G14080090",
+          "recallNumber": "Z-0514-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100279",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Bard Peripheral Vascular Inc: 3 recalled products",
+      "brand": "Bard Peripheral Vascular Inc",
+      "description": "Vacuum bottles, drainage kits, and catheter starter kits may have packaging defects compromising sterile barrier integrity.",
+      "reason": "Vacuum bottles, drainage kits, and catheter starter kits may have packaging defects compromising sterile barrier integrity.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of AK, IL, AL, TX, AR, AZ, CA, MI, CO, FL, OH, GA, VA, UT, IN, PA, WI, KS, TN, KY, LA, MA, MD, ME, NH, MN, MO, MS, NC, NE, NY, SC, SD, WA, WV and the countries of Canada, Israel.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "PleurX Vacuum Bottle 1000mL REF: 50-7210",
+          "codes": "Lot: 1679380/UDI: (01)10885403090660(",
+          "recallNumber": "Z-0539-2027"
+        },
+        {
+          "name": "PleurX Pleural Catheter Starter Kit REF: 50-7700",
+          "codes": "UDI: (01)10885403231520/Lot(s): RELT3035, RELV0054",
+          "recallNumber": "Z-0541-2027"
+        },
+        {
+          "name": "PleurX Drainage Kit 1000mL REF: 50-7510",
+          "codes": "UDI: (01)108854030907070/Lot(s): 1663598, 1663599, 1674216, 1674217",
+          "recallNumber": "Z-0540-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100164",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Fisher Diagnostics: 2 recalled products",
+      "brand": "Fisher Diagnostics",
+      "description": "The ammonia reference standard used to manufacture the Infinity Ammonia Reagent was assigned an incorrect concentration, resulting in a low bias of approximately 6% to 15%. This low bias could lead to incorrect patient classification, delays in treatment initiation, and/or errors in clinical treatment decisions, which may cause patient harm.",
+      "reason": "The ammonia reference standard used to manufacture the Infinity Ammonia Reagent was assigned an incorrect concentration, resulting in a low bias of approximately 6% to 15%. This low bias could lead to incorrect patient classification, delays in treatment initiation, and/or errors in clinical treatment decisions, which may cause patient harm.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution in the states and territory of CA, IL, PA, Puerto Rico and the countries of AUS, GER, KOR.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Infinity Ammonia Standard Set Model/Catalog Number: TR60901 Product Description: In Vitro Diagnostic calibrator and control",
+          "codes": "Lot Number: 382963, 364987, 307166 Expiration Date: Lot 307166 Exp. 9/30/2027, Lot 364987 Exp. 2/29/2028, Lot 382963 Exp. 5/31/2028 UDI: 00845275003314",
+          "recallNumber": "Z-0533-2027"
+        },
+        {
+          "name": "Infinity Ammonia Reagent for Beckman Coulter AU Chemistry Analyzers Model/Catalog Number: OSR61154 Product Description: In Vitro Diagnostic reagent, calibrator, and control",
+          "codes": "Lot Number: 2915, 2916, 9511, 9510, 0644, 0645, 0614, 0613, 2016, 5301, 9901, 2525, 7602, 7603, 4111, 2393, 7411, 6624, 3223, 3231, 7779, 7780, 0206, 0209 Expiration Date: Lot 2915 Exp. 03/01/2028, Lot 2916 Exp. 03/01/2028, Lot 9511 Exp. 02/01/2028, Lot 9510 Exp. 02/01/2028, Lot 0644 Exp. 12/01/2027, Lot 0645 Exp. 12/01/2027, Lot 0614 Exp. 11/01/2027, Lot 0613 Exp. 11/01/2027, Lot 2016 Exp. 10/01/2027, Lot 5301 Exp. 10/01/2027, Lot 9901 Exp. 08/01/2027, Lot 2525 Exp. 08/01/2027, Lot 7602 Exp. 07/01/2027, Lot 7603 Exp. 07/01/2027, Lot 4111 Exp. 05/01/2027, Lot 2393 Exp. 05/01/2027, Lot 7411 Exp. 03/01/2027, Lot 6624 Exp. 03/01/2027, Lot 3223 Exp. 02/01/2027, Lot 3231 Exp. 02/01/2027, Lot 7779",
+          "recallNumber": "Z-0534-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100176",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Endo-Model, Centralizer, Cemented, UHMWPE, Â¿12 mm; Item Number: 15-2975/12;",
+      "brand": "Waldemar Link GmbH & Co. KG",
+      "description": "The packaging for a device labeled with a diameter of 12 mm contained a device with a diameter of 16 mm.",
+      "reason": "The packaging for a device labeled with a diameter of 12 mm contained a device with a diameter of 16 mm.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution in the states of CO, MD, MI and the countries of Colombia, Germany, Italy;",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Item Number: 15-2975/12; UDI-DI: 04026575205943; Lot number: 2627181;",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Endo-Model, Centralizer, Cemented, UHMWPE, Â¿12 mm; Item Number: 15-2975/12;",
+          "codes": "Item Number: 15-2975/12; UDI-DI: 04026575205943; Lot number: 2627181;",
+          "recallNumber": "Z-0535-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99848",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "BD Cathena\" Safety IV Catheter BD Multiguard\" Technology 20 GA x 1.00 IN REF 386862 UDI-DI code: (01)00382903868629 BD Cathena Safety IV Catheter is intended to be inserted into a patient s peripheral vascular system for",
+      "brand": "Becton Dickinson Infusion Therapy Systems, Inc.",
+      "description": "Needle Safety shield for Intravenous catheter may not properly engage and allow the needles to pull through the safety shield and disconnect from the needle safety shield leaving the contaminated needle point exposed.",
+      "reason": "Needle Safety shield for Intravenous catheter may not properly engage and allow the needles to pull through the safety shield and disconnect from the needle safety shield leaving the contaminated needle point exposed.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution in the states of AZ, CA, FL, GA, IA, IN, LA, MA, MD, MS, NC, NY, PA, TX, and UT.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Model Number: 386862 UDI-DI code: (01)00382903868629 Lot Number: 5335702",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "BD Cathena\" Safety IV Catheter BD Multiguard\" Technology 20 GA x 1.00 IN REF 386862 UDI-DI code: (01)00382903868629 BD Cathena Safety IV Catheter is intended to be inserted into a patient s peripheral vascular system for short term use to sample blood, monitor blood pressure, or administer fluids.",
+          "codes": "Model Number: 386862 UDI-DI code: (01)00382903868629 Lot Number: 5335702",
+          "recallNumber": "Z-0530-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100226",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "EXTREMITY BURN ADD-ON; Model/Catalog Number: JACK338-03; Software Version: N/A; Product Description: Convenience Kit; Component: No;",
+      "brand": "AVID Medical, Inc.",
+      "description": "The honeycomb bandage within the kit was provided in its original packaging from the manufacturer instead of being removed prior to sterilization. The product may not be sterile as it was determined that the component is required to be stripped from manufacturer s packaging prior to sterilization.",
+      "reason": "The honeycomb bandage within the kit was provided in its original packaging from the manufacturer instead of being removed prior to sterilization. The product may not be sterile as it was determined that the component is required to be stripped from manufacturer s packaging prior to sterilization.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the state of FL.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Model/Catalog Number: JACK338-03; UDI: 10809160386194; Expiration Date: 8/5/2028; Lot Number: 1692090;",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "EXTREMITY BURN ADD-ON; Model/Catalog Number: JACK338-03; Software Version: N/A; Product Description: Convenience Kit; Component: No;",
+          "codes": "Model/Catalog Number: JACK338-03; UDI: 10809160386194; Expiration Date: 8/5/2028; Lot Number: 1692090;",
+          "recallNumber": "Z-0561-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100108",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "SKYTRON INTEGRITY Model 215 SG Steam Sterilizer",
+      "brand": "Sakura Seiki Co., Ltd. Chikuma Factory",
+      "description": "Potential for the device to overheat and shut down",
+      "reason": "Potential for the device to overheat and shut down",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of AL, AR, CA, FL, GA, IA, ID, IL, KS, LA, MA, MI, MO, MS, NE, OH, OR, TN, TX, UT.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI/DI: 10841736100087 Serial Number: 23074986, 23074987, 23074988, 23074989, 23074990, 23074991, 23074992, 23074993, 23074994, 23074995, 23105060, 23105063, 23105061, 23105064, 23105062, 23115065, 23115067, 23115066, 23125070, 23115069, 23125071, 23115068, 24095224, 23125072, 23125073, 24095225, 24095220, 24095229, 24095226, 24095227, 24095228, 25025380, 25025381, 25025382, 25025383, 25035384, 25035386, 25035387, 25035385, 25035388, 25045418, 25045419, 25045417, 25045420, 25045416, 25045421, 25045422, 25045423, 25055426, 25055424, 25055425, 25055427, 25055430, 25055429, 25055431, 25065432, 25065434, 25065433, 25065435, 25065436, 25065439, 25065437, 25065438, 25055428, 25075443, 25075440, 25",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "SKYTRON INTEGRITY Model 215 SG Steam Sterilizer",
+          "codes": "UDI/DI: 10841736100087 Serial Number: 23074986, 23074987, 23074988, 23074989, 23074990, 23074991, 23074992, 23074993, 23074994, 23074995, 23105060, 23105063, 23105061, 23105064, 23105062, 23115065, 23115067, 23115066, 23125070, 23115069, 23125071, 23115068, 24095224, 23125072, 23125073, 24095225, 24095220, 24095229, 24095226, 24095227, 24095228, 25025380, 25025381, 25025382, 25025383, 25035384, 25035386, 25035387, 25035385, 25035388, 25045418, 25045419, 25045417, 25045420, 25045416, 25045421, 25045422, 25045423, 25055426, 25055424, 25055425, 25055427, 25055430, 25055429, 25055431, 25065432, 25065434, 25065433, 25065435, 25065436, 25065439, 25065437, 25065438, 25055428, 25075443, 25075440, 25",
+          "recallNumber": "Z-0506-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100156",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Dual Invasive Blood Pressure (IBP) Adapter. Product/Model Number: 989803199741. Utilized in the below systems with corresponding Product/Model Numbers. 1. IntelliVue Multi-Measurement Module X3; Product/Model Number: 867",
+      "brand": "Philips North America",
+      "description": "Potential for the Dual IBP Adapter to fail to maintain defibrillation protection if two non-defibrillation proof transducers are connected simultaneously.",
+      "reason": "Potential for the Dual IBP Adapter to fail to maintain defibrillation protection if two non-defibrillation proof transducers are connected simultaneously.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class III",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Product/Model Number: 989803199741. UDI-DI: 00884838085299. 1. Product/Model Number: 867030. UDI: (01)00884838082588(21)DE61110031, (01)00884838082588(21)DE61111265, (01)00884838082588(21)DE61111290, (01)00884838082588(21)DE61114687, (01)00884838082588(21)DE61115539, (01)00884838082588(21)DE61115549, (01)00884838082588(21)DE61115735, (01)00884838082588(21)DE61116830, (01)00884838082588(21)DE61117433, (01)00884838082588(21)DE61117921, (01)00884838082588(21)DE61118030, (01)00884838082588(21)DE61118199, (01)00884838082588(21)DE61119328, (01)00884838082588(21)DE61119721, (01)00884838082588(21)DE61120392, (01)00884838082588(21)DE61120496, (01)00884838082588(21)DE61120683, (01)00884838082588(21)DE",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Dual Invasive Blood Pressure (IBP) Adapter. Product/Model Number: 989803199741. Utilized in the below systems with corresponding Product/Model Numbers. 1. IntelliVue Multi-Measurement Module X3; Product/Model Number: 867030. 2. IntelliVue Patient Monitor MX100; Product/Model Number: 867033. 3. IntelliVue MMX; Product/Model Number: 867036. 4. IntelliVue Hemodynamic Extension; Product/Model Number: 867039. 5. IntelliVue Capnography Extension; Product/Model Number: 867040. 6. IntelliVue Microstream Extension; Product/Model Number: 867041.",
+          "codes": "Product/Model Number: 989803199741. UDI-DI: 00884838085299. 1. Product/Model Number: 867030. UDI: (01)00884838082588(21)DE61110031, (01)00884838082588(21)DE61111265, (01)00884838082588(21)DE61111290, (01)00884838082588(21)DE61114687, (01)00884838082588(21)DE61115539, (01)00884838082588(21)DE61115549, (01)00884838082588(21)DE61115735, (01)00884838082588(21)DE61116830, (01)00884838082588(21)DE61117433, (01)00884838082588(21)DE61117921, (01)00884838082588(21)DE61118030, (01)00884838082588(21)DE61118199, (01)00884838082588(21)DE61119328, (01)00884838082588(21)DE61119721, (01)00884838082588(21)DE61120392, (01)00884838082588(21)DE61120496, (01)00884838082588(21)DE61120683, (01)00884838082588(21)DE",
+          "recallNumber": "Z-0554-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99999",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "eNAT REF: REF: 6U073S01 and 6U074S01 UDI-DI code: 38053326009694, and 38053326009700 tube filled with non-nutritive transport medium and a flocked swab for sample collection (items 6U073S01 and 6U074S01), REF: 6U072S UDI",
+      "brand": "Copan Italia Srl",
+      "description": "Lack of Pre-Market Clearance. Several intended use statements in the product labeling have not been reviewed, approved/cleared by FDA.",
+      "reason": "Lack of Pre-Market Clearance. Several intended use statements in the product labeling have not been reviewed, approved/cleared by FDA.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-02",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution in the states of AL, CA, CT, DC, FL, GA, HI, IA, IL, MA, MD, NC, NH, NJ, NM, NV, NY, OH, OR, PA, RI, TX, UT, VA, WA, and WI.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "REF: 6U073S01 and 6U074S01 UDI-DI code: 38053326009694, and 38053326009700 Lot Numbers: 2106443 2211172 2215581 2315284 2403732 2408629 2409778 2410421 2414859 2419949 2503345 2512451 2604125 2605194 REF: 6U072S UDI-DI code: 38053326009687 Lot Numbers: 210472401 210734100 220358100 220937400 221096000 221532900 221532200 231407100 231475200 231528500 231584000 240604900 240726900 241323400 241365400 241412100 241750600 241412101 241486000 241791400 250090300 250334600 250549200 250632100 251373900 251493000 250741900 251605500 251693400 251868500 260118600 260554100 260359700 260658700 260788800 210644100 210572300 221095700 221532201 230218800 231582900 231407101 231528501 231848600 2401074",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "eNAT REF: REF: 6U073S01 and 6U074S01 UDI-DI code: 38053326009694, and 38053326009700 tube filled with non-nutritive transport medium and a flocked swab for sample collection (items 6U073S01 and 6U074S01), REF: 6U072S UDI-DI code: 38053326009687 tube filled with non-nutritive transport medium only (item 6U072S).",
+          "codes": "REF: 6U073S01 and 6U074S01 UDI-DI code: 38053326009694, and 38053326009700 Lot Numbers: 2106443 2211172 2215581 2315284 2403732 2408629 2409778 2410421 2414859 2419949 2503345 2512451 2604125 2605194 REF: 6U072S UDI-DI code: 38053326009687 Lot Numbers: 210472401 210734100 220358100 220937400 221096000 221532900 221532200 231407100 231475200 231528500 231584000 240604900 240726900 241323400 241365400 241412100 241750600 241412101 241486000 241791400 250090300 250334600 250549200 250632100 251373900 251493000 250741900 251605500 251693400 251868500 260118600 260554100 260359700 260658700 260788800 210644100 210572300 221095700 221532201 230218800 231582900 231407101 231528501 231848600 2401074",
+          "recallNumber": "Z-0552-2027"
+        }
+      ]
+    },
+    {
       "id": "fda-food-100106",
       "section": "food",
       "category": "Human food",
@@ -354,6 +2152,47 @@
           "name": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 5285002251390",
           "codes": "Batch: 241020",
           "recallNumber": "H-0222-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100345",
+      "section": "food",
+      "category": "Human food",
+      "title": "Shanghai Sanniu Food Co., Ltd: 2 recalled products",
+      "brand": "Shanghai Sanniu Food Co., Ltd",
+      "description": "Undeclared allergen ingredients (milk, shellfish)",
+      "reason": "Undeclared allergen ingredients (milk, shellfish)",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "CA",
+        "IL",
+        "MA",
+        "NY"
+      ],
+      "distribution": "Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York.",
+      "retailers": [],
+      "allergens": [
+        "milk",
+        "shellfish"
+      ],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
+          "codes": "Lot codes: All lots before 13/OCT2027",
+          "recallNumber": "H-0240-2027"
+        },
+        {
+          "name": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+          "codes": "Best by date: MAR/26/2027",
+          "recallNumber": "H-0241-2027"
         }
       ]
     },
@@ -547,6 +2386,54 @@
       ]
     },
     {
+      "id": "fda-food-100275",
+      "section": "food",
+      "category": "Human food",
+      "title": "Seattle's Favorites LLC: 3 recalled products",
+      "brand": "Seattle's Favorites LLC",
+      "description": "Possible Listeria monocytogenes contamination.",
+      "reason": "Possible Listeria monocytogenes contamination.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "AZ",
+        "CA",
+        "CO",
+        "ID",
+        "MD",
+        "MT",
+        "NV",
+        "OR",
+        "WA"
+      ],
+      "distribution": "Distributed in AZ, ID, CA, CO, MD, MT, NV, OR, and WA",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "SKU #20-1604, Sausage Cheddar Biscuit Sandwich, 9.7oz. Product is frozen and packaged in a kraft paper bag (8 sandwiches per box). UPC 698840201604. Sandwich product label states: ***Keep Refrigerated ***Cooking Instructions ***Microwave ***Rapid Speed Oven 500F***. Firm packed and shipped to consignees (not consumers) in boxes of 8 frozen sandwiches. Product is intended for heating/serving to consumers. Firm did not sell frozen sandwiches directly to consumers.",
+          "codes": "lot codes 6246 and 6272",
+          "recallNumber": "H-0244-2027"
+        },
+        {
+          "name": "SKU #20-409, French Toast Bagel with Sausage, Bacon, Egg and Cheese, 9.7oz. Product is frozen and packaged in a kraft paper bag (8 sandwiches per box). UPC 698840200409. Sandwich product label states: ***Keep Refrigerated ***Cooking Instructions ***Microwave ***Rapid Speed Oven 500F***. Firm packed and shipped to consignees (not consumers) in boxes of 8 frozen sandwiches. Product is intended for heating/serving to consumers. Firm did not sell frozen sandwiches directly to consumers.",
+          "codes": "lot code 6287",
+          "recallNumber": "H-0245-2027"
+        },
+        {
+          "name": "SKU # 20-706, Sundried, Tomato, Mozzarella on Croissant close faced sandwich, 5.7oz. Product is frozen and packaged in a kraft paper bag (8 sandwiches per box). UPC 698840200706. Sandwich product label states: ***Keep Refrigerated ***Cooking Instructions ***Microwave ***Rapid Speed Oven 500F***. Firm packed and shipped to consignees (not consumers) in boxes of 8 frozen sandwiches. Product is intended for heating/serving to consumers. Firm did not sell frozen sandwiches directly to consumers.",
+          "codes": "lot code 6272",
+          "recallNumber": "H-0243-2027"
+        }
+      ]
+    },
+    {
       "id": "fda-food-100334",
       "section": "food",
       "category": "Human food",
@@ -691,6 +2578,36 @@
           "name": "Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054. NDC: 0480-5104-56",
           "codes": "Lot #: 6267124, Exp. Date 11/2027",
           "recallNumber": "D-0193-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100263",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India for Eugia US LLC, E Windsor, NJ, 08520 Carton: NDC 55150-471-",
+      "brand": "Eugia US LLC",
+      "description": "Presence of Particulate Matter: identified as glass",
+      "reason": "Presence of Particulate Matter: identified as glass",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-11-25",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "USA Nationwide",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot#: 3VM26026A, Exp 7/31/2028",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India for Eugia US LLC, E Windsor, NJ, 08520 Carton: NDC 55150-471-10, Vial: NDC 55150-471-01",
+          "codes": "Lot#: 3VM26026A, Exp 7/31/2028",
+          "recallNumber": "D-0200-2027"
         }
       ]
     },
@@ -1606,42 +3523,6 @@
           "name": "Zero XB and XE Electric Off-Road Motorcycles",
           "codes": "",
           "recallNumber": "27107"
-        }
-      ]
-    },
-    {
-      "id": "fda-food-100345",
-      "section": "food",
-      "category": "Human food",
-      "title": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
-      "brand": "Shanghai Sanniu Food Co., Ltd",
-      "description": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
-      "reason": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
-      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
-      "date": "2026-11-25",
-      "status": "Ongoing",
-      "classification": "Not Yet Classified",
-      "severity": 2,
-      "states": [
-        "CA",
-        "IL",
-        "MA",
-        "NY"
-      ],
-      "distribution": "Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York.",
-      "retailers": [],
-      "allergens": [
-        "milk",
-        "shellfish"
-      ],
-      "codes": "Best by date: MAR/26/2027",
-      "source": "FDA Food Enforcement Report",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
-      "products": [
-        {
-          "name": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
-          "codes": "Best by date: MAR/26/2027",
-          "recallNumber": ""
         }
       ]
     },
@@ -11959,7 +13840,7 @@
       "reason": "Undeclared soy allergen: soybean oil and soy lecithin",
       "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
       "date": "2026-10-14",
-      "status": "Ongoing",
+      "status": "Terminated",
       "classification": "Class II",
       "severity": 4,
       "states": [
@@ -14076,7 +15957,7 @@
       "reason": "Product contains garlic essential oil not approved for culinary use",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-10-07",
-      "status": "Ongoing",
+      "status": "Completed",
       "classification": "Class II",
       "severity": 4,
       "states": [
@@ -15429,13 +17310,13 @@
       "distribution": "Worldwide - US Nationwide distribution in the states of MA, MN, TX, AL, GA, CA and the countries of Belgium, Denmark, Germany, Netherlands, Poland, Spain, Sweden, United Kingdom.",
       "retailers": [],
       "allergens": [],
-      "codes": "UDI: REF: 797423:(01)00845225012946/REF:797417: (01)00845225012939 all Philips IntraSight Plus Systems with Software Version 6.0.4",
+      "codes": "UDI: REF: 797423:(01)00845225012946/REF:797417: (01)00845225012939;All Philips IntraSight Plus Systems with Software Version 6.0.4 Serial Numbers: 500062, 500063, 500064, 500065, 500066, 500074, 500075, 500076, 500077, 500078, 520006, 520014, 520015, 520016, 520017, 520018, 520019, 520020, 520021, 520025, 520026, 520027, 520028, 520029, 520060, 520062, 520065",
       "source": "FDA Device Enforcement Report",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
       "products": [
         {
           "name": "Philips IntraSight Plus REF: 797423 and 797417 100-120v-220-240v,50/60hZ, 1000 VA",
-          "codes": "UDI: REF: 797423:(01)00845225012946/REF:797417: (01)00845225012939 all Philips IntraSight Plus Systems with Software Version 6.0.4",
+          "codes": "UDI: REF: 797423:(01)00845225012946/REF:797417: (01)00845225012939;All Philips IntraSight Plus Systems with Software Version 6.0.4 Serial Numbers: 500062, 500063, 500064, 500065, 500066, 500074, 500075, 500076, 500077, 500078, 520006, 520014, 520015, 520016, 520017, 520018, 520019, 520020, 520021, 520025, 520026, 520027, 520028, 520029, 520060, 520062, 520065",
           "recallNumber": "Z-3276-2026"
         }
       ]
@@ -18883,7 +20764,7 @@
       "reason": "Undeclared peanuts",
       "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
       "date": "2026-09-23",
-      "status": "Ongoing",
+      "status": "Terminated",
       "classification": "Class II",
       "severity": 4,
       "states": [
@@ -23746,7 +25627,7 @@
     },
     {
       "month": "2026-09",
-      "food": 50,
+      "food": 51,
       "pet_food": 0,
       "products": 193
     },
@@ -23758,15 +25639,15 @@
     },
     {
       "month": "2026-11",
-      "food": 42,
+      "food": 43,
       "pet_food": 0,
-      "products": 153
+      "products": 154
     },
     {
       "month": "2026-12",
-      "food": 0,
+      "food": 8,
       "pet_food": 0,
-      "products": 6
+      "products": 48
     }
   ]
 }
