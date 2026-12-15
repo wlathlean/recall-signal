@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T04:52:56.453291Z",
+  "generatedAt": "2026-12-15T11:14:35.406140Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -17,19 +17,19 @@
     {
       "name": "FDA Food",
       "ok": true,
-      "records": 2887,
+      "records": 2895,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Drug",
       "ok": true,
-      "records": 1639,
+      "records": 1642,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Device",
       "ok": true,
-      "records": 5842,
+      "records": 5871,
       "url": "https://open.fda.gov/apis/"
     },
     {
@@ -40,9 +40,8 @@
     },
     {
       "name": "USDA-FSIS",
-      "ok": false,
-      "records": 0,
-      "note": "Official endpoint unavailable during this refresh; use the linked FSIS page.",
+      "ok": true,
+      "records": 2037,
       "url": "https://www.fsis.usda.gov/recalls"
     },
     {
@@ -520,6 +519,942 @@
           "name": "Nutribullet 600 and 900 series personal blenders",
           "codes": "",
           "recallNumber": "27122"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100394",
+      "section": "food",
+      "category": "Human food",
+      "title": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "brand": "The H.T. Hackney Company",
+      "description": "Foreign object: potential metal shavings",
+      "reason": "Foreign object: potential metal shavings",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "IL",
+        "KY",
+        "MI",
+        "MO"
+      ],
+      "distribution": "MI, IL, KY, MO",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Fresh by Dates between 11/13/26 to 12/31/26",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+          "codes": "Fresh by Dates between 11/13/26 to 12/31/26",
+          "recallNumber": "H-0239-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100349",
+      "section": "food",
+      "category": "Human food",
+      "title": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishabl",
+      "brand": "SK Food Group",
+      "description": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+      "reason": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "VA"
+      ],
+      "distribution": "One distributor in VA",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Internal Lots: WO0287126S10, WO0292195S10 Customer Lots/Best By: 11/14/2026, 02/13/2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishable, MFG By: SK Food Group Groveport, OH 43125, distributed for institutional/foodservice use only",
+          "codes": "Internal Lots: WO0287126S10, WO0292195S10 Customer Lots/Best By: 11/14/2026, 02/13/2027",
+          "recallNumber": "H-0247-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100464",
+      "section": "food",
+      "category": "Human food",
+      "title": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches per tray, 50 sandwich",
+      "brand": "Van-Lang Enterprises, Inc.",
+      "description": "Potential listeria monocytogenes contamination",
+      "reason": "Potential listeria monocytogenes contamination",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "IL"
+      ],
+      "distribution": "IL",
+      "retailers": [],
+      "allergens": [],
+      "codes": "01/16/2026 02/26/2026 05/08/2026 05/20/2026 06/05/2026 06/16/2026 09/24/2026 10/23/2026 10/26/2026 11/09/2026",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches per tray, 50 sandwiches total per case.",
+          "codes": "01/16/2026 02/26/2026 05/08/2026 05/20/2026 06/05/2026 06/16/2026 09/24/2026 10/23/2026 10/26/2026 11/09/2026",
+          "recallNumber": "H-0249-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100386",
+      "section": "food",
+      "category": "Human food",
+      "title": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5 lb bags per 15 lb ca",
+      "brand": "SIMPLOT GLOBAL FOOD LLC",
+      "description": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+      "reason": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class III",
+      "severity": 4,
+      "states": [
+        "AL",
+        "FL",
+        "GA",
+        "NC",
+        "OK",
+        "SC",
+        "TN",
+        "TX"
+      ],
+      "distribution": "27 distributors in AL, FL, GA, NC, OK, SC, TN, and TX",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot: 977 OCT 17 25 01",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5 lb bags per 15 lb case with SKU: 10071179003236 for institutional/food service distribution only (not for retail sale)",
+          "codes": "Lot: 977 OCT 17 25 01",
+          "recallNumber": "H-0242-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100336",
+      "section": "food",
+      "category": "Human food",
+      "title": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstea",
+      "brand": "Family Farmstead Dairy, LLC",
+      "description": "Product may be contaminated with Listeria monocytogenes.",
+      "reason": "Product may be contaminated with Listeria monocytogenes.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Completed",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "CT",
+        "DE",
+        "MA",
+        "NH",
+        "NJ",
+        "NY",
+        "PA",
+        "RI",
+        "TN",
+        "VA",
+        "VT",
+        "WV"
+      ],
+      "distribution": "NY, NJ, VT, NH, MA, PA, RI, CT, DE, VA, WV, and TN",
+      "retailers": [],
+      "allergens": [],
+      "codes": "a.) All lot codes dated 10/16/27 and prior b.) All lot codes dated 10/16/27 and prior",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441 b.) FAMILY FARMSTEAD brand RAW SHARP CHEDDAR; AGED 9+ MONTHS; A2/A2; EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441",
+          "codes": "a.) All lot codes dated 10/16/27 and prior b.) All lot codes dated 10/16/27 and prior",
+          "recallNumber": "H-0262-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100288",
+      "section": "food",
+      "category": "Human food",
+      "title": "120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS Conestoga (CHG) CONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BISCUIT 144/2.25 OZ EL F",
+      "brand": "Pioneer Frozen Foods, LLC",
+      "description": "Potential to be contaminated with Listeria monocytogenes",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "FL",
+        "GA",
+        "TN"
+      ],
+      "distribution": "FL, TN, GA",
+      "retailers": [],
+      "allergens": [],
+      "codes": "The recalled frozen biscuits were produced at C.H. Guenther s Dallas, TX facility between November 1, 2025 through October 31, 2026.",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS Conestoga (CHG) CONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BISCUIT 144/2.25 OZ EL FRMS S SPLT BKD BISC Ellington Farms (BEK) ELLINGTON FARMS SIMPLE SPLIT BISCUIT 144/2.4 OZ SYS BKRSC RDY SPLT WFL BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE READY SPLIT WAFFLE BISCUIT 90/3.0 OZ GH SIMP SPLIT BM BISC Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GH SS BM BKD BISC Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK PREPAKED BISCUIT 90/2.75 OZ GH GLD FLK SS BISC Golden Harvest GOLDEN HARVEST GOLDEN FLAKE SIMPLE SPLIT BISCUIT 75/3 OZ. CL BTR S-SPT BM BISC Chef's Line (US Foods) CHEF'S LINE BUTTER SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE Wendy's W WENDY'S PREBAKED BISCUIT BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC Sysco SYSCO IMPERIAL BUTTERMILK BISCUIT 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE BUTTERMILK READY SPLIT BISCUIT 90/3.17 OZ BISCUIT PARBAKED FROZEN Baker's Source (Sysco) BISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC Conestoga (CHG) CONESTOGA SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ. TH PB BISC Tim Horton's TIM HORTON'S PREBAKED BISCUIT 144/2.25 OZ 3\" GH PRBK BISC Golden Harvest GOLDEN HARVEST PREBAKED BISCUIT 144/2.18 OZ 3\" DQ BKD BIS DQ DAIRY QUEEN BAKED BISCUIT 144/2.1 OZ CON BTRMLK BISC Conestoga (CHG) CONESTOGA BUTTERMILK BISCUIT 90/4''GOLDEN HARVEST SS BTMLK BISCUIT Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT Gordon Choice (GFS) GORDON FOOD SERVICE SOUTHERN STYLE BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT Gordon Choice (GFS) GORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT Gordon Choice (GFS) GORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS Pioneer (CHG) PIONEER SIMPLE SPLIT WAFLE BISCUIT CASE 120/2.25 OZ SS YELLOW BONNET BKD BIS Yellow Bonnet (SGC) SOUTHERN STYLE YELLOW BONNET BAKED BISCUIT 90/4.0 OZ PIO SS BAKED BISCUIT Pioneer (CHG) PIONEER SIMPLE SPLIT BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BISCUIT Pioneer (CHG) PIONEER SIMPLE SPLIT PREBAKED BISCUIT 120/2.85 OZ PIONEER SS 1851 BM BISCUIT Pioneer (CHG) PIONEER SIMPLE SPLIT 1851 BUTTERMILK BISCUIT 144/2.5 OZ PIONEER SS WFL BISC NEW Pioneer (CHG) PIONEER SIMPLE SPLIT WAFFLE BISCUIT NEW 120/2.1 OZ CON BKD BISC Conestoga (CHG) CONESTOGA BAKED BISCUIT 144/2.25 OZ CON SIMPLE SPLT BKD BISC Conestoga (CHG) CONESTOGA SIMPLE SPLIT BAKED BISCUIT 90/3.0 OZ CON SIMP SPLIT BKD BISC Conestoga (CHG) CONESTOGA SIMPLE SPLIT BAKED BISCUIT 210/1.8 OZ CON BKD BISC Conestoga (CHG) CONESTOGA BAKED BISCUIT 144/2.25 OZ CHAMPS SS BISC Champs (PFS Brands) CHAMPS SIMPLE SPLIT BISCUIT 90/3.0 OZ GH PRBKD BISC Golden Harvest GOLDEN HARVEST PREBAKED BISCUIT 90/3.0 OZ WH SS BKD BISC Waffle House WAFFLE HOUSE SIMPLE SPLIT BAKED BISCUIT 120/2.1 OZ SYS BKR SRC BTRMLK BKD BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE BUTTERMILK BAKED BISCUIT 144/2.25 OZ SYS BKR SRC RDY SPL BKD BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE READY SPLIT BAKED BISCUIT 90/3.0 OZ GH SIMP SPLIT BM BISC 144/2.25 OZ GH SS BM BKD BISC 90/2.75 OZ GH GLD FLK SS BISC 75/3 OZ. CL BTR S-SPT BM BISC 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC 90/3.17 OZ BISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC 144/2.25 OZ. TH PB BISC 144/2.25 OZ 3\" GH PRBK BISC 144/2.18 OZ 3\" DQ BKD BIS 144/2.1 OZ CON BTRMLK BISC 90/4''GOLDEN HARVEST SS BTMLK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS 120/2.25 OZ SS YELLOW BONNET BKD BIS 90/4.0 OZ PIO SS BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BIS",
+          "codes": "The recalled frozen biscuits were produced at C.H. Guenther s Dallas, TX facility between November 1, 2025 through October 31, 2026.",
+          "recallNumber": "H-0259-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100317",
+      "section": "food",
+      "category": "Human food",
+      "title": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), Garlic, Water, Parsley",
+      "brand": "Armanino Foods of Distinction, Inc.",
+      "description": "Undeclared tree nuts (pine nuts).",
+      "reason": "Undeclared tree nuts (pine nuts).",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "CA",
+        "IL",
+        "TX"
+      ],
+      "distribution": "Domestic: CA, IL, TX. Foreign: Not applicable.",
+      "retailers": [],
+      "allergens": [
+        "tree nuts"
+      ],
+      "codes": "Lot: C7250047 Best By: 01/31/28",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), Garlic, Water, Parsley, Salt, Sugar, Spices, Xanthan Gum, Nisin. Allergen Alert: Contains Milk NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018073 Basil Pesto with Nuts ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Basil, Water, Olive Oil, Canola Oil, Parmesan Cheese (pasteurized part-skim cows, milk, cheese cultures, salt, enzymes), Garlic, Pine Nuts, Saltt, Citric Acid, Xanthan Gum. Allergen Alert: Contains Milk and Tree Nuts. NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018561 ---Cartons/cases (secondary packaging)--- Stick on Label: BASIL PESTO WITH NUTS UPC: 10041622018568 Cartons/cases: 3/30 oz. CONTAINERS Armanino Brand MFG. BY: ARMANINO FOODS OF DISTINCTION, INC., HAYWARD, CA 94544",
+          "codes": "Lot: C7250047 Best By: 01/31/28",
+          "recallNumber": "H-0248-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100342",
+      "section": "food",
+      "category": "Human food",
+      "title": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Keep Frozen. For Institutional Use Only. UPC 10722652970070. Packed by: Buddy's Kitchen, Inc. Burnsville, MN 55337.",
+      "brand": "Buddy's Kitchen Inc",
+      "description": "Potential Listeria monocytogenes contamination.",
+      "reason": "Potential Listeria monocytogenes contamination.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "ME"
+      ],
+      "distribution": "ME",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot Code: 04/16/2026, 05/11/2026, 05/27/2026, 06/03/2026, 06/15/2026, 06/26/2026, 07/20/2026, 09/23/2026, 09/24/2026, 09/25/2026, 10/07/2026, 10/23/2026.",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Keep Frozen. For Institutional Use Only. UPC 10722652970070. Packed by: Buddy's Kitchen, Inc. Burnsville, MN 55337.",
+          "codes": "Lot Code: 04/16/2026, 05/11/2026, 05/27/2026, 06/03/2026, 06/15/2026, 06/26/2026, 07/20/2026, 09/23/2026, 09/24/2026, 09/25/2026, 10/07/2026, 10/23/2026.",
+          "recallNumber": "H-0246-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100241",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric Ph",
+      "brand": "Evaric Pharmaceuticals Inc.",
+      "description": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
+      "reason": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot # 26020106, 26020107, 26030140, 26030141, Exp: 2/29/2028",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric Pharmaceuticals Inc., 155 Commerce Drive, Hauppauge, New York 11788, NDC 72865-230-10",
+          "codes": "Lot # 26020106, 26020107, 26030140, 26030141, Exp: 2/29/2028",
+          "recallNumber": "D-0197-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100323",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations, UPC 1 91645 85271 7",
+      "brand": "Game Changer Products, LLC",
+      "description": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+      "reason": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Distributed nationwide in the USA including Guam, Northern Marianna island, and Puerto Rico",
+      "retailers": [],
+      "allergens": [],
+      "codes": "All lots within expiry",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations, UPC 1 91645 85271 7",
+          "codes": "All lots within expiry",
+          "recallNumber": "D-0196-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99905",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Rayner Intraocular Lenses Limited: 3 recalled products",
+      "brand": "Rayner Intraocular Lenses Limited",
+      "description": "Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).",
+      "reason": "Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution including in the states and territory of AK, AL, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, and WV. The countries of Belgium, Canada and United Kingdom.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: RayOne Spheric Generic Name: RayOne Spheric Model/Catalog Number: RAO100C Software Version: N/A Product Description: The Rayner C-flex intraocular lenses and the 600C intraocular lens (IOL) are single piece ultraviolet-absorbing posterior chamber intraocular lenses for the treatment of aphakia. The 570C is the C-flex parent model; the 970C is the C-flex Aspheric models and the 600C is 6 mm Aspheric model. The anterior surface of the 600C Aspheric and C-flex Aspheric IOL are modified to have a radially symmetric conic form, designed to reduce spherical aberrations. The 600C is designed to be surgically implanted into the capsular bag of the human eye as a replacement for the crystalline lens following phacoemulsification, with an anterior continuous curvilinear capsulorhexis just covering 360Â¿ of the anterior edge of the IOL optic by 0.5 to 1.0 mm.1 The hydrophilic nature of the Rayacryl material and the design features of the 600C lens reduce the problems of silicone oil adhesion and silicone oil induced opacification.2-5 The Rayner 600C Aspheric IOL has optical and material equivalence to the Rayner C-flex Aspheric 970C. The Rayner 100C Spheric IOL has optical and material equivalence to the Rayner C-flex 570C. The IOL preloaded within the Rayner RayOne injection system is referred to as RayOne Aspheric (RAO600C) and RayOne Spheric (RAO100C)",
+          "codes": "Lot Code: All lots manufactured October 2026 onwards. UDIs: (01)05029867689369 (01)05029867689376 (01)05029867689383 (01)05029867689390 (01)05029867689406 (01)05029867689413 (01)05029867689420 (01)05029867689437 (01)05029867689444 (01)05029867689451 (01)05029867689468 (01)05029867689475 (01)05029867689482 (01)05029867689499 (01)05029867689505 (01)05029867689512 (01)05029867689529 (01)05029867689536 (01)05029867689543 (01)05029867689550 (01)05029867689567 (01)05029867689574 (01)05029867689581 (01)05029867689598 (01)05029867689604 (01)05029867689611 (01)05029867689628 (01)05029867689635 (01)05029867689642 (01)05029867689659 (01)05029867689666 (01)05029867689673 (01)05029867689680 (01)050298676",
+          "recallNumber": "Z-0581-2027"
+        },
+        {
+          "name": "Generic Name: RayOne EMV Generic Name: RayOne EMV Model/Catalog Number: RAO200E Software Version: N/A Product Description: Rayner 200E EMV Intraocular lenses (IOL) are single piece ultraviolet absorbing posterior chamber intraocular lenses for the treatment of aphakia. The 570C is the C-flex parent model; the 970C is the C-flex Aspheric model and the 200E is the 6mm EMV model. The 200E model has material equivalence to the C-flex 570C and 970C IOLs. The anterior surface of the 970C is aspheric and designed to control the spherical aberration of the IOL. This lens is designed to have minimal spherical aberration and is intended to maintain the natural positive spherical aberration of the cornea. The 200E has an aspheric anterior surface designed to control the spherical aberration of the IOL; this lens is designed to have positive spherical aberration and is intended to add to the positive spherical aberration of the cornea. This addition to positive spherical aberration is controlled with pupil size and smoothly transitions to negative spherical aberration towards the edge of the optic (Figure 3) to prevent excessive positive spherical aberration reducing image quality at larger pupil sizes (See Warning #1. for advisory on patients with large pupil sizes). The 200E is designed to be surgically implanted into the capsular bag of the human eye as a replacement for the crystalline lens following phacoemulsification, with an anterior continuous curvilinear capsulorhexis just covering 360Â¿ of the anterior edge of the IOL optic by 0.5 to 1.0 mm [1]. The hydrophilic nature of the Rayacryl material and the design features of the 200E lens reduce the problems of silicone oil adhesion and silicone oil induced opacification [2-6]. The EMV IOL (200E) preloaded within the Rayner RayOne injection system (RAO) is referred to as RayOne EMV (RAO200E). Rayner EMV IOLs are only available as preloaded RAO200E devices. Component: N/A",
+          "codes": "Lot Code: All lots manufactured October 2026 onwards. UDIs: (01)05029867006500 (01)05029867006517 (01)05029867006524 (01)05029867006531 (01)05029867006548 (01)05029867006555 (01)05029867006562 (01)05029867006579 (01)05029867006586 (01)05029867006593 (01)05029867006609 (01)05029867006616 (01)05029867006623 (01)05029867006630 (01)05029867006647 (01)05029867006654 (01)05029867006661 (01)05029867006678 (01)05029867006685 (01)05029867006692 (01)05029867006708 (01)05029867006715 (01)05029867006722 (01)05029867006739 (01)05029867006746 (01)05029867006753 (01)05029867006760 (01)05029867006777 (01)05029867006784 (01)05029867006791 (01)05029867006807 (01)05029867006814 (01)05029867006821 (01)050298670",
+          "recallNumber": "Z-0582-2027"
+        },
+        {
+          "name": "Generic Name: RayOne Aspheric Generic Name: RayOne Aspheric Model/Catalog Number: RAO600C Software Version: N/A Product Description: The Rayner C-flex intraocular lenses and the 600C intraocular lens (IOL) are single piece ultraviolet-absorbing posterior chamber intraocular lenses for the treatment of aphakia. The 570C is the C-flex parent model; the 970C is the C-flex Aspheric models and the 600C is 6 mm Aspheric model. The anterior surface of the 600C Aspheric and C-flex Aspheric IOL are modified to have a radially symmetric conic form, designed to reduce spherical aberrations. The 600C is designed to be surgically implanted into the capsular bag of the human eye as a replacement for the crystalline lens following phacoemulsification, with an anterior continuous curvilinear capsulorhexis just covering 360Â¿ of the anterior edge of the IOL optic by 0.5 to 1.0 mm.1 The hydrophilic nature of the Rayacryl material and the design features of the 600C lens reduce the problems of silicone oil adhesion and silicone oil induced opacification.2-5 The Rayner 600C Aspheric IOL has optical and material equivalence to the Rayner C-flex Aspheric 970C. The Rayner 100C Spheric IOL has optical and material equivalence to the Rayner C-flex 570C. The IOL preloaded within the Rayner RayOne injection system is referred to as RayOne Aspheric (RAO600C) and RayOne Spheric (RAO100C)",
+          "codes": "Lot Code: All lots manufactured October 2026 onwards. UDIs: (01)05029867692000 (01)05029867692017 (01)05029867692024 (01)05029867692031 (01)05029867692048 (01)05029867692055 (01)05029867692062 (01)05029867692079 (01)05029867692086 (01)05029867692093 (01)05029867692109 (01)05029867692116 (01)05029867692123 (01)05029867692130 (01)05029867692147 (01)05029867692154 (01)05029867692161 (01)05029867692178 (01)05029867692185 (01)05029867692192 (01)05029867692208 (01)05029867692215 (01)05029867692222 (01)05029867692239 (01)05029867692246 (01)05029867692253 (01)05029867692260 (01)05029867692277 (01)05029867692284 (01)05029867692291 (01)05029867692307 (01)05029867692314 (01)05029867692321 (01)050298676",
+          "recallNumber": "Z-0580-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100205",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "COMPACT MEDICAL INC.: 2 recalled products",
+      "brand": "COMPACT MEDICAL INC.",
+      "description": "A hole may develop in the bellows. If this happens, tidal volume can leak from the device instead of reaching the patient, causing inadequate ventilation and hypoxia.",
+      "reason": "A hole may develop in the bellows. If this happens, tidal volume can leak from the device instead of reaching the patient, causing inadequate ventilation and hypoxia.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide US distribution. OUS distribution (demo units only) to Aruba Austria Brazil Canada Colombia Dominican Republic Estonia Guatemala Israel Italy Netherlands Poland Saudi Arabia Singapore Spain Switzerland Turkey United Kingdom",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator (Correction-continued use with Pre-Use Test) ButterflyBVM, READY R300/R308 ButterflyBVM A100/A108 ButterflyBVM, PLUS P200/P208",
+          "codes": "ButterflyBVM, READY R300/R308 UDI-DI 00860012073528/ 10860012073525 Lots 000081 , 000083, 000084, 000086, 000093, 000094, 000097, 000098, 000099, 000100, 000101 , 000104, 000107, 000108 ButterflyBVM A100/A108 UDI-DI 00860012073504/ 10860012073501 Lots 000090, 000091 , 000096, 000105 ButterflyBVM, PLUS P200/P208 UDI-DI 00860012073511/ 10860012073518 Lots 000089, 000092, 000095, 000106",
+          "recallNumber": "Z-0529-2027"
+        },
+        {
+          "name": "ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator (Removal - Stop use and remove from service) ButterflyBVM, READY R300/R308 ButterflyBVM A100/A108",
+          "codes": "ButterflyBVM, READY R300/R308 UDI-DI 00860012073528/ 10860012073525 Lots 000109, 000110, 000111, 000112, 000113, 000115, 000116 UDI-DI 00860012073573/ 00860012073580 Lot 000117 ButterflyBVM A100/A108 UDI-DI 00860012073504 Lot number 000114",
+          "recallNumber": "Z-0528-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100152",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "BIOFIRE Blood Culture Identification 2 (BCID2) Panel, 30 pack, REF: RFIT-ASY-0147",
+      "brand": "BioFire Diagnostics, LLC",
+      "description": "Test for detection and identification of bacterial and yeast nucleic acids and genetic determinants associated with antimicrobial resistance have increased risk of false negative results, which may may lead to delayed recognition of pathogen or antimicrobial resistance marker, delays in appropriate: clinical management, antimicrobial therapy, and infection prevention and control measures.",
+      "reason": "Test for detection and identification of bacterial and yeast nucleic acids and genetic determinants associated with antimicrobial resistance have increased risk of false negative results, which may may lead to delayed recognition of pathogen or antimicrobial resistance marker, delays in appropriate: clinical management, antimicrobial therapy, and infection prevention and control measures.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of SC, MD, NC, PA, FL, GA, NY, MA and the country of CA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI-DI: 00815381020338. Lot: 0727226",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "BIOFIRE Blood Culture Identification 2 (BCID2) Panel, 30 pack, REF: RFIT-ASY-0147",
+          "codes": "UDI-DI: 00815381020338. Lot: 0727226",
+          "recallNumber": "Z-0583-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100239",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "AVID Medical, Inc.: 2 recalled products",
+      "brand": "AVID Medical, Inc.",
+      "description": "Reports of open seals on the header bags for kits distributed between 7/31/2026 and 8/7/2026.The unsealed header bag compromises the sterile barrier integrity of the product and therefore the sterility of its contents.",
+      "reason": "Reports of open seals on the header bags for kits distributed between 7/31/2026 and 8/7/2026.The unsealed header bag compromises the sterile barrier integrity of the product and therefore the sterility of its contents.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of MS and WY.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "GENERAL PACK; Model/Catalog Number: VAMH009-05; Software Version: No; Product Description: Convenience Kit; Component: No;",
+          "codes": "Model/Catalog Number: VAMH009-05; UDI: 10809160453964; Lot Number: 1704420; Expiration Date: 2/28/2027;",
+          "recallNumber": "Z-0569-2027"
+        },
+        {
+          "name": "EXTREMITY PACK; Model/Catalog Number: MMOK009-04; Software Version: N/A; Product Description: Convenience Kit; Component: No;",
+          "codes": "Model/Catalog Number: MMOK009-04; UDI: 10809160460757; Lot Number: 1696119; Expiration Date: 2/29/2028;",
+          "recallNumber": "Z-0568-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100161",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Datascope Corp.: 2 recalled products",
+      "brand": "Datascope Corp.",
+      "description": "Potential issue that may cause an Autofill Failure Alarm and may prevent therapy from starting or continuing.",
+      "reason": "Potential issue that may cause an Autofill Failure Alarm and may prevent therapy from starting or continuing.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [],
+      "distribution": "No US distribution. International distribution to Australia, Bangladesh, Belgium, Bulgaria, Chile, Cyprus, Czech Republic, Finland, France, Germany, Greece, Hong Kong, Iceland, Indonesia, Ireland, Italy, Korea, Republic of, Lithuania, Malaysia, Morocco, Netherlands, Norway, Oman, Pakistan, Peru, Poland, Portugal, Qatar, Romania, Saudi Arabia, Slovakia, Slovenia, South Africa, Spain, Sweden, Switzerland, Thailand, Turkey, Turkmenistan, United Arab Emirates, United Kingdom, Vietnam.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Cardiosave Rescue IABP. Product Code: 0998-00-0800-83.",
+          "codes": "Product Code: 0998-00-0800-83. UDI-DI: 10607567108407. Serial Number: CH217677I5.",
+          "recallNumber": "Z-0497-2027"
+        },
+        {
+          "name": "Cardiosave Hybrid IABP. Product Codes: 0998-00-0800-31, 0998-00-0800-32, 0998-00-0800-35, 0998-00-0800-52, 0998-00-0800-55, 0998-UC-0800-55.",
+          "codes": "1. Product Code: 0998-00-0800-31; UDI-DI: 10607567109053. Serial Numbers: CH269429L7, CH269428L7, CH269315L7, CH268007K7, CH268006K7, CH268005K7, CH268004K7, CH268003K7, CH267976K7, CH267975K7, CH267974K7, CH267973K7, CH267467K7, CH267466K7, CH267444K7, CH267443K7, CH267442K7, CH267441K7, CH267440K7, CH260987H7, CH257867F7, CH257377F7, CH256637E7, CH255836E7, CH255706E7, CH254292D7, CH243116J6, CH243114J6, CH238288G6, CH238287G6, CH234148E6, CH223537K5, CH216627H5, CH205189A5, CH205188A5, CH205187A5, CB386439B4, CB386438B4, CB378077I3, CB378076I3, CB378073I3, CB376457H3, CB376456H3, CB376454H3, CB376453H3, CB375078H3, CB375077H3, CB375076H3, CB373330G3, CB369975E3, CB361695K2, CB361694K2, CB",
+          "recallNumber": "Z-0496-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100267",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Aerogen CNTS 60 mL Syringe Pouched - Pack of 5 Nebulizer (Direct Patient Interface) Model No. AG-AS3085",
+      "brand": "Aerogen Ltd.",
+      "description": "CNTS syringe packs may contain incorrect ENFit enteral syringes that are incompatible with the CNTS system. In a worst case scenario, issue may lead to a delay in therapy.",
+      "reason": "CNTS syringe packs may contain incorrect ENFit enteral syringes that are incompatible with the CNTS system. In a worst case scenario, issue may lead to a delay in therapy.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US distribution nationwide. OUS distribution to Austria, Belgium, Croatia, Czech Republic, Finland, Hungary, Italy, Netherlands, Poland, Portugal, Romania, Slovakia, Spain and Sweden; Australia, Brazil, Canada, Chile, Costa Rica, Hong Kong, Iceland, Israel, Kuwait, Malaysia, New Zealand, Panama, Qatar, Russia, Saudi Arabia, South Africa, South Korea, Switzerland, Thailand, Tunisia, United Arab Emirates, United Kingdom and Vietnam.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "AG-AS3085; UDI-DI 05391517930405; Vendor lots 25I23009, 26E29001, 26F10013, 26G08043 and 26I01012, mapped to syringe lots HM25044 and HM26031",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Aerogen CNTS 60 mL Syringe Pouched - Pack of 5 Nebulizer (Direct Patient Interface) Model No. AG-AS3085",
+          "codes": "AG-AS3085; UDI-DI 05391517930405; Vendor lots 25I23009, 26E29001, 26F10013, 26G08043 and 26I01012, mapped to syringe lots HM25044 and HM26031",
+          "recallNumber": "Z-0593-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100157",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Beaver-Visitec International, Inc.: 6 recalled products",
+      "brand": "Beaver-Visitec International, Inc.",
+      "description": "Ophthalmic blades may contain an open seal compromising sterility assurance.",
+      "reason": "Ophthalmic blades may contain an open seal compromising sterility assurance.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution including in the states and territory of AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV and the countries of Japan, Australia, Belgium, Bulgaria, Canada, Denmark, Dominican Republic, Finland, France, Germany, Hong Kong, Hungary, Ireland, Israel, Italy, KOREA, REPUBLIC OF, Lebanon, Luxembourg, Malaysia, Malta, Mexico, Netherlands, New Zealand, Norway, Puerto Rico, Qatar, REPUBLIC OF NORTH MACEDONIA, Saudi Arabia, Singapore, Spain, Sweden, Switzerland, Taiwan, Province of China, United Arab Emirates, United Kingdom.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Beaver Mini-Blade REF: BEAVER6900",
+          "codes": "GTIN 00886158004424/Lot Code: LOT numbers affected: 6093400, 6093401, 6094203, 6094304, 6095224, 6095886, 6096607, 6098084, 6098862, 6099697, 6100071, 6100218, 6101525, 6102021, 6102696, 6103017, 6103230, 6103313, 6103523, 6103772, 6104364, 6105028, 6105159.",
+          "recallNumber": "Z-0588-2027"
+        },
+        {
+          "name": "Beaver Mini-Blade (rounded tip sharp on one side) REF: 364820",
+          "codes": "GTIN: 00886158004455/Lot Code: LOT numbers affected:6094705, 6096316, 6097790, 6098264, 6103527, 6103775, 6104214, 6104911, 6106609.",
+          "recallNumber": "Z-0585-2027"
+        },
+        {
+          "name": "Beaver Lamellar Blade, sharp all around REF: BEAVER6700",
+          "codes": "GTIN 00886158004417/LOT numbers affected:6095225, 6096605, 6098263, 6099066, 6100914, 6102220, 6105764, 6106164",
+          "recallNumber": "Z-0586-2027"
+        },
+        {
+          "name": "Beaver Mini-Blade (rounded tip sharp on one side) REF: BEAVER6400",
+          "codes": "GTIN 00886158004394/ LOT numbers affected: 6094706, 6095455, 6096317, 6097599, 6097789, 6099696, 6101055, 6101974, 6103529, 6103774, 6104213, 6104249, 6104910, 6105255, 6105454, 6106256.",
+          "recallNumber": "Z-0584-2027"
+        },
+        {
+          "name": "Beaver Mini-Blade, Contains 100 Blades BEAVER6700 REF: 364822",
+          "codes": "GTIN 00886158004479/Lot Code: LOT affected: 6097147",
+          "recallNumber": "Z-0587-2027"
+        },
+        {
+          "name": "Beaver Mini-Blade, Contains 100 Blades BEAVER6900 Model/Catalog Number: 364823 Software Version: N/A Product Description: Bulk Sterile version of BEAVER6400 for BVI kit packer customers.",
+          "codes": "GTIN 00886158004486/Lot Code: LOT numbers affected: 6093979, 6095885, 6098085, 6098402, 6098861, 6100219, 6102697, 6103231, 6103314, 6103524, 6103773, 6104365.",
+          "recallNumber": "Z-0589-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100240",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "GLP Centrifuge Module For use with GLP systems Track, List Numbers 06Q03-01 and 06Q03-51",
+      "brand": "Abbott Laboratories",
+      "description": "Certain GLP Centrifuge Modules containing a GLP Centrifuge updated to use R-290 (refrigerant-grade propane), were placed into service without the required CM Upgrade Kit for Coolant (ventilation system kit). Without the kit, if a propane leak occurs, propane could accumulate within the centrifuge enclosure near energized electrical components, creating a potential fire or explosion hazard. The issue is limited to modules with serial numbers below M20A011000 that were powered on without the upgrade kit installed.",
+      "reason": "Certain GLP Centrifuge Modules containing a GLP Centrifuge updated to use R-290 (refrigerant-grade propane), were placed into service without the required CM Upgrade Kit for Coolant (ventilation system kit). Without the kit, if a propane leak occurs, propane could accumulate within the centrifuge enclosure near energized electrical components, creating a potential fire or explosion hazard. The issue is limited to modules with serial numbers below M20A011000 that were powered on without the upgrade kit installed.",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution in the states of CA, CO, WI, and TX. The countries of Czech Republic, Indonesia, Poland, Portugal, Spain, UK.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "LN 06Q03-01: UDI-DI: 00380740186647, Serial Numbers: M05A010302, M05A010711; LN 06Q03-51: UDI-DI: 00380740208691, Serial Numbers: M20A010265, M20A010484, M20A010485, M20A010486, M20A010487, M20A010523, M20A010527, M20A010530, M20A010541, M20A010556, M20A010557, M20A010562, M20A010563, M20A010566, M20A010572, M20A010573, M20A010549, M20A010552",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "GLP Centrifuge Module For use with GLP systems Track, List Numbers 06Q03-01 and 06Q03-51",
+          "codes": "LN 06Q03-01: UDI-DI: 00380740186647, Serial Numbers: M05A010302, M05A010711; LN 06Q03-51: UDI-DI: 00380740208691, Serial Numbers: M20A010265, M20A010484, M20A010485, M20A010486, M20A010487, M20A010523, M20A010527, M20A010530, M20A010541, M20A010556, M20A010557, M20A010562, M20A010563, M20A010566, M20A010572, M20A010573, M20A010549, M20A010552",
+          "recallNumber": "Z-0570-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100179",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Medshape, INC.: 2 recalled products",
+      "brand": "Medshape, INC.",
+      "description": "Due to a manufacturing issue where the wire tip may break off during implantation.",
+      "reason": "Due to a manufacturing issue where the wire tip may break off during implantation.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution in the states of FL, NV, CO, AZ, TX, NC, SC, VA, GA, IL, NJ, WI, CA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: EF1 Generic Name: Wire, 2.0 x 450mm, Olive, Drill tip Model/Catalog Number: DNE-6000-201 Software Version: NA Product Description: The Enovis External Fixation System is available in various configurations. These fixators use several pin designs of various diameters and lengths. Pins are available in Ti6AI4V, implantable titanium (ASTM F136), or 316L implantable stainless steel (ASTM F138). The fixators are made from aluminum and stainless steel. The D DNE-6000-201: Wire, 2.0 x 450mm, Olive, Drill tip, are drilled through the extremity bones and connected on both sides to the external frame assembly via locking nuts. Component: NA",
+          "codes": "Lot Code: Device Part Numbers:DNE-6000-201 GTIN:00810028396036 GMDN 67571 Lots : 004102; 004158; 004175; 004425",
+          "recallNumber": "Z-0591-2027"
+        },
+        {
+          "name": "Generic Name: EF1 Generic Name: Wire, 2.0 x 450mm, Smooth, Drill tip Model/Catalog Number: DNE-6000-200 Software Version: NA Product Description: The Enovis External Fixation System is available in various configurations. These fixators use several pin designs of various diameters and lengths. Pins are available in Ti6AI4V, implantable titanium (ASTM F136), or 316L implantable stainless steel (ASTM F138). The fixators are made from aluminum and stainless steel. The DNE-6000-200: Wire, 2.0 x 450mm, Smooth, Drill tip are drilled through the extremity bones and connected on both sides to the external frame assembly via locking nuts. Component: NA",
+          "codes": "Lot Code: Device Part Numbers:DNE-6000-200 GTIN:00810028396029 GMDN 67571 Lots : 004104; 004199; 004488; 004618",
+          "recallNumber": "Z-0590-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100146",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Chirp Innovation, LLC: 2 recalled products",
+      "brand": "Chirp Innovation, LLC",
+      "description": "Mentstrual pad device marketed for treatment that has not been cleared or approved by the FDA.",
+      "reason": "Mentstrual pad device marketed for treatment that has not been cleared or approved by the FDA.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Chirp Halo Menstrual Relief Muscle Stimulator Pads REF: A-TENS-MRPAD-2P-BK, sold in 2-pack, 3-pack and 6-pack",
+          "codes": "All Lots/UDI: 00810091141526 (Master Carton UDI: 10810091141523)",
+          "recallNumber": "Z-0566-2027"
+        },
+        {
+          "name": "Chirp Halo Menstrual Bundle (consist of 3/Menstrual relief Muscle stimulator - 2 packs) REF: B013-N1A1A",
+          "codes": "All Lots/UDI: 00810091141526 (Master Carton UDI: 10810091141523)",
+          "recallNumber": "Z-0567-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99775",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Agilent Technologies Singapore (International) Pte Ltd: 3 recalled products",
+      "brand": "Agilent Technologies Singapore (International) Pte Ltd",
+      "description": "The analyzer may experience reagent overflow, resulting in heater unit malfunction or inoperability. This could impact instrument performance and/or cause minor burns to users.",
+      "reason": "The analyzer may experience reagent overflow, resulting in heater unit malfunction or inoperability. This could impact instrument performance and/or cause minor burns to users.",
+      "action": "Stop using the affected product and follow the official repair, replacement, or refund instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - U.S. Nationwide distribution including the states and territory of AK, AL AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, and WV. The countries of Australia, Austria, Bahrain, Belgium, Brazil, Canada, Canary Islands, Chile, China, Costa Rica, Croatia, Cyprus, Czechia, Denmark, Ecuador, Finland, France, Germany, Greece, Hong Kong, India, Ireland, Israel, Italy, Japan, Jordan, Kuwait, Lebanon, Luxembourg, Malaysia, Morocco, Netherlands, New Zealand, Norway, Pakistan, Panama, Peru, Poland, Portugal, Qatar, Saudi Arabia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Tunisia, Turkey, United Arab Emirates, United Kingdom.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: Artisan Link Pro Special Staining System Generic Name: Artisan Link Pro Model/Catalog Number: AR31030 Software Version: Not Applicable Product Description: SLIDE STAINER, AUTOMATED Component: No",
+          "codes": "Lot Code: UDI-DI 05700571108451 All product serial numbers.",
+          "recallNumber": "Z-0563-2027"
+        },
+        {
+          "name": "Generic Name: Artisan Link Pro Special Staining System Generic Name: Artisan Link Pro Model/Catalog Number: AR31027 Software Version: Not Applicable Product Description: SLIDE STAINER, AUTOMATED Component: No",
+          "codes": "Lot Code: UDI-DI 05700571112786 All product serial numbers.",
+          "recallNumber": "Z-0564-2027"
+        },
+        {
+          "name": "Generic Name: Artisan Link Pro Special Staining System Generic Name: Artisan Link Model/Catalog Number: AR21030 Software Version: Not Applicable Product Description: SLIDE STAINER, AUTOMATED Component: No",
+          "codes": "Lot Code: UDI-DI: Not Applicable All product serial numbers.",
+          "recallNumber": "Z-0565-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100242",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "AVID Medical, Inc.: 2 recalled products",
+      "brand": "AVID Medical, Inc.",
+      "description": "The kit was mislabeled with the incorrect model number.",
+      "reason": "The kit was mislabeled with the incorrect model number.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the state of VA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "POUCHES FOR PETG JARS, 10's; Model/Catalog Number: LIFE0170-01; Software Version: No; Product Description: Convenience Kit; Component: No",
+          "codes": "Model/Catalog Number: LIFE0170-01; UDI: 10809160511626; Lot Number: 1668238; Expiration Date: 9/30/2028;",
+          "recallNumber": "Z-0572-2027"
+        },
+        {
+          "name": "MOISTURE BARRIER POUCH 5 PK; Model/Catalog Number: LIFE0219-01; Software Version: N/A; Product Description: Convenience Kit; Component: No;",
+          "codes": "Model/Catalog Number: LIFE0219-01; UDI: 10809160315064; Lot Number: 1648363; Expiration Date: 9/26/2028;",
+          "recallNumber": "Z-0571-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100271",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Johnson & Johnson ETHICON 4000 stapler, REF EC3DT45L; surgical stapler",
+      "brand": "Ethicon Endo Surgery, LLC",
+      "description": "Device may dearticulate during firing.",
+      "reason": "Device may dearticulate during firing.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of OH, TX, PA, OR, FL.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI/DI 10705036043553, Lot Codes: A9N700",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Johnson & Johnson ETHICON 4000 stapler, REF EC3DT45L; surgical stapler",
+          "codes": "UDI/DI 10705036043553, Lot Codes: A9N700",
+          "recallNumber": "Z-0592-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100000",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Surface Inside-Out Access Catheter System REF 600200/C REF 600200/F Surfacer Inside-Out Access Catheter System - Workstation Sheath Introducer for cardiovascular use.",
+      "brand": "Merit Medical Systems, Inc.",
+      "description": "A quality issue may result in the radiopaque tip separating from catheter tip.",
+      "reason": "A quality issue may result in the radiopaque tip separating from catheter tip.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DC",
+        "DE",
+        "FL",
+        "GA",
+        "ID",
+        "IN",
+        "LA",
+        "MI",
+        "MN",
+        "MO",
+        "NC",
+        "NJ",
+        "NV",
+        "NY",
+        "OH",
+        "PA",
+        "SC",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "WI"
+      ],
+      "distribution": "U.S.: AR, AZ, CA, CO, CT, DC, DE, FL, GA, ID, IN, LA, MI, MN, MO, NC, NJ, NV, NY, OH, PA, SC, TN, TX, UT, VA, and WI. O.U.S.: Australia, Austria, Canada, Colombia, Germany, Republic of Korea, Kuwait, Lebanon, Mexico, Nicaragua, Oman, Panama, Saudi Arabia, Slovakia, Spain, Sweden, Switzerland, United Arab Emirates, United Kingdom and Uruguay.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Catalog Number: 600200/C UDI-DI code: 00884450762158 Lot Numbers: 3404290000 3405380000 3409530000 3414970000 3416110000 3417220000 3434780000 3435130000 3404290000R 3405380000R 3405410000R 3405410000R1 Catalog Number: 600200/F UDI-DI code: 00884450419809 Lot Numbers: 3437520000 H3410062 H3561463",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Surface Inside-Out Access Catheter System REF 600200/C REF 600200/F Surfacer Inside-Out Access Catheter System - Workstation Sheath Introducer for cardiovascular use.",
+          "codes": "Catalog Number: 600200/C UDI-DI code: 00884450762158 Lot Numbers: 3404290000 3405380000 3409530000 3414970000 3416110000 3417220000 3434780000 3435130000 3404290000R 3405380000R 3405410000R 3405410000R1 Catalog Number: 600200/F UDI-DI code: 00884450419809 Lot Numbers: 3437520000 H3410062 H3561463",
+          "recallNumber": "Z-0495-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100437",
+      "section": "food",
+      "category": "Human food",
+      "title": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
+      "brand": "Advanced Nutritional Supplements LLC",
+      "description": "Product contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
+      "reason": "Product contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Not Yet Classified",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide via internet sales. Products were also sold via their retail store.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot 55R40",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
+          "codes": "Lot 55R40",
+          "recallNumber": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100372",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407. NDC Outer Ca",
+      "brand": "GLENMARK PHARMACEUTICALS INC",
+      "description": "Defective Container: Glass ampul shatters when being opened.",
+      "reason": "Defective Container: Glass ampul shatters when being opened.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Not Yet Classified",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot #: G2710017 and G2710018, Ex. Date November 2027",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407. NDC Outer Carton: 68462-758-25; NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01",
+          "codes": "Lot #: G2710017 and G2710018, Ex. Date November 2027",
+          "recallNumber": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "fsis-FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage P",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+      "brand": "",
+      "description": "",
+      "reason": "['Misbranding', 'Unreported Allergens']",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-04",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "NC"
+      ],
+      "distribution": "['North Carolina']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
         }
       ]
     },
@@ -2509,6 +3444,38 @@
       ]
     },
     {
+      "id": "fsis-Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineli",
+      "section": "food",
+      "category": "Human food",
+      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
+      "brand": "",
+      "description": "",
+      "reason": "['Import Violation']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "MD",
+        "MO",
+        "TX"
+      ],
+      "distribution": "['Maryland', 'Missouri', 'Texas']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "fda-food-100106",
       "section": "food",
       "category": "Human food",
@@ -4054,6 +5021,43 @@
           "name": "Justforjoyful Farm Animals Refrigerator Magnets",
           "codes": "",
           "recallNumber": "27103"
+        }
+      ]
+    },
+    {
+      "id": "fsis-Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Mis",
+      "section": "food",
+      "category": "Human food",
+      "title": "Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Misbranding And Undeclared Allergens",
+      "brand": "",
+      "description": "",
+      "reason": "['Unreported Allergens']",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-22",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "AL",
+        "CO",
+        "CT",
+        "GA",
+        "IA",
+        "MA",
+        "ME",
+        "MI"
+      ],
+      "distribution": "['Alabama', 'Colorado', 'Connecticut', 'Georgia', 'Iowa', 'Maine', 'Massachusetts', 'Michigan']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
         }
       ]
     },
@@ -6081,6 +7085,41 @@
       ]
     },
     {
+      "id": "fsis-FSIS Issues Public Health Alert For Meat And Poultry Products Containing Biscuit",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert For Meat And Poultry Products Containing Biscuits Recalled Due to Possible Listeria Contamination",
+      "brand": "",
+      "description": "",
+      "reason": "['Product Contamination']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-14",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "AR",
+        "LA",
+        "MS",
+        "OK",
+        "TN",
+        "TX"
+      ],
+      "distribution": "['Arkansas', 'Louisiana', 'Mississippi', 'Oklahoma', 'Tennessee', 'Texas']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-11063",
       "section": "products",
       "category": "Appliances & electronics",
@@ -6605,7 +7644,7 @@
       "reason": "Undeclared Sesame",
       "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
       "date": "2026-11-11",
-      "status": "Ongoing",
+      "status": "Terminated",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -8156,6 +9195,36 @@
           "name": "Hemochron Jr., Whole Blood Microcoagulation System, Activated Partial Thromboplastin Time (APTT) Test Cuvette, REF: J103",
           "codes": "UDI-DI: 10711234103012, Lot(Expiration): B6JCA005(02/28/2027), C6JCA008(03/31/2027), D6JCA011(04/30/2027), K5JCA041(10/31/2026), C6JCA007(03/31/2027)",
           "recallNumber": "Z-0317-2027"
+        }
+      ]
+    },
+    {
+      "id": "fsis-FSIS Issues Public Health Alert for Meat and Poultry Products Due to Misbranding",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert for Meat and Poultry Products Due to Misbranding and Undeclared Allergens",
+      "brand": "",
+      "description": "",
+      "reason": "['Unreported Allergens']",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-06",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "['Georgia', 'South Carolina', 'Nationwide']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
         }
       ]
     },
@@ -12575,6 +13644,42 @@
       ]
     },
     {
+      "id": "fsis-Imperio Distribution LLC Recalls Beef Jerky Products Produced Without the Benefi",
+      "section": "food",
+      "category": "Human food",
+      "title": "Imperio Distribution LLC Recalls Beef Jerky Products Produced Without the Benefit of Inspection",
+      "brand": "",
+      "description": "",
+      "reason": "['Produced Without Benefit of Inspection']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-24",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "IA",
+        "IL",
+        "IN",
+        "MI",
+        "MN",
+        "MS",
+        "WI"
+      ],
+      "distribution": "['Illinois', 'Indiana', 'Iowa', 'Michigan', 'Minnesota', 'Mississippi', 'Wisconsin']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-11030",
       "section": "products",
       "category": "Baby & child",
@@ -14082,6 +15187,36 @@
       ]
     },
     {
+      "id": "fsis-Kayem Foods Inc. Recalls Meat and Poultry Products Due to Possible Temperature A",
+      "section": "food",
+      "category": "Human food",
+      "title": "Kayem Foods Inc. Recalls Meat and Poultry Products Due to Possible Temperature Abuse",
+      "brand": "",
+      "description": "",
+      "reason": "['Processing Defect']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-17",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "['Nationwide']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-11026",
       "section": "products",
       "category": "Sports & outdoors",
@@ -14624,7 +15759,7 @@
       "reason": "Contamination with Listeria monocytogenes",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-10-14",
-      "status": "Ongoing",
+      "status": "Terminated",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -18404,6 +19539,77 @@
       ]
     },
     {
+      "id": "fsis-FSIS Issues Public Health Alert for Ineligible Chicken Vienna-Style Sausage Prod",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert for Ineligible Chicken Vienna-Style Sausage Products Illegally Imported From Jamaica",
+      "brand": "",
+      "description": "",
+      "reason": "['Import Violation']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-06",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "AL",
+        "FL",
+        "GA",
+        "MD",
+        "TX"
+      ],
+      "distribution": "['Alabama', 'Florida', 'Georgia', 'Maryland', 'Texas']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
+      "id": "fsis-Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From",
+      "section": "food",
+      "category": "Human food",
+      "title": "Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From The Republic of Colombia",
+      "brand": "",
+      "description": "",
+      "reason": "['Import Violation']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-02",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "AZ",
+        "CA",
+        "CO",
+        "FL",
+        "IL",
+        "KY",
+        "MN",
+        "TX"
+      ],
+      "distribution": "['Arizona', 'California', 'Colorado', 'Florida', 'Illinois', 'Kentucky', 'Minnesota', 'Texas']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-11013",
       "section": "products",
       "category": "Baby & child",
@@ -18893,7 +20099,7 @@
       "reason": "Contamination with Listeria monocytogenes",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-09-30",
-      "status": "Ongoing",
+      "status": "Terminated",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -18999,7 +20205,7 @@
       "reason": "Product may contain foreign material: small stones and other hard objects.",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-09-30",
-      "status": "Ongoing",
+      "status": "Completed",
       "classification": "Class II",
       "severity": 4,
       "states": [
@@ -20254,6 +21460,76 @@
       ]
     },
     {
+      "id": "fsis-Sempio Food Services Inc. Recalls Ready-To-Eat Chicken Stew Products Imported Wi",
+      "section": "food",
+      "category": "Human food",
+      "title": "Sempio Food Services Inc. Recalls Ready-To-Eat Chicken Stew Products Imported Without the Benefit of Import Reinspection",
+      "brand": "",
+      "description": "",
+      "reason": "['Import Violation']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-09-25",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "FL",
+        "GA",
+        "IL",
+        "MD",
+        "NJ",
+        "NY",
+        "PA",
+        "VA"
+      ],
+      "distribution": "['Florida', 'Georgia', 'Illinois', 'Maryland', 'New Jersey', 'New York', 'Pennsylvania', 'Virginia']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
+      "id": "fsis-Fontanini Foods LLC Recalls Raw, Frozen Pork Sausage Products Due to Possible Fo",
+      "section": "food",
+      "category": "Human food",
+      "title": "Fontanini Foods LLC Recalls Raw, Frozen Pork Sausage Products Due to Possible Foreign Matter Contamination",
+      "brand": "",
+      "description": "",
+      "reason": "['Product Contamination']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-09-25",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "CA",
+        "FL",
+        "MI",
+        "NV"
+      ],
+      "distribution": "['California', 'Florida', 'Michigan', 'Nevada']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-10992",
       "section": "products",
       "category": "Baby & child",
@@ -21203,7 +22479,7 @@
       "reason": "Potential Salmonella contamination",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-09-23",
-      "status": "Ongoing",
+      "status": "Completed",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -22889,6 +24165,36 @@
       ]
     },
     {
+      "id": "fsis-Star Meat Delivery Inc. Recalls Raw Pork, Beef, and Goat Products Produced Witho",
+      "section": "food",
+      "category": "Human food",
+      "title": "Star Meat Delivery Inc. Recalls Raw Pork, Beef, and Goat Products Produced Without the Benefit of Inspection",
+      "brand": "",
+      "description": "",
+      "reason": "['Produced Without Benefit of Inspection']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-09-22",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "['Nationwide']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-10974",
       "section": "products",
       "category": "Baby & child",
@@ -24362,153 +25668,153 @@
   "trends": [
     {
       "month": "2024-12",
-      "food": 29,
+      "food": 36,
       "pet_food": 0,
       "products": 50
     },
     {
       "month": "2025-01",
-      "food": 46,
+      "food": 57,
       "pet_food": 0,
       "products": 159
     },
     {
       "month": "2025-02",
-      "food": 40,
+      "food": 46,
       "pet_food": 0,
       "products": 130
     },
     {
       "month": "2025-03",
-      "food": 41,
+      "food": 45,
       "pet_food": 0,
       "products": 131
     },
     {
       "month": "2025-04",
-      "food": 55,
+      "food": 61,
       "pet_food": 0,
       "products": 157
     },
     {
       "month": "2025-05",
-      "food": 30,
+      "food": 39,
       "pet_food": 0,
       "products": 123
     },
     {
       "month": "2025-06",
-      "food": 50,
+      "food": 60,
       "pet_food": 0,
       "products": 137
     },
     {
       "month": "2025-07",
-      "food": 62,
+      "food": 69,
       "pet_food": 0,
       "products": 150
     },
     {
       "month": "2025-08",
-      "food": 44,
+      "food": 46,
       "pet_food": 0,
       "products": 123
     },
     {
       "month": "2025-09",
-      "food": 41,
+      "food": 46,
       "pet_food": 0,
       "products": 130
     },
     {
       "month": "2025-10",
-      "food": 69,
+      "food": 76,
       "pet_food": 0,
       "products": 186
     },
     {
       "month": "2025-11",
-      "food": 40,
+      "food": 41,
       "pet_food": 0,
       "products": 147
     },
     {
       "month": "2025-12",
-      "food": 57,
+      "food": 63,
       "pet_food": 0,
       "products": 146
     },
     {
       "month": "2026-01",
-      "food": 40,
+      "food": 41,
       "pet_food": 0,
       "products": 139
     },
     {
       "month": "2026-02",
-      "food": 44,
+      "food": 49,
       "pet_food": 0,
       "products": 143
     },
     {
       "month": "2026-03",
-      "food": 38,
+      "food": 43,
       "pet_food": 0,
       "products": 109
     },
     {
       "month": "2026-04",
-      "food": 42,
+      "food": 45,
       "pet_food": 0,
       "products": 206
     },
     {
       "month": "2026-05",
-      "food": 44,
+      "food": 48,
       "pet_food": 0,
       "products": 145
     },
     {
       "month": "2026-06",
-      "food": 46,
+      "food": 50,
       "pet_food": 0,
       "products": 160
     },
     {
       "month": "2026-07",
-      "food": 42,
+      "food": 48,
       "pet_food": 0,
       "products": 206
     },
     {
       "month": "2026-08",
-      "food": 34,
+      "food": 41,
       "pet_food": 0,
       "products": 174
     },
     {
       "month": "2026-09",
-      "food": 51,
+      "food": 55,
       "pet_food": 0,
       "products": 193
     },
     {
       "month": "2026-10",
-      "food": 42,
+      "food": 46,
       "pet_food": 0,
       "products": 180
     },
     {
       "month": "2026-11",
-      "food": 43,
+      "food": 46,
       "pet_food": 0,
       "products": 154
     },
     {
       "month": "2026-12",
-      "food": 8,
+      "food": 19,
       "pet_food": 0,
-      "products": 63
+      "products": 80
     }
   ]
 }
