@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T01:53:40.261168Z",
+  "generatedAt": "2026-12-21T21:57:53.482727Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -17,19 +17,19 @@
     {
       "name": "FDA Food",
       "ok": true,
-      "records": 2869,
+      "records": 2905,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Drug",
       "ok": true,
-      "records": 1618,
+      "records": 1648,
       "url": "https://open.fda.gov/apis/"
     },
     {
       "name": "FDA Device",
       "ok": true,
-      "records": 5853,
+      "records": 5905,
       "url": "https://open.fda.gov/apis/"
     },
     {
@@ -647,6 +647,1411 @@
       ]
     },
     {
+      "id": "fda-food-100244",
+      "section": "food",
+      "category": "Human food",
+      "title": "Joonsung Trading, Inc.: 8 recalled products",
+      "brand": "Joonsung Trading, Inc.",
+      "description": "Undeclared Wheat and the Contains statement does not declare Soy.",
+      "reason": "Undeclared Wheat and the Contains statement does not declare Soy.",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-16",
+      "status": "Completed",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "OR",
+        "WA"
+      ],
+      "distribution": "Distributed in OR and WA.",
+      "retailers": [],
+      "allergens": [
+        "soy",
+        "wheat"
+      ],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder, Soy Sauce, Hondash. Contains Milk and Tuna.",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0264-2027"
+        },
+        {
+          "name": "Albacore Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Reg. Vinegar, Sushi Vinegar, Garlic Powder, Soy Sauce. Contains Soy.",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0268-2027"
+        },
+        {
+          "name": "Yakisoba Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Soy Sauce, Tomato Puree & Ketchup, Oyster Sauce, Worcestershire Sauce, Sugar, Onion & Garlic Powder. Hondashi, Black Pepper, Corn Starch. Contains Milk and Tuna, Anchovy.",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0266-2027"
+        },
+        {
+          "name": "Champon Soup Base (Soup Base) packaged in 32oz Plastic Jug, keep refrigerated. Affected label declares Ingredient: Hot Pepper, Soybean Oil, Chicken Soup Base, Garlic, Hondashi. Contains: Milk and Tuna.",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0263-2027"
+        },
+        {
+          "name": "Tofu Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Soy Sauce, Sugar, White Miso, Garlic Powder, Ginger Powder, Mirin. Contains Soy.",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0269-2027"
+        },
+        {
+          "name": "Ponzu Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Reg. Vinegar, Bonito, Soy Sauce, Mirin, Lemon Juice. Contains: Soy and Tuna",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0267-2027"
+        },
+        {
+          "name": "Teriyaki Marinade Sauce packaged in 1-gallon jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Soy Sauce, Ginger Powder, Sake, Onion Powder, Mirin, Black Pepper, Water. Contains Soy.",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0270-2027"
+        },
+        {
+          "name": "Galbi Marinade Sauce packaged in 0.5 gal jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder, Soy Sauce, Hondash. Contains Milk and Tuna.",
+          "codes": "All dates prior to OCT 27 2026 are all recalled",
+          "recallNumber": "H-0265-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100424",
+      "section": "food",
+      "category": "Human food",
+      "title": "FRESHPOINT CENTRAL FLORIDA, INC.: 4 recalled products",
+      "brand": "FRESHPOINT CENTRAL FLORIDA, INC.",
+      "description": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "reason": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [
+        "FL",
+        "GA",
+        "TN"
+      ],
+      "distribution": "Florida, Tennessee and Georgia",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by Date 03/25",
+          "codes": "Best by 3/25",
+          "recallNumber": "H-0273-2027"
+        },
+        {
+          "name": "Item # 010852, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Bacon Egg, Best by Date 3/25",
+          "codes": "Best by 3/25",
+          "recallNumber": "H-0272-2027"
+        },
+        {
+          "name": "Item #010854, 1/40 CT, Created Fresh, Bulk 40 CT Breakfast Sandwich Ham Egg , Best by Date 3/25",
+          "codes": "Best by 3/25",
+          "recallNumber": "H-0274-2027"
+        },
+        {
+          "name": "Item # 010804, 1/1 CT Created Fresh, Breakfast Sandwich Homestyle Chicken, Best by Dates 03/20, 03/29, 04/05, 04/08, 04/12, 04/19, and 04/21 Item # 040804 1/6 CT Created Fresh Breakfast Sandwich Homestyle Chicken Best by dates 03/18, 03/18, 03/20, 03/22, 03/27, 03/29, 04/01, 04/02, 04/03, 04/05, 04/08, 04/09, 04/10, 04/15, 04/17, 04/19, 04/21, and 04/22",
+          "codes": "Best by 3/25",
+          "recallNumber": "H-0275-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100291",
+      "section": "food",
+      "category": "Human food",
+      "title": "Craft Kitchen, LLC: 2 recalled products",
+      "brand": "Craft Kitchen, LLC",
+      "description": "Ready to Eat spicy chicken sandwiches may contain raw/ uncooked chicken.",
+      "reason": "Ready to Eat spicy chicken sandwiches may contain raw/ uncooked chicken.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "57 locations nationwide via wholesale in MO and IL.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Way Cafe SPICY CHICKEN WITH CHEESE Keep Refrigerated CRAFT KITCHENS MARYLAND HEIGHTS, MO 63043\" UPC 797734418170.",
+          "codes": "261910, 262010, 262126",
+          "recallNumber": "H-0293-2027"
+        },
+        {
+          "name": "Spicy chicken sandwich on a biscuit, label reads in part as \"On the Way Cafe SPICY CHICKEN BISCUIT Keep Refrigerated CRAFT KITCHENS: MARYLAND HEIGHTS, MO 63043\" UPC 456000054060",
+          "codes": "261910, 262010, 262126",
+          "recallNumber": "H-0294-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100368",
+      "section": "food",
+      "category": "Human food",
+      "title": "Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB90). Caffeinated peppermint mint labeled as a dietary supplement, containing natural caffeine (green coffee bean extract), L-theanine, vitamin B6 and vi",
+      "brand": "Neurogum, Inc.",
+      "description": "Calcium stearate and sucralose are not listed in the ingredients statement.",
+      "reason": "Calcium stearate and sucralose are not listed in the ingredients statement.",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class III",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Recalled product was shipped nationwide and in the following countries: Canada, Australia, United Kingdom, South Korea, Italy, Norway, Switzerland, and Saudi Arabia",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot L14985, EXP:11/2027 Lot L15265, EXP:04/2028 Lot L15436, EXP:06/2028",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB90). Caffeinated peppermint mint labeled as a dietary supplement, containing natural caffeine (green coffee bean extract), L-theanine, vitamin B6 and vitamin B12. Shelf stable. OTHER INGREDIENTS: Sorbitol, Natural Flavors, Magnesium Stearate, Spirulina Extract for Blue Color Flakes, Monk Fruit, Steviol Glycosides, Gum Arabic. Flexible plastic stand-up pouch, 90 pieces per pouch. serving size 1 piece. 117 grams. UPC: 8 50008 16079 0",
+          "codes": "Lot L14985, EXP:11/2027 Lot L15265, EXP:04/2028 Lot L15436, EXP:06/2028",
+          "recallNumber": "H-0289-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100482",
+      "section": "food",
+      "category": "Human food",
+      "title": "HUEL INC: 12 recalled products",
+      "brand": "HUEL INC",
+      "description": "wheat cross-contact contamination",
+      "reason": "wheat cross-contact contamination",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "US only via website",
+      "retailers": [],
+      "allergens": [
+        "wheat"
+      ],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298123",
+          "codes": "MK6201, MK6238",
+          "recallNumber": "H-0285-2027"
+        },
+        {
+          "name": "Huel Salted Caramel Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298130",
+          "codes": "MK6188, MK6236",
+          "recallNumber": "H-0284-2027"
+        },
+        {
+          "name": "Huel Essential Vanilla Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290455",
+          "codes": "HB5227, HB5311, HB6110, MK6142, MK6146, MK6239, HB5314",
+          "recallNumber": "H-0288-2027"
+        },
+        {
+          "name": "Huel Essential Chocolate Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290479",
+          "codes": "HB5230, HB5322, HB5323, HB6121, MK6140, MK6240, MK6141, HB6124",
+          "recallNumber": "H-0287-2027"
+        },
+        {
+          "name": "Huel Berry Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298093",
+          "codes": "MK6233",
+          "recallNumber": "H-0278-2027"
+        },
+        {
+          "name": "Huel Coffee Caramel Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298116",
+          "codes": "MK6226, MK6229",
+          "recallNumber": "H-0281-2027"
+        },
+        {
+          "name": "Huel Chocolate Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298086",
+          "codes": "MK6190, MK6231",
+          "recallNumber": "H-0279-2027"
+        },
+        {
+          "name": "Huel Mint Chocolate Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298109",
+          "codes": "MK6230",
+          "recallNumber": "H-0282-2027"
+        },
+        {
+          "name": "Huel Vanilla Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298055",
+          "codes": "MK6187, MK6236",
+          "recallNumber": "H-0286-2027"
+        },
+        {
+          "name": "Huel Cinnamon Roll Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298147",
+          "codes": "MK6230",
+          "recallNumber": "H-0280-2027"
+        },
+        {
+          "name": "Huel Banana Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298079",
+          "codes": "MK6229",
+          "recallNumber": "H-0277-2027"
+        },
+        {
+          "name": "Huel Original Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298062",
+          "codes": "MK6201, MK6202, MK6238",
+          "recallNumber": "H-0283-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-98511",
+      "section": "food",
+      "category": "Human food",
+      "title": "Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages. Product is packed into black cardboard box, UPC 724087947668.",
+      "brand": "USA LESS Inc.",
+      "description": "Presence of undeclared drug ingredient Tadalafil.",
+      "reason": "Presence of undeclared drug ingredient Tadalafil.",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "severity": 4,
+      "states": [],
+      "distribution": "The product is promoted and sold for sexual enhancement on the website usaless.com and possibly other websites.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UPC 724087947668. Expiration date 10/2027 (stamped on the back of package)",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages. Product is packed into black cardboard box, UPC 724087947668.",
+          "codes": "UPC 724087947668. Expiration date 10/2027 (stamped on the back of package)",
+          "recallNumber": "H-0276-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100463",
+      "section": "food",
+      "category": "Human food",
+      "title": "Gazab Sago Fryums, 14oz bag, UPC 841970020267. 20, 14oz retail packages per wholesale case.",
+      "brand": "United Trading Inc.",
+      "description": "Product contains undeclared nonpermitted color additive Carmoisine (CI 14720, formerly certifiable as Ext D&C Red 10) also known as Acid Red 14",
+      "reason": "Product contains undeclared nonpermitted color additive Carmoisine (CI 14720, formerly certifiable as Ext D&C Red 10) also known as Acid Red 14",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "AZ",
+        "CA",
+        "CO",
+        "IA",
+        "IL",
+        "IN",
+        "MI",
+        "MN",
+        "MO",
+        "NY",
+        "OH",
+        "PA",
+        "WI"
+      ],
+      "distribution": "AZ CA CO IA IL IN MI MN MO NY OH PA WI",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UT25C11",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Gazab Sago Fryums, 14oz bag, UPC 841970020267. 20, 14oz retail packages per wholesale case.",
+          "codes": "UT25C11",
+          "recallNumber": "H-0291-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100377",
+      "section": "food",
+      "category": "Human food",
+      "title": "Naia CHOCOLATE BANANA BAR SORBETTO Net Wt. 3 oz. UPC: 853900003288",
+      "brand": "Naia, Inc.",
+      "description": "Undeclared allergens (tree nuts, milk, and egg). Pistachio Bar Gelato bars were packaged in wrappers labeled as Chocolate Banana Bar Sorbetto.",
+      "reason": "Undeclared allergens (tree nuts, milk, and egg). Pistachio Bar Gelato bars were packaged in wrappers labeled as Chocolate Banana Bar Sorbetto.",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "CA",
+        "NV"
+      ],
+      "distribution": "Domestic: CA, NV. Foreign: Not applicable.",
+      "retailers": [],
+      "allergens": [
+        "milk",
+        "egg",
+        "tree nuts"
+      ],
+      "codes": "BB: Oct/05/2027; Oct/06/2027; Oct/07/2027; Oct/08/2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Naia CHOCOLATE BANANA BAR SORBETTO Net Wt. 3 oz. UPC: 853900003288",
+          "codes": "BB: Oct/05/2027; Oct/06/2027; Oct/07/2027; Oct/08/2027",
+          "recallNumber": "H-0271-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100476",
+      "section": "food",
+      "category": "Human food",
+      "title": "Chocolate Fudge, Abdallah Candies, Net Wt. 8oz (227g). UPC 7 66684-00635 5. Abdallah Candies, Apple Valley, MN 55124.",
+      "brand": "Abdallah Incorporated",
+      "description": "Undeclared allergen (walnuts).",
+      "reason": "Undeclared allergen (walnuts).",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "FL",
+        "KS",
+        "MI",
+        "MN",
+        "MO",
+        "ND",
+        "NH",
+        "NY",
+        "OK",
+        "TX",
+        "WY"
+      ],
+      "distribution": "AZ, CA, CO, CT, FL, KS, MN, MI, MO, ND, NH, NY, OK, TX, WY.",
+      "retailers": [],
+      "allergens": [
+        "tree nuts"
+      ],
+      "codes": "Lot 0BE1 Sell By: 05/22/2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Chocolate Fudge, Abdallah Candies, Net Wt. 8oz (227g). UPC 7 66684-00635 5. Abdallah Candies, Apple Valley, MN 55124.",
+          "codes": "Lot 0BE1 Sell By: 05/22/2027",
+          "recallNumber": "H-0290-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100353",
+      "section": "food",
+      "category": "Human food",
+      "title": "Veselka Classic Potato and Cheese Pierogies",
+      "brand": "VESELKA LORIMER COMMISSARY LLC",
+      "description": "Contains undeclared beef and celery",
+      "reason": "Contains undeclared beef and celery",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "CT",
+        "NJ",
+        "NY"
+      ],
+      "distribution": "NY, NJ, CT",
+      "retailers": [],
+      "allergens": [],
+      "codes": "lot code 72-091226, best by 09/12/2027",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Veselka Classic Potato and Cheese Pierogies",
+          "codes": "lot code 72-091226, best by 09/12/2027",
+          "recallNumber": "H-0292-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100335",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "EPM Packaging, Inc.: 22 recalled products",
+      "brand": "EPM Packaging, Inc.",
+      "description": "CGMP Deviations",
+      "reason": "CGMP Deviations",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+          "codes": "Lot N24131X1 (Exp. 11/30/2026)",
+          "recallNumber": "D-0225-2027"
+        },
+        {
+          "name": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapolis, IN; NDC: 82868-059-20",
+          "codes": "Lot: E122042507, Exp Date: 11/30/2026",
+          "recallNumber": "D-0213-2027"
+        },
+        {
+          "name": "Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden Prairie, MN. (NDC 67296-2199-1)",
+          "codes": "Lot 076106X1 (Exp. 08/31/2027); Lot 076106X4 (Exp. 08/31/2027); Lot 076106X2 (Exp. 08/31/2027); Lot 076106X3 (Exp. 08/31/2027)",
+          "recallNumber": "D-0216-2027"
+        },
+        {
+          "name": "Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7",
+          "codes": "Lot 142728X1 (Exp. 06/30/2027)",
+          "recallNumber": "D-0218-2027"
+        },
+        {
+          "name": "Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Limited Mandideep, India; Distributed by: Bryant Ranch, Burbank, CA 91504; NDC: 63629-9456-1.",
+          "codes": "Lot A01937X1 (Exp. 09/30/2027); Lot A01074X1 (Exp. 05/31/2027); Lot B00907X1 (Exp. 07/31/2028)",
+          "recallNumber": "D-0208-2027"
+        },
+        {
+          "name": "Cephalexin 500mg, capsules, packaged in a) 10-count bottle (NDC 82868-095-10); and b) 30-count bottle (NDC 82868-095-30).; Repackaged from: Ascend Laboratories, Distributed By: Northwind Pharmaceuticals, Indianapolis, IN 46203",
+          "codes": "Lot # E103502501 (Exp Date: 12/31/2027); Lot # E103502502 (Exp Date: 12/31/2027); Lot # E103502503 (Exp Date: 12/31/2027).",
+          "recallNumber": "D-0221-2027"
+        },
+        {
+          "name": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Bryant Ranch, Burbank, CA 91504, NDC: 63629-8968-01",
+          "codes": "Lot 140316X1 (Exp. 11/30/2026)",
+          "recallNumber": "D-0207-2027"
+        },
+        {
+          "name": "Cefadroxil, 500 mg capsules, 20 count, Rx only, Manufactured By: Lupin Limited Manideep, India; Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320. NDC 63187-883-20.",
+          "codes": "Lot 25161006 (Exp. 09/30/2027); Lot 25349015 (Exp. 05/31/2028)",
+          "recallNumber": "D-0217-2027"
+        },
+        {
+          "name": "Cephalexin 500mg, capsules, 28-count bottle, Rx only, Manufactured by: Aurobindo Pharma Limited, Hyderabad, 500 032, India, Distributed By: Redpharm Drug Eden Prairie, MN 55344, NDC: 67296-0246-5",
+          "codes": "Lot # 25045AX1 (Exp Date: 05/31/2027).",
+          "recallNumber": "D-0222-2027"
+        },
+        {
+          "name": "Cephalexin 500mg, capsules, packaged in a) 12-count bottle (NDC 71335-2976-1); b) 14-count bottle (NDC 71335-2685-01); c) 20-count bottle (NDC 63629-5740-1); d) 21-count bottle (NDC 71335-2704-01); and e) 30-count bottle (NDC 63629-5742-01), Rx only, Mfg by: Aurobindo Pharma LTD, Hyderabad-500 032 India, Distributed by: Bryant Ranch, Burbank CA, 91504",
+          "codes": "Lot # 25008AX6 (Exp Date: 02/28/2027); Lot # 25008AX3 (Exp Date: 02/28/2027); Lot # 25008AX5 (Exp Date: 02/28/2027); Lot # 25008AX2 (Exp Date: 02/28/2027); Lot # 25008AX1 (Exp Date: 02/28/2027); Lot # 25008AX4 (Exp Date: 02/28/2027).",
+          "recallNumber": "D-0220-2027"
+        },
+        {
+          "name": "Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 71205-672-14); b) 15 count bottle (NDC 71205-672-15); c) 20 count bottle (NDC 71205-672-20); d) 28 count bottle (NDC 71205-672-28); e) 30 count bottle (NDC 71205-672-30); f) 40 count bottle (NDC 71205-672-40); Rx only, Manufactured By: Lupin Limited Mandideep 482 046 India; Packaged by: EPM Packaging Lexington, NE 68850; Relabeled by Proficient Rx LP, Thousand Oaks, CA 91320",
+          "codes": "Lot 24250019 (Exp. 03/31/2027); Lot 24250020 (Exp. 03/31/2027); Lot 24338006 (Exp. 03/31/2027); Lot 24338008 (Exp. 03/31/2027); Lot 24338007 (Exp. 03/31/2027); Lot 25051006 (Exp. 04/30/2027); Lot 25051007 (Exp. 04/30/2027); Lot 25161012 (Exp. 11/30/2027); Lot 25161013 (Exp. 04/30/2027); Lot 25161016 (Exp. 05/31/2027); Lot 25161014 (Exp. 04/30/2027); Lot 25161015 (Exp. 05/31/2027); Lot 25230007 (Exp. 11/30/2027); Lot 25231005 (Exp. 11/30/2026); Lot 25234005 (Exp. 03/31/2027); Lot 25234011 (Exp. 11/30/2027); Lot 25234006 (Exp. 03/31/2027); Lot 25234007 (Exp. 03/31/2027); Lot 25234012 (Exp. 11/30/2027); Lot 25289018 (Exp. 03/31/2027); Lot 25289019 (Exp. 11/30/2027); Lot 25289020 (Exp. 11/30/202",
+          "recallNumber": "D-0211-2027"
+        },
+        {
+          "name": "Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Rising Health LLC, Saddlebrook, NJ, 07663, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2079-1",
+          "codes": "Lot # B24099X1 (Exp Date: 11/30/2026); Lot # B25038X1 (Exp Date: 04/30/2027)",
+          "recallNumber": "D-0219-2027"
+        },
+        {
+          "name": "Cefdinir, 300 mg capsules, packaged in a) 14 count bottle (NDC 67296-1448-7); b) 20 count bottle (NDC 67296-1448-2), Rx only, Manufactured by: Alkem Laboratories Ltd, India; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+          "codes": "Lot 140316x1 (Exp. 11/30/2026); Lot 140130X1 (Exp. 12/31/2026)",
+          "recallNumber": "D-0215-2027"
+        },
+        {
+          "name": "Cephalexin 500 mg, capsules, packaged in a) 10-count bottle (NDC 67296-0976-1); b) 14-count bottle (NDC 67296-0976-5); c) 20-count bottle (NDC 67296-0976-2); d) 28-count bottle (NDC 67296-0976-6); e) 30-count bottle (NDC 67296-0976-3); and f) 40-count bottle (NDC 67296-0976-4). Rx only, Manufactured By: Alkem Laboratories LTD, India; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+          "codes": "Lot # 142373X1 (Exp Date: 06/30/2028); Lot # 141657X1 (Exp Date: 04/30/2027); Lot # 140182X1 (Exp Date: 12/31/2027); Lot # 141437X2 (Exp Date: 03/31/2027); Lot # 140035X1 (Exp Date: 12/31/2027); Lot # 140034X1 (Exp Date: 12/31/2027); Lot # 140629X4 (Exp Date: 01/31/2028); Lot # 142792X2 (Exp Date: 06/30/2027); Lot # 143148X1 (Exp Date: 07/31/2027); Lot # 143148X2 (Exp Date: 07/31/2027); Lot # 141658X1 (Exp Date: 04/30/2027); Lot # 140629X3 (Exp Date: 01/31/2028); Lot # 141438X2 (Exp Date: 03/31/2027); Lot # 142499X1 (Exp Date: 05/31/2027); Lot # 142351X1 (Exp Date: 05/31/2027); Lot # 143037X1 (Exp Date: 07/31/2027); Lot # 143381X2 (Exp Date: 08/31/2027); Lot # 140180X1 (Exp Date: 12/31/2027)",
+          "recallNumber": "D-0212-2027"
+        },
+        {
+          "name": "Cephalexin 500mg, capsules, packaged in a) 14-count bottle (NDC 63629-7743-01); b) 20-count bottle (NDC 63629-7742-01); c) 21-count bottle (NDC 63629-7629-01); d) 28-count bottle (NDC 63629-7740-01); e) 30-count bottle (NDC 63629-7618-01); and f) 40-count bottle (NDC 63629-7605-01); Rx only, Manufactured by Alkem Laboratories LTD, India; Distributed by: Bryant Ranch, Burbank CA 91504.",
+          "codes": "Lot # 141306X6 (Exp Date: 03/31/2027); Lot # 141307X3 (Exp Date: 03/31/2027); Lot # 141310X4 (Exp Date: 03/31/2027); Lot # 141306X5 (Exp Date: 03/31/2027); Lot # 141307X2 (Exp Date: 03/31/2027); Lot # 141306X4 (Exp Date: 03/31/2027); Lot # 141310X3 (Exp Date: 03/31/2027); Lot # 141306X3 (Exp Date: 03/31/2027); Lot # 141310X2 (Exp Date: 03/31/2027); Lot # 141306X2 (Exp Date: 03/31/2027); Lot # 141307X1 (Exp Date: 03/31/2027); Lot # 141306X1 (Exp Date: 03/31/2027); Lot # 141310X1 (Exp Date: 03/31/2027).",
+          "recallNumber": "D-0206-2027"
+        },
+        {
+          "name": "Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 53002-2182-2); b) 20 count bottle (NDC 53002-2182-3); c) 21 count bottle (NDC 53002-2182-4); d) 28 count bottle (NDC 53002-2182-5); e) 30 count (NDC 53002-2182-6); f) 40 count (NDC 53002-2182-9); Manufactured By: Alkem Laboratories LTD Mumbai India 400 013; Manufactured for: Ascend Laboratories LLC, Parsippany, NJ, 07054, Distributed By: Pharmedix, Union City, CA 94587.",
+          "codes": "Lot 031824D2 (Exp. 12/31/2026); Lot 031824D1 (Exp. 12/31/2026); Lot 060324D2 (Exp. 02/28/2027); Lot 060324D1 (Exp. 02/28/2027); Lot 061324D2 (Exp. 02/28/2027); Lot 072624D2 (Exp. 04/30/2027)",
+          "recallNumber": "D-0210-2027"
+        },
+        {
+          "name": "Cephalexin 500 mg capsules packaged in a)10 count bottle (NDC 82868-057-10); b) 20 count bottle (NDC 82868-057-20); c) 21 count bottle (NDC 82868-057-21); d) 28 count bottles (NDC 82868-057-28); and e) 30 count bottle (NDC 82868-057-30); Repackaged from: Aurobindo Pharma USA; Distributed By: Northwind Pharmaceuticals, Indianapolis, IN 46203.",
+          "codes": "Lot # E101082525 (Exp Date: 02/28/2027); Lot # E101082530 (Exp Date: 04/30/2027); Lot # E101082532 (Exp Date: 04/30/2027); Lot # E101082529 (Exp Date: 04/30/2027); Lot # E101082523 (Exp Date: 02/28/2027); Lot # E101082524 (Exp Date: 02/28/2027); Lot # E101082531 (Exp Date: 04/30/2027)",
+          "recallNumber": "D-0209-2027"
+        },
+        {
+          "name": "Cefdinir, 300 mg capsules, packaged in a) 14 count bottle (NDC 71205-224-14); b) 20 count bottle (NDC 71205-224-20), Rx only; Relabeled by: Proficient Rx LP, Thousand Oaks, CA 91320; Distributed by Rising Health LLC, Saddlebrook , NJ 07663",
+          "codes": "Lot # 25218004 (Exp Date: 1/31/2027); Lot # 25239004 (Exp Date: 1/31/2027); Lot # 25239003 (Exp Date: 1/31/2027); Lot # 252890022 (Exp Date: 1/31/2027); Lot # 25289026 (Exp Date: 1/31/2027); Lot # 25289025 (Exp Date: 2/28/2027); Lot # 25289027 (Exp Date: 2/28/2027); Lot # 25289024 (Exp Date: 1/31/2027); Lot # 25289023 (Exp Date: 1/31/2027); Lot # 25289021 (Exp Date: 1/31/2027).",
+          "recallNumber": "D-0214-2027"
+        },
+        {
+          "name": "Cefadroxil, 500 mg capsules, packaged in a) 14 count bottle (NDC 67296-0491-2); b) 20 count bottle (NDC 67296-0491-1) , Rx only, Manufactured By: Lupin Limited Mandideep 462 046 India; Distributed By: Redpharm Drug, Eden Prairie, MN 55344",
+          "codes": "Lot 306151X1 (Exp. 11/30/2026); Lot 306064X1 (Exp. 11/30/2026); Lot A00764X2 (Exp. 03/31/2027); Lot A01074X1 (Exp. 05/31/2027); Lot B00373X1 (Exp. 03/31/2028); Lot A01074X2 (Exp. 05/31/2027); Lot B00807X1 (Exp. 05/31/2028)",
+          "recallNumber": "D-0227-2027"
+        },
+        {
+          "name": "Cephalexin 500mg, capsules, packaged in a) 14-count bottle (NDC 67296-0037-4); and b) 28-count bottle (NDC 67296-0037-7).Rx only, Mfg: Teva Pharmaceuticals USA Inc, North Wales PA 19454, Distributed by: Redpharm Drug, Eden Prairie, MS 55344.",
+          "codes": "Lot # 074230X1 (Exp Date: 06/30/2027); Lot # 076132X1 (Exp Date: 07/31/2027); Lot # 074229X1 (Exp Date: 06/30/2027); Lot # 076131X1 (Exp Date: 07/31/2027); Lot # 07613X2 (Exp Date: 07/31/2027)",
+          "recallNumber": "D-0223-2027"
+        },
+        {
+          "name": "Cefdinir 300MG, capsules, 20-count bottle, Rx only, Manufactured by Alkem Laboratories, Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320, NDC 71205-576-20",
+          "codes": "Lot # 25349016 (Exp Date: 11/30/2026); Lot # 25349017 (Exp Date: 11/30/2026).",
+          "recallNumber": "D-0224-2027"
+        },
+        {
+          "name": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-0526-4), Rx only, Manufactured by: Aurobindo Pharma LTD, Hyderabad-500 032 India; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+          "codes": "Lot 25051AX1 (Exp. 05/31/2027)",
+          "recallNumber": "D-0226-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100417",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Granules Pharmaceuticals Inc.: 2 recalled products",
+      "brand": "Granules Pharmaceuticals Inc.",
+      "description": "CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.",
+      "reason": "CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide within the U.S.A.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.",
+          "codes": "a) [100-count] Batch, expiry: Batch GPC240318A, exp 1/31/2027 and b) [1000-count] Batch, expiry: GPC240034A , exp 12/31/2026 ; GPC240035A , exp 12/31/2026 ; GPC240036A , exp 12/31/2026 ; GPC240037A , exp 1/31/2027 ; GPC240038A , exp 1/31/2027 ; GPC240039A , exp 1/31/2027 ; GPC240210A , exp 1/31/2027 ; GPC240211A , exp 1/31/2027 ; GPC240212A , exp 1/31/2027 ; GPC240213A , exp 1/31/2027 ; GPC240214A , exp 1/31/2027 ; GPC240215A , exp 1/31/2027 ; GPC240216A , exp 1/31/2027 ; GPC240316A , exp 1/31/2027 ; GPC240317A , exp 1/31/2027 ; GPC240318B , exp 1/31/2027 ; GPC240319A , exp 1/31/2027 ; GPC240320A , exp 1/31/2027 ; GPC240324A , exp 3/31/2027 ; GPC240325A , exp 3/31/2027 ; GPC240552A , exp 3/3",
+          "recallNumber": "D-0202-2027"
+        },
+        {
+          "name": "Prazosin Hydrochloride Capsules, USP, 5 mg, a) 100 capsules (NDC 76282-723-01) and b) 250 capsules (NDC 76282-723-25) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.",
+          "codes": "a) [100-count] Batch, expiry: Batch GPC240237A, exp 2/28/2027 and b) [250-count] Batch, expiry: GPC240049A , exp 12/31/2026 ; GPC240229A , exp 12/31/2026 ; GPC240230A , exp 12/31/2026 ; GPC240231A , exp 12/31/2026 ; GPC240232A , exp 12/31/2026 ; GPC240233A , exp 12/31/2026 ; GPC240234A , exp 1/31/2027 ; GPC240235A , exp 1/31/2027 ; GPC240236A , exp 1/31/2027 ; GPC240238A , exp 2/28/2027 ; GPC240306A , exp 2/28/2027 ; GPC240307A , exp 2/28/2027 ; GPC240308A , exp 2/28/2027 ; GPC240309A , exp 2/28/2027 ;",
+          "recallNumber": "D-0203-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100471",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "NxStage Medical: 2 recalled products",
+      "brand": "NxStage Medical",
+      "description": "Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
+      "reason": "Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay\"safe Exchange Set, 2,500 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. NO. 054-25322. Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC 46163-209-94",
+          "codes": "Lot #: 25SGPD061, Exp. Date 6/30/2027",
+          "recallNumber": "D-0199-2027"
+        },
+        {
+          "name": "DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/Low Calcium and Attached stay safe Exchange Set, 2,000 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. No. 054-20222. Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC: 46163-209-92",
+          "codes": "Lot #: 25PGPD026, Exp. Date 5/31/2027; 26AGPD030, Exp. Date 7/31/2027; 25SGPD041, Exp. Date 6/30/2027",
+          "recallNumber": "D-0198-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100440",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Ibuprofen Tablets, USP 800 mg, 500-count bottle, Rx Only, Marketed by GSMS, Incorporated, Camarillo, CA 93012 USA, NDC 51407-841-05",
+      "brand": "Golden State Medical Supply Inc.",
+      "description": "Presence of Foreign Substance: aluminum particulate contamination localized on the surface of the tablets.",
+      "reason": "Presence of Foreign Substance: aluminum particulate contamination localized on the surface of the tablets.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide in the USA",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot # GS069303, Exp 01/31/2030.",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Ibuprofen Tablets, USP 800 mg, 500-count bottle, Rx Only, Marketed by GSMS, Incorporated, Camarillo, CA 93012 USA, NDC 51407-841-05",
+          "codes": "Lot # GS069303, Exp 01/31/2030.",
+          "recallNumber": "D-0205-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100520",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Anecream5 Lidocaine 5% Anorectal Cream, Net Wt. 30 grams, Dist by: Focus Health Group 5802 Kingston Pike, Knoxville TN 37919, NDC 24357-702-30",
+      "brand": "BioMed Laboratories, LLC.",
+      "description": "Stability Data Does Not Support Expiry",
+      "reason": "Stability Data Does Not Support Expiry",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "USA Nationwide",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot#: 010014, Exp 12/31/2026; 0001887140, Exp 6/30/2027; 0001904629, Exp 7/31/2027",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Anecream5 Lidocaine 5% Anorectal Cream, Net Wt. 30 grams, Dist by: Focus Health Group 5802 Kingston Pike, Knoxville TN 37919, NDC 24357-702-30",
+          "codes": "Lot#: 010014, Exp 12/31/2026; 0001887140, Exp 6/30/2027; 0001904629, Exp 7/31/2027",
+          "recallNumber": "D-0204-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100396",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g), Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA 30722, (119) NDC 52389-752-02.",
+      "brand": "Kobayashi America Manufacturing, LLC",
+      "description": "cGMP regulations",
+      "reason": "cGMP regulations",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "USA Nationwide",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot#: 066E5, 068E5, Exp 4/30/2027; 149G5, Exp 6/30/2027; 080L5, Exp 10/31/2027; 081L5, Exp 11/30/2027; 205M5, 206M5, Exp 12/31/2027; 100A6, Exp 2/29/2028; 051F6, 243E6, 108F6, Exp 5/31/2028",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g), Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA 30722, (119) NDC 52389-752-02.",
+          "codes": "Lot#: 066E5, 068E5, Exp 4/30/2027; 149G5, Exp 6/30/2027; 080L5, Exp 10/31/2027; 081L5, Exp 11/30/2027; 205M5, 206M5, Exp 12/31/2027; 100A6, Exp 2/29/2028; 051F6, 243E6, 108F6, Exp 5/31/2028",
+          "recallNumber": "D-0201-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100119",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Integra LifeSciences Corp. (NeuroSciences): 14 recalled products",
+      "brand": "Integra LifeSciences Corp. (NeuroSciences)",
+      "description": "The devices do not meet the endotoxin limits required by ANSI/AAMI ST72 and ISO 11737-3. The possible harms can include mild transient localized inflammation and transient low-grade fever.",
+      "reason": "The devices do not meet the endotoxin limits required by ANSI/AAMI ST72 and ISO 11737-3. The possible harms can include mild transient localized inflammation and transient low-grade fever.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution including in the states of California, Colorado, Florida, Georgia, Illinois, Indiana, Kentucky, Maryland, Massachusetts, Missouri, Nevada, New Jersey, New York, Ohio, Pennsylvania, Tennessee, Texas, Utah, Virginia, Washington, Wisconsin.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: Braided Polyglycolic Acid Polymers - PGA Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62513; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ PGA suture is a synthetic absorbable braided sterile, surgical suture composed of homopolymers of glycolide (100%). PGA sutures are dyed with D&C violet # 2 and coated. PGA sutures are also available un-dyed (white). PGA meets all requirements established by the United States Pharmacopeia (USP) for Synthetic Absorbable Surgical Sutures. Component: N/A",
+          "codes": "SKU: 62513; UDI: 00619498625130; All Lots;",
+          "recallNumber": "Z-0635-2027"
+        },
+        {
+          "name": "Generic Name: Braided Polyglycolic Acid Polymers - PGA Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62511; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ PGA suture is a synthetic absorbable braided sterile, surgical suture composed of homopolymers of glycolide (100%). PGA sutures are dyed with D&C violet # 2 and coated. PGA sutures are also available un-dyed (white). PGA meets all requirements established by the United States Pharmacopeia (USP) for Synthetic Absorbable Surgical Sutures. Component: N/A;",
+          "codes": "SKU: 62511; UDI: 00381780363906; All Lots;",
+          "recallNumber": "Z-0633-2027"
+        },
+        {
+          "name": "Generic Name: Chromic CatGut Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62502; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62502; UDI: 00381780363814; All Lots;",
+          "recallNumber": "Z-0624-2027"
+        },
+        {
+          "name": "Generic Name: Braided Black Silk Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62509; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ SILK is non-absorbable sterile, surgical suture composed of an organic protein called fibroin. This protein is derived from the domesticated species Bombyx mori (B. mori) of the family Bombycidae. SILK sutures are processed to remove the natural waxes and gums. SILK suture is dyed black and coated uniformly with silicone to reduce capillarity, and to increase surface lubricity, to enhance handling, ease passage through tissue and knot run-down properties. SILK sutures are dyed black with Logwood extract to enhance visibility in tissue. SILK meets all requirements established by the United States Pharmacopeia (U.S.P.) for Non-absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62509; UDI: 00381780363883; All Lots;",
+          "recallNumber": "Z-0631-2027"
+        },
+        {
+          "name": "Generic Name: Braided Black Silk Sutures 1/2 Circle Reverse Cut; Model/Catalog Number: 62510; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ SILK is non-absorbable sterile, surgical suture composed of an organic protein called fibroin. This protein is derived from the domesticated species Bombyx mori (B. mori) of the family Bombycidae. SILK sutures are processed to remove the natural waxes and gums. SILK suture is dyed black and coated uniformly with silicone to reduce capillarity, and to increase surface lubricity, to enhance handling, ease passage through tissue and knot run-down properties. SILK sutures are dyed black with Logwood extract to enhance visibility in tissue. SILK meets all requirements established by the United States Pharmacopeia (U.S.P.) for Non-absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62510; UDI: 00381780363890; All Lots;",
+          "recallNumber": "Z-0632-2027"
+        },
+        {
+          "name": "Generic Name: Braided Polyglycolic Acid Polymers - PGA Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62512; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ PGA suture is a synthetic absorbable braided sterile, surgical suture composed of homopolymers of glycolide (100%). PGA sutures are dyed with D&C violet # 2 and coated. PGA sutures are also available un-dyed (white). PGA meets all requirements established by the United States Pharmacopeia (USP) for Synthetic Absorbable Surgical Sutures. Component: N/A;",
+          "codes": "SKU: 62512; UDI: 00381780363913; All Lots;",
+          "recallNumber": "Z-0634-2027"
+        },
+        {
+          "name": "Generic Name: Plain CatGut Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62505; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62505; UDI: 00381780363845; All Lots;",
+          "recallNumber": "Z-0627-2027"
+        },
+        {
+          "name": "Generic Name: Plain CatGut Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62507; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62507; UDI: 00381780363869; All Lots;",
+          "recallNumber": "Z-0629-2027"
+        },
+        {
+          "name": "Generic Name: 18\" SZ 5-0 CHRMIC GUT ABS C-3 CIR PREM REV CUT; Model/Catalog Number: 62500; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62500; UDI: 00381780363791; All Lots;",
+          "recallNumber": "Z-0622-2027"
+        },
+        {
+          "name": "Generic Name: Plain CatGut Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62506; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62506; UDI: 00381780363852; All Lots;",
+          "recallNumber": "Z-0628-2027"
+        },
+        {
+          "name": "Generic Name: Chromic CatGut Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62501; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62501; UDI: 00381780363807; All Lots;",
+          "recallNumber": "Z-0623-2027"
+        },
+        {
+          "name": "Generic Name: Braided Black Silk Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62508; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ SILK is non-absorbable sterile, surgical suture composed of an organic protein called fibroin. This protein is derived from the domesticated species Bombyx mori (B. mori) of the family Bombycidae. SILK sutures are processed to remove the natural waxes and gums. SILK suture is dyed black and coated uniformly with silicone to reduce capillarity, and to increase surface lubricity, to enhance handling, ease passage through tissue and knot run-down properties. SILK sutures are dyed black with Logwood extract to enhance visibility in tissue. SILK meets all requirements established by the United States Pharmacopeia (U.S.P.) for Non-absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62508; UDI: 00381780363876; All Lots;",
+          "recallNumber": "Z-0630-2027"
+        },
+        {
+          "name": "Generic Name: Plain CatGut Sutures 3/8 Circle Premium Reverse cut; Model/Catalog Number: 62503; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU: 62503; UDI: 00381780363821; All Lots;",
+          "recallNumber": "Z-0625-2027"
+        },
+        {
+          "name": "Generic Name: Plain CatGut Sutures 3/8 Circle Reverse Cut; Model/Catalog Number: 62504; Software Version: N/A; Product Description: IntegraÂ¿ MiltexÂ¿ Plain and Chromic Cut Suture is absorbable sterile, surgical suture composed of purified connective tissue (mostly collagen) derived from the serosal layer of beef (bovine) intestines. They are packaged in a solution of 90% Isopropyl Alcohol, 0.5% Sodium Benzoate, 0.5% Diethylethanolamine, q.s. and 100% Pure Distilled Water. Chromic gut is treated with chromic salt solution. Plain and Chromic Cut Suture meets all requirements established by the United States Pharmacopeia (U.S.P.) for Natural Absorbable Surgical Suture. Component: N/A;",
+          "codes": "SKU:62504; UDI: 00381780363838; All Lots;",
+          "recallNumber": "Z-0626-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100292",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "IsoTis OrthoBiologics, Inc.: 11 recalled products",
+      "brand": "IsoTis OrthoBiologics, Inc.",
+      "description": "Plastic particulates may be present in bone putty.",
+      "reason": "Plastic particulates may be present in bone putty.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "CA",
+        "FL",
+        "IN",
+        "MI",
+        "NY",
+        "OH",
+        "TN",
+        "TX"
+      ],
+      "distribution": "US: CA, FL, IN, MI, NY, OH, TN, TX OUS: Canada, South Africa, Spain",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Accell Connexus Putty 2.5cc REF: 02-3000-025",
+          "codes": "UDI:10889981055479/Lot Code: 1039304, 1013004-1, 1037800-1",
+          "recallNumber": "Z-0642-2027"
+        },
+        {
+          "name": "Accell Connexus Putty 1cc REF: 02-3000-010",
+          "codes": "UDI: 10889981055462/Lot Code: 1037100, 1013004-2, 1037693-1, 2067034-1",
+          "recallNumber": "Z-0641-2027"
+        },
+        {
+          "name": "OsteoSurge 100 Putty, 1cc REF: 56300010",
+          "codes": "UDI:10889981055790/Lot Code: 1013004-2, 1037693-1, 2067034-1",
+          "recallNumber": "Z-0645-2027"
+        },
+        {
+          "name": "OsteoSurge 100 Putty, 2.5cc REF: 56300025",
+          "codes": "UDI:10889981055806/Lot Code: 2067043-1",
+          "recallNumber": "Z-0646-2027"
+        },
+        {
+          "name": "Accell Connexus Keystone Putty 5cc Syringe REF: 10-310-1080",
+          "codes": "UDI:D7681031010600/Lot Code: 2067035",
+          "recallNumber": "Z-0639-2027"
+        },
+        {
+          "name": "OsteoSurge 100 Putty, 10cc REF: 56300100",
+          "codes": "UDI:10889981055820/Lot Code: 1037800, 1038589, 1039282, 2036013, 1037806, 1038237, 2067024, 1037100-2",
+          "recallNumber": "Z-0644-2027"
+        },
+        {
+          "name": "Accell Connexus Putty 5cc REF: 02-3000-050",
+          "codes": "UDI:10889981055486/Lot Code: 1037800, 1038589, 1039282, 2036013, 1037806, 1038237, 2067024, 1037100-2",
+          "recallNumber": "Z-0643-2027"
+        },
+        {
+          "name": "Accell Connexus Keystone Putty 1cc Syringe REF: 10-310-1060",
+          "codes": "UDI: D7681031010600/Lot Code: 2067035-1",
+          "recallNumber": "Z-0638-2027"
+        },
+        {
+          "name": "Accell Connexus Keystone Putty 0.5cc Syringe REF:10-310-1050",
+          "codes": "UDI: D7681031010500/Lot Code: 1039304-2, 2067035-2",
+          "recallNumber": "Z-0637-2027"
+        },
+        {
+          "name": "Accell Connexus Putty 10cc REF: 02-3000-100",
+          "codes": "UDI:10889981055493/Lot Code: 1036658, 1037263, 1038794, 2067030, 1038986, 1037373-1, 1038792-1",
+          "recallNumber": "Z-0640-2027"
+        },
+        {
+          "name": "OsteoSurge 100 Putty, 5cc REF: 56300050",
+          "codes": "UDI:10889981055813/Lot Code: 1013004, 2067034, 1037100-2, 1037476-3",
+          "recallNumber": "Z-0647-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100348",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.: 3 recalled products",
+      "brand": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+      "description": "Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90, Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura systems where there is a possibility of temporary unintended radiation exposure.",
+      "reason": "Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90, Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura systems where there is a possibility of temporary unintended radiation exposure.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "U.S.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "BV Endura 2.2 Model 718074, BV Endura 2.3 Model 718075, BV Pulsera 2.2 Model 718094, BV Pulsera 2.3 Model 718095.",
+          "codes": "UDI: Endura 2.2 NA, BV Pulsera 2.2 NA. BV Endura 2.3: 00884838055490, BV Pulsera 2.3: 00884838055506.",
+          "recallNumber": "Z-0596-2027"
+        },
+        {
+          "name": "Veradius Model 718130, Veradius Neo Model 718131, Veradius Unity Model 718132",
+          "codes": "UDI: Veradius NA, Veradius Neo 00884838044302, Veradius Unity 00884838058194",
+          "recallNumber": "Z-0595-2027"
+        },
+        {
+          "name": "Zenition 90 Model 718134, Zenition 70 Model 718133, Zenition 50 Model 718096, Zenition 30 Model 718076",
+          "codes": "UDI: 00884838094932, 00884838091535, 00884838091528, 00884838112292.",
+          "recallNumber": "Z-0594-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99995",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "SEASPINE ORTHOPEDICS CORPORATION: 6 recalled products",
+      "brand": "SEASPINE ORTHOPEDICS CORPORATION",
+      "description": "Spinal fixation system sets may contain tray inserts with silkscreen markings that have delaminated and peeled off causing particulate debris that may adhere to implants and instruments within the set, which may cause a foreign body reaction, localized inflammation, osteolysis, implant loosening, that may necessitate implant removal or other surgical interventions.",
+      "reason": "Spinal fixation system sets may contain tray inserts with silkscreen markings that have delaminated and peeled off causing particulate debris that may adhere to implants and instruments within the set, which may cause a foreign body reaction, localized inflammation, osteolysis, implant loosening, that may necessitate implant removal or other surgical interventions.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of CT, CA, NV, CO, TN, MA, TX, GA, MI, FL, NC, OH, MO, UT, DC.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Virata Navigation Instrument Set-Alpha, REF: AVIRATANAVIGATION, containing Navigation INST Tray, Level 1, REF: TL3-00000002, and/or Navigation INST Tray, Level 2, REF: TL3-00000003",
+          "codes": "Tray Insert REF/UDI-DI/Lot or Serial: TL3-00000002/10889981387785/JY22385B, JY22865B. TL3-00000003/10889981387778/JY22386B, JY22502B. Set Name/UDI-DI/Number: AVIRATANAVIGATION/10889981439194/ AVIRATANAVIGATION-016, AVIRATANAVIGATION-017, AVIRATANAVIGATION-018, AVIRATANAVIGATION-019, AVIRATANAVIGATION-020, AVIRATANAVIGATION-021, AVIRATANAVIGATION-022, AVIRATANAVIGATION-023",
+          "recallNumber": "Z-0601-2027"
+        },
+        {
+          "name": "Virata MIS Instrument Tray 1, REF: AVIRATAMISINST1, containing MIS INST 1 Tray, Level 1, REF: TL3-20000004 and/or MIS INST 1 Tray, Level 2, REF: TL3-20000005 and/or MIS INST 1 Tray, Level 3, REF: TL3-20000006",
+          "codes": "Tray Insert REF/UDI-DI/Lot or Serial: TL3-20000004/10889981441678/JY22512AA. TL3-20000005/10889981441623/JY22513AA. TL3-20000006/10889981441814/JY22514AA. Set Name/UDI-DI/Number: AVIRATAMISINST1/10889981440404/ AVIRATAMISINST1-001, AVIRATAMISINST1-002, AVIRATAMISINST1-003, AVIRATAMISINST1-004, AVIRATAMISINST1-005, AVIRATAMISINST1-006, AVIRATAMISINST1-007, AVIRATAMISINST1-008, AVIRATAMISINST1-009, AVIRATAMISINST1-010, AVIRATAMISINST1-011, AVIRATAMISINST1-012, AVIRATAMISINST1-013, AVIRATAMISINST1-014, AVIRATAMISINST1-015, AVIRATAMISINST1-016, AVIRATAMISINST1-017, AVIRATAMISINST1-018, AVIRATAMISINST1-019, AVIRATAMISINST1-020",
+          "recallNumber": "Z-0604-2027"
+        },
+        {
+          "name": "NorthStar OCT Navigation Instrument Set, REF: NORTHSTARNAV2, containing NorthStar OCT Navigation Tray Insert 2, REF: PC3-5100002",
+          "codes": "Tray Insert REF/UDI-DI/Lot or Serial: PC3-5100002/10889981441999/JY22608AB Set Name/UDI-DI/Number: NORTHSTARNAV2/10889981441913/ NORTHSTARNAV2-001, NORTHSTARNAV2-002, NORTHSTARNAV2-003, NORTHSTARNAV2-004, NORTHSTARNAV2-005, NORTHSTARNAV2-006, NORTHSTARNAV2-007, NORTHSTARNAV2-008, NORTHSTARNAV2-009, NORTHSTARNAV2-010, NORTHSTARNAV2-011, NORTHSTARNAV2-012, NORTHSTARNAV2-013, NORTHSTARNAV2-014, NORTHSTARNAV2-015, NORTHSTARNAV2-016, NORTHSTARNAV2-017, NORTHSTARNAV2-018, NORTHSTARNAV2-019, NORTHSTARNAV2-020, NORTHSTARNAV2-021, NORTHSTARNAV2-022, NORTHSTARNAV2-023, NORTHSTARNAV2-024, NORTHSTARNAV2-025, NORTHSTARNAV2-026, NORTHSTARNAV2-027, NORTHSTARNAV2-028 NORTHSTARNAV2-029 NORTHSTARNAV2-030 NORT",
+          "recallNumber": "Z-0600-2027"
+        },
+        {
+          "name": "AVIRATAMISIMP-MOD, REF: AVIRATAMISIMP-MOD, containing MIS IMP Tray, Level 1, REF: TL3-20000001 and/or MIS IMP Tray, Level 2, REF: TL3-20000002",
+          "codes": "Tray Insert REF/UDI-DI/Lot or Serial: TL3-20000001/10889981441548/JY22480AA. TL3-20000002/10889981441661/JY22481AA. Set Name/UDI-DI/Number: AVIRATAMISIMP-MOD/10889981440381/ AVIRATAMISIMP-MOD-001, AVIRATAMISIMP-MOD-002, AVIRATAMISIMP-MOD-003, AVIRATAMISIMP-MOD-004, AVIRATAMISIMP-MOD-005, AVIRATAMISIMP-MOD-006, AVIRATAMISIMP-MOD-007, AVIRATAMISIMP-MOD-008, AVIRATAMISIMP-MOD-009, AVIRATAMISIMP-MOD-010",
+          "recallNumber": "Z-0603-2027"
+        },
+        {
+          "name": "Virata MIS Instrument Tray 2, REF: AVIRATAMISINST2, containing MIS INST 2 Tray, Level 1, REF: TL3-20000008 and/or MIS INST 2 Tray, Level 2, REF: TL3-20000009",
+          "codes": "Tray Insert REF/UDI-DI/Lot or Serial: TL3-20000008/10889981441616/JY22516AA. TL3-20000009/10889981441562/JY22517AA. Set Name/UDI-DI/Number: AVIRATAMISINST2/10889981440398/ AVIRATAMISINST2-001, AVIRATAMISINST2-002, AVIRATAMISINST2-003, AVIRATAMISINST2-004, AVIRATAMISINST2-005, AVIRATAMISINST2-006, AVIRATAMISINST2-007, AVIRATAMISINST2-008, AVIRATAMISINST2-009, AVIRATAMISINST2-011, AVIRATAMISINST2-021, AVIRATAMISINST2-022, AVIRATAMISINST2-023, AVIRATAMISINST2-024, AVIRATAMISINST2-025",
+          "recallNumber": "Z-0605-2027"
+        },
+        {
+          "name": "Virata Modular Solid Implant Set - Alpha, REF: AVIRATAMODSOLIMP, containing Solid IMP Tray, Level 1, REF: TL3-10000001, and/or Solid IMP Tray, Level 2, REF: TL3-10000002",
+          "codes": "Tray Insert REF/UDI-DI/Lot or Serial: TL3-10000001/10889981387587/JY22402B. TL3-10000002/10889981387570/JY22403B. Set Name/UDI-DI/Number: AVIRATAMODSOLIMP/10889981439156/ AVIRATAMODSOLIMP-019 AVIRATAMODSOLIMP-020, AVIRATAMODSOLIMP-021,",
+          "recallNumber": "Z-0602-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100302",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Skytron, LLC: 2 recalled products",
+      "brand": "Skytron, LLC",
+      "description": "The devices do not have FDA clearance or approval to disinfect healthcare facility or medical device surfaces or to reduce healthcare-associated infections.",
+      "reason": "The devices do not have FDA clearance or approval to disinfect healthcare facility or medical device surfaces or to reduce healthcare-associated infections.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of GA, IA, MI, OH, MS, ME, NC, IK, NY, TX, WA, WI, KY, IL, FL, PA, NM, MN.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Skytron Ultraviolet radiation disinfection chamber device, Model Numbers: 1) UV Smart D25, 2) UV Smart Countertop Rapid UVC Disinfector",
+          "codes": "1) UV Smart D25, Serial Numbers: D25V200010, D25V200020, D25V200097, D25V200114, D25V200125, D25V200129, D25V200012, D25V200007, D25V200118, D25V200093, D25V200009, D25V200052, D25V200044, D25V200091, D25V200086, D25V200088, D25V200089, D25V200092, D25V200098, D25V200109, D25V200115, D25V200120, D25V200127, D25V200130, D25V200041, D25V200042, D25V200045, D25V200046, D25V200058, D25V200123, D25V200049. 2) UV Smart Countertop Rapid UVC Disinfector, Serial Numbers: ECDV200027, ECDV200017 ECDV200004, ECDV200037, ECDV200006, ECDV200001, ECDV200032, ECDV200075, ECDV200085, ECDV200081, ECDV200082.",
+          "recallNumber": "Z-0620-2027"
+        },
+        {
+          "name": "Skytron Disinfection Robot (whole-rrom), Model Numbers: 1) 1140 Sentry, 2) 2280 Syndicate, 3) 3200 Max.",
+          "codes": "1) 1140, Serial Numbers: 1140062025004S, 1140-042020008S, 1140112021015S, 2) 2280, Serial Numbers: 1140062025007S/1140062025008S, 1140062025009S/1140062025010S, 1140062025011S/1140062025012S, 1140092024007S/1140092024008S, 1140072018011/1140072018, 1140062025005S/1140062025006S, 1140062025005S/1140062025006S, 1140112021031S/1140112021032S, 1140112021033S/1140112021034S, 1140072021007S/1140072021008S, 1140072021009S/1140072021010S, 1140072021011S/1140072021012S, 1140092024001S/1140092024002S, 1140052025001S/1140052025002S, 1140052025003S/1140052025004S, 1140072020005S/1140072020006S, 1140072020009S/1140072020010S, 1140082024001S/1140082024002S, 1140062025013S/1140062025014S, 1140072021013S/11",
+          "recallNumber": "Z-0619-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100289",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Beckman Coulter, Inc.: 2 recalled products",
+      "brand": "Beckman Coulter, Inc.",
+      "description": "Beckman Coulter has identified an issue that may affect the reporting of Clinical Chemistry test results. When a laboratory selects a reporting unit other than the system regional default unit for a Clinical Chemistry test and multiple tests are ordered under the same Sample ID, or multiple replicates of the same test under the same Sample ID, the software may incorrectly apply the unit conversion factor more than once. This may result in an erroneous reported value. The issue was discovered on September 15, 2026 by Beckman Coulter. A customer reported obtaining an erroneous result for Total Bilirubin (TBIL) on their DxC 500i analyzer to Beckman Coulter.",
+      "reason": "Beckman Coulter has identified an issue that may affect the reporting of Clinical Chemistry test results. When a laboratory selects a reporting unit other than the system regional default unit for a Clinical Chemistry test and multiple tests are ordered under the same Sample ID, or multiple replicates of the same test under the same Sample ID, the software may incorrectly apply the unit conversion factor more than once. This may result in an erroneous reported value. The issue was discovered on September 15, 2026 by Beckman Coulter. A customer reported obtaining an erroneous result for Total Bilirubin (TBIL) on their DxC 500i analyzer to Beckman Coulter.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide and the countries of Angola, Argentina, Australia, Austria, Bangladesh, Belgium, Bosnia and Herzegovina, Botswana, Brazil, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Czechia, Dominican Republic, Egypt, El Salvador, Eritrea, Ethiopia, France, Georgia, Germany, Ghana, Greece, Hong Kong, Hungary, India, Indonesia, Israel, Italy, Jordan, Korea, Republic of, Kosovo, Lebanon, Luxembourg, Malawi, Malaysia, Mexico, Morocco, Namibia, Nepal, Netherlands, New Zealand, Nigeria, Oman, Paraguay, Peru, Philippines, Poland, Portugal, Puerto Rico, Qatar, Romania, Saudi Arabia, Seychelles, Singapore, Slovakia, Somalia, South Africa, Spain, Switzerland, Thailand, Tunisia, United Arab Emirates, United Kingdom of Great Britain and Northern Ireland, Uzbekistan, Zambia.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "DxC 500i Clinical Analyzer Modules DxC 500 AU Module w/ISE, DxC 500i Part No. C63522 DxC 500 AU Module, DxC 500i Part No. C63521 Access 2 Module, DxC 500i Part No. C13252",
+          "codes": "DxC 500 AU Module w/ISE, DxC 500i UDI-DI 14987666545089 DxC 500 AU Module, DxC 500i UDI-DI 14987666545072 Access 2 Module, DxC 500i UDI-DI 15099590742331 Software version 1.5.2 and below",
+          "recallNumber": "Z-0614-2027"
+        },
+        {
+          "name": "DxC 500 AU Clinical Chemistry Analyzers AU w/out ISE Part No. C63519 AU w/ISE Part No. C63520",
+          "codes": "AU w/out ISE UDI-DI 14987666545058 AU w/ISE UDI-DI 14987666545065 Software version 1.5.0 and below",
+          "recallNumber": "Z-0615-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100260",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Bolton Medical Inc.: 3 recalled products",
+      "brand": "Bolton Medical Inc.",
+      "description": "Due to elevated endotoxin levels on the delivery system",
+      "reason": "Due to elevated endotoxin levels on the delivery system",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - U.S. Nationwide distribution in the states of AL, AR, AZ, CA, CO, CT, FL, IL, IN, KY, MA, ME, MI, MN, NC, NY, OH, PA, TN, TX, UT, VA, WA, and WY. The countries of Austria, Belgium, Canada, France, Germany, Italy, Netherlands, Poland, Switzerland, and United Kingdom.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Generic Name: TREOÂ¿ Generic Name: TREOÂ¿ Abdominal Stent-Graft System Software Version: N/A Product Description: Modular endovascular aortic stent-graft system used for the treatment of infrarenal abdominal aortic aneurysms (AAA) and aorto-iliac aneurysms. The system includes a bifurcated main body, iliac limb extensions, and proximal cuff extensions delivered via catheter-based delivery systems. Component: No",
+          "codes": "(Pending additional product information) Lot Code: Material 28-L2-15-120U 28-L2-13-120U 28-B2-22-100U 28-B2-28-100U 28-B2-20-100U 28-B2-30-100U 28-B2-36-100U 28-B2-26-120U 28-CMP-7918-B1 28-CMP-7899-B1 28-B2-30-080U 28-CMP-7627-L1 28-B2-30-120U 28-CMP-7945-B1 28-N4-30-209-30S 28-N4-30-209-30U 28-C2-36-040U 28-C2-36-070U 28-CMP-7834-L1 28-C2-28-055U 28-CMP-7806-B1 28-C2-28-040U 28-B2-24-080S 28-B2-28-120U 28-CMP-7973-L1 28-B2-33-120U 28-N4-30-164-26S 28-N4-30-164-26U 28-C2-20-070U 28-B2-33-080U 28-N4-28-104-28S 28-N4-28-104-28U 28-N4-28-164-24S 28-N4-30-164-30S 28-N4-28-164-28U 28-B2-26-080S 28-B2-26-080U 28-N4-30-104-30U 28-C2-24-070U 28-N4-26-164-26S 28-N4-28-164-28S 28-N4-30-104-30S 28-N4-",
+          "recallNumber": "Z-0611-2027"
+        },
+        {
+          "name": "Generic Name: RelayPlus Generic Name: Relay Thoracic Stent-Graft with Plus Delivery System Software Version: N/A Product Description: The Relay Thoracic Stent-Graft with Plus Delivery System is a modular endovascular stent-graft system consisting of a self-expanding nitinol stent-graft and a catheter-based delivery system for treatment of thoracic aortic disease. Component: No",
+          "codes": "(Pending additional product information) Lot Code: Material 28-L2-15-120U 28-L2-13-120U 28-B2-22-100U 28-B2-28-100U 28-B2-20-100U 28-B2-30-100U 28-B2-36-100U 28-B2-26-120U 28-CMP-7918-B1 28-CMP-7899-B1 28-B2-30-080U 28-CMP-7627-L1 28-B2-30-120U 28-CMP-7945-B1 28-N4-30-209-30S 28-N4-30-209-30U 28-C2-36-040U 28-C2-36-070U 28-CMP-7834-L1 28-C2-28-055U 28-CMP-7806-B1 28-C2-28-040U 28-B2-24-080S 28-B2-28-120U 28-CMP-7973-L1 28-B2-33-120U 28-N4-30-164-26S 28-N4-30-164-26U 28-C2-20-070U 28-B2-33-080U 28-N4-28-104-28S 28-N4-28-104-28U 28-N4-28-164-24S 28-N4-30-164-30S 28-N4-28-164-28U 28-B2-26-080S 28-B2-26-080U 28-N4-30-104-30U 28-C2-24-070U 28-N4-26-164-26S 28-N4-28-164-28S 28-N4-30-104-30S 28-N4-",
+          "recallNumber": "Z-0613-2027"
+        },
+        {
+          "name": "Generic Name: RelayPro Generic Name: RelayPro Thoracic Stent-Graft System Software Version: N/A Product Description: The RelayPro Thoracic Stent-Graft System is an endovascular stent-graft system consisting of a delivery catheter and implantable stent-grafts constructed of nitinol stents, polyester graft material, and platinum-iridium radiopaque markers. The system is designed for endovascular repair of the descending thoracic aorta. Component: No",
+          "codes": "(Pending additonal product information) Lot Code: Material 28-L2-15-120U 28-L2-13-120U 28-B2-22-100U 28-B2-28-100U 28-B2-20-100U 28-B2-30-100U 28-B2-36-100U 28-B2-26-120U 28-CMP-7918-B1 28-CMP-7899-B1 28-B2-30-080U 28-CMP-7627-L1 28-B2-30-120U 28-CMP-7945-B1 28-N4-30-209-30S 28-N4-30-209-30U 28-C2-36-040U 28-C2-36-070U 28-CMP-7834-L1 28-C2-28-055U 28-CMP-7806-B1 28-C2-28-040U 28-B2-24-080S 28-B2-28-120U 28-CMP-7973-L1 28-B2-33-120U 28-N4-30-164-26S 28-N4-30-164-26U 28-C2-20-070U 28-B2-33-080U 28-N4-28-104-28S 28-N4-28-104-28U 28-N4-28-164-24S 28-N4-30-164-30S 28-N4-28-164-28U 28-B2-26-080S 28-B2-26-080U 28-N4-30-104-30U 28-C2-24-070U 28-N4-26-164-26S 28-N4-28-164-28S 28-N4-30-104-30S 28-N4-2",
+          "recallNumber": "Z-0612-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99565",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Medical Action Industries, Inc. 306: 2 recalled products",
+      "brand": "Medical Action Industries, Inc. 306",
+      "description": "Due to a potential breach of sterility in the packaging caused by wrinkles in the paper lidding, which may extend to the seal area.",
+      "reason": "Due to a potential breach of sterility in the packaging caused by wrinkles in the paper lidding, which may extend to the seal area.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "U.S. Nationwide distribution in the states of FL, IL, MO, NC, and OH.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Model Number / Product Description / UDI-DI codes: 77451 Kit: Blood Culture Collection 20/Cs 20809160195069 81834B Kit: Blood Culture 20/Cs 20809160403324 77451 Kit: Blood Culture Collection 20/Cs 20809160195069 83940 Kit: Blood Collection DA 20/Cs 20809160424428 81834B Kit: Blood Culture 20/Cs 20809160403324 Convenience Kits containing BD ChlorPrep Clear 1 mL and FREPP Clear 1.5 mL Applicator.",
+          "codes": "Model Number / Product Description / UDI-DI code: 77451 Kit: Blood Culture Collection 20/Cs 20809160195069 Lot Number: 314562 81834B Kit: Blood Culture 20/Cs 20809160403324 Lot Numbers: 315911 316033 316472 316512 316890 317363 317559 317973 318122 323337 77451 Kit: Blood Culture Collection 20/Cs 20809160195069 Lot Number: 317476 83940 Kit: Blood Collection DA 20/Cs 20809160424428 Lot Numbers: 320780 322644 83940 Kit: Blood Collection DA 20/Cs 20809160424428 Lot Number: 329745",
+          "recallNumber": "Z-0597-2027"
+        },
+        {
+          "name": "Model Number / Product Description / UDI-DI codes: 80571C Kit: Blood Culture Peripheral 20/Cs 20809160371944 Convenience Kits containing BD ChlorPrep Clear 1 mL and FREPP Clear 1.5 mL Applicator.",
+          "codes": "Model Number / Product Description / UDI-DI code / Lot Number: 80571C Kit: Blood Culture Peripheral 20/Cs 20809160371944 Lot Numbers: 321049 324098 327915 329120",
+          "recallNumber": "Z-0598-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100149",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "RIVOS EUS Access Device",
+      "brand": "Boston Scientific Corporation",
+      "description": "Devices were potentially manufactured with an out of specification sharp component.",
+      "reason": "Devices were potentially manufactured with an out of specification sharp component.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of AL, CA, CO, DC, FL, IL, IN, LA, MA, MD, MI, NC, NJ, NY, PA, TX, WV.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Material Number M00553900; GTIN: 00191506062620; Lot No. 39376338, 39493400, 39526026, 39585187, 85064509, 85224958, 85386911; Expiration Date Range: 5/18/28-9/10/28.",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "RIVOS EUS Access Device",
+          "codes": "Material Number M00553900; GTIN: 00191506062620; Lot No. 39376338, 39493400, 39526026, 39585187, 85064509, 85224958, 85386911; Expiration Date Range: 5/18/28-9/10/28.",
+          "recallNumber": "Z-0636-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100253",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Gelweave Vascular Prostheses, Item Number: 736020E-B, 734030/10E-B",
+      "brand": "Vascutek, Ltd.",
+      "description": "Gelatin sealed woven polyester prostheses, designed for systemic vascular repair underwent three ethylene oxide sterilization cycles (validated for two cycles), which may potentially affect the performance of the gelatin sealant- which prevents blood leakage.",
+      "reason": "Gelatin sealed woven polyester prostheses, designed for systemic vascular repair underwent three ethylene oxide sterilization cycles (validated for two cycles), which may potentially affect the performance of the gelatin sealant- which prevents blood leakage.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution in the states of AZ, OH.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Item Number-UDI-DI-Serial Number: 736020E-B - 05037881169323 - 3000120626, 734030/10E-B - 05037881172262 - 3000120937",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Gelweave Vascular Prostheses, Item Number: 736020E-B, 734030/10E-B",
+          "codes": "Item Number-UDI-DI-Serial Number: 736020E-B - 05037881169323 - 3000120626, 734030/10E-B - 05037881172262 - 3000120937",
+          "recallNumber": "Z-0610-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100321",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Endo Model Knee Fusion Nail SK, Knee Fusion Nail, Coupling Component, right, UHMWPE, CoCrMo modular, V02, L= 68 mm, Taper 10/12; Item Number: 15-0028/08;",
+      "brand": "Waldemar Link GmbH & Co. KG",
+      "description": "The device has been delivered with a pre-assembled locking screw that had been inserted from the wrong side into the male taper of a fusion nail component.",
+      "reason": "The device has been delivered with a pre-assembled locking screw that had been inserted from the wrong side into the male taper of a fusion nail component.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - US Nationwide distribution in the states of GA, TX and the countries of Germany, Italy, Spain.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Item Number: 15-0028/08; UDI-DI: 04026575175222; Lot: 2633003;",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Endo Model Knee Fusion Nail SK, Knee Fusion Nail, Coupling Component, right, UHMWPE, CoCrMo modular, V02, L= 68 mm, Taper 10/12; Item Number: 15-0028/08;",
+          "codes": "Item Number: 15-0028/08; UDI-DI: 04026575175222; Lot: 2633003;",
+          "recallNumber": "Z-0621-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100300",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Olympus Corporation of the Americas: 2 recalled products",
+      "brand": "Olympus Corporation of the Americas",
+      "description": "There are identified discrepancies between the sterilization parameters listed in the Instructions for Use and the sterilization parameters listed in the Japanese package insert.",
+      "reason": "There are identified discrepancies between the sterilization parameters listed in the Instructions for Use and the sterilization parameters listed in the Japanese package insert.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "International distribution in the country of Japan.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "See affected products",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Olympus M3 Gold Autoclavable Telescope 0 Degrees. Model Number: M3-0A.",
+          "codes": "Model Number: M3-0A. UDI-DI: 00821925005648. All Serial Numbers.",
+          "recallNumber": "Z-0617-2027"
+        },
+        {
+          "name": "Olympus M3 Gold Autoclavable Telescope 12 Degrees. Model Number: M3-12A.",
+          "codes": "Model Number: M3-12A. UDI-DI: 00821925005662. All Serial Numbers",
+          "recallNumber": "Z-0618-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-99777",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Vercise DBS Systems Model DB-7164 Vercise\" Neural Navigator 5 Software Programming Manual 92736306-09, Revision A 92736308-12 to -20, Revision A 92933235-14 to -16, Revision A",
+      "brand": "Boston Scientific Neuromodulation Corporation",
+      "description": "Updating Instruction for Use to provide additional guidance in the use of clinician programer feature for implantable pulse generator battery recharge interval and non-rechargeable battery longevity estimates.",
+      "reason": "Updating Instruction for Use to provide additional guidance in the use of clinician programer feature for implantable pulse generator battery recharge interval and non-rechargeable battery longevity estimates.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide - U.S. Nationwide distribution including in the states of AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MT, NC, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV, and WY. The countries of Algeria, Argentina, Australia, Austria, Azerbaijan, Belgium, Brazil, Bulgaria, Canada, Chile, China, Colombia, Croatia, Denmark, Ecuador, Finland, France, Georgia, Germany, Great Britain, Greece, Hong Kong, Hungary, Iceland, India, Iran, Ireland, Israel, Italy, Japan, Jordan, Kazakhstan, Kuwait, Lebanon, Luxembourg, Malta, Mexico, Morocco, Netherlands, New Zealand, Norway, Pakistan, Panama, Paraguay, Peru, Poland, Portugal, Qatar, Romania, Russian Fed., Saudi Arabia, Serbia, Singapore, Slovakia, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Thailand, Turkey, Ukraine, Unit. Arab Emir.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Model Number: DB-7164 Vercise DBS Systems Model DB-7164 Vercise\" Neural Navigator 5 Software Programming Manual 92736306-09, Revision A 92736308-12 to -20, Revision A 92933235-14 to -16, Revision A",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Vercise DBS Systems Model DB-7164 Vercise\" Neural Navigator 5 Software Programming Manual 92736306-09, Revision A 92736308-12 to -20, Revision A 92933235-14 to -16, Revision A",
+          "codes": "Model Number: DB-7164 Vercise DBS Systems Model DB-7164 Vercise\" Neural Navigator 5 Software Programming Manual 92736306-09, Revision A 92736308-12 to -20, Revision A 92933235-14 to -16, Revision A",
+          "recallNumber": "Z-0599-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100298",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "HemosIL Liquid Anti-Xa, an automated chromogenic assay for in vitro diagnostic use, Model/Catalog Number: 0020302602",
+      "brand": "Instrumentation Laboratory",
+      "description": "The affected lots may produce falsely elevated unfractionated heparin (UFH) result even when QC results are within acceptable limits. Out-of-range QC results may delay the availability of patient results, potentially delaying patient treatment, and may require additional sample collection.",
+      "reason": "The affected lots may produce falsely elevated unfractionated heparin (UFH) result even when QC results are within acceptable limits. Out-of-range QC results may delay the availability of patient results, potentially delaying patient treatment, and may require additional sample collection.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Worldwide distribution - US Nationwide and the country of South Korea.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "UDI: 00195226000016, Lot Numbers: N0754983, N0169387, N0260994",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "HemosIL Liquid Anti-Xa, an automated chromogenic assay for in vitro diagnostic use, Model/Catalog Number: 0020302602",
+          "codes": "UDI: 00195226000016, Lot Numbers: N0754983, N0169387, N0260994",
+          "recallNumber": "Z-0616-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100475",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "NaturaLase CO2, NaturaLase PiQo4 (models CO2, LT100-A), Solaria CO2 medical laser products",
+      "brand": "Focus Medical, LLC",
+      "description": "Focus Medical, LLC has revised the Class 4 laser warning label for the Solaria CO2 Laser system to ensure the label contains the required laser safety information to maintain compliance with 21 CFR 1040.10(g)(3), FDA Laser Notice 56, IEC 60825-1 Ed. 3.0, and IEC 60601-2-22:2019. Also, revised user information (medical laser product calibration schedule and service requirements, laser aperture locations, and label reproductions) and replacement Class 4 warning labels, laser aperture labels, and certification labels for the affected models",
+      "reason": "Focus Medical, LLC has revised the Class 4 laser warning label for the Solaria CO2 Laser system to ensure the label contains the required laser safety information to maintain compliance with 21 CFR 1040.10(g)(3), FDA Laser Notice 56, IEC 60825-1 Ed. 3.0, and IEC 60601-2-22:2019. Also, revised user information (medical laser product calibration schedule and service requirements, laser aperture locations, and label reproductions) and replacement Class 4 warning labels, laser aperture labels, and certification labels for the affected models",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [],
+      "distribution": "U.S.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Affected Serial Number(s)/Range: F21520101 F71620134. Affected Ship Date(s)/Range: 03/21/2025 04/24/2026",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "NaturaLase CO2, NaturaLase PiQo4 (models CO2, LT100-A), Solaria CO2 medical laser products",
+          "codes": "Affected Serial Number(s)/Range: F21520101 F71620134. Affected Ship Date(s)/Range: 03/21/2025 04/24/2026",
+          "recallNumber": "Z-0573-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-device-100158",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Olympus Ultrasonic Gastrovideoscope. Model Number: GF-UC140P-AL5. Product Description: An endoscope with a flexible inserted portion, combined with an ultrasound probe, intended for the visual examination and treatment o",
+      "brand": "Olympus Corporation of the Americas",
+      "description": "Update to Instruction for Use (IFU) to provide greater clarity and specificity for reprocessing of complex device features in alignment with updated reprocessing guidelines.",
+      "reason": "Update to Instruction for Use (IFU) to provide greater clarity and specificity for reprocessing of complex device features in alignment with updated reprocessing guidelines.",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-16",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide distribution including in the states of AL, AR, AZ, CA, CO, CT, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, RI, SC, TN, TX, UT, VA, WA, WI.",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Model Number: GF-UC140P-AL5. UDI-DI: 04953170356322. Serial Numbers: All.",
+      "source": "FDA Device Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Olympus Ultrasonic Gastrovideoscope. Model Number: GF-UC140P-AL5. Product Description: An endoscope with a flexible inserted portion, combined with an ultrasound probe, intended for the visual examination and treatment of the upper gastrointestinal (GI) tract [esophagus, stomach, and duodenum (the first part of the small intestine), including the pancreas and the bile duct].",
+          "codes": "Model Number: GF-UC140P-AL5. UDI-DI: 04953170356322. Serial Numbers: All.",
+          "recallNumber": "Z-0609-2027"
+        }
+      ]
+    },
+    {
       "id": "cpsc-11092",
       "section": "products",
       "category": "Baby & child",
@@ -1159,7 +2564,7 @@
       "reason": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
       "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
       "date": "2026-12-09",
-      "status": "Ongoing",
+      "status": "Completed",
       "classification": "Class I",
       "severity": 4,
       "states": [
@@ -1247,6 +2652,54 @@
       ]
     },
     {
+      "id": "fda-food-100259",
+      "section": "food",
+      "category": "Human food",
+      "title": "YEHUDA DISTRIBUTION LLC: 3 recalled products",
+      "brand": "YEHUDA DISTRIBUTION LLC",
+      "description": "Undeclared wheat and sesame.",
+      "reason": "Undeclared wheat and sesame.",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "CA",
+        "MA",
+        "NC",
+        "NH",
+        "NY",
+        "VT"
+      ],
+      "distribution": "VT, CA, NY, NC, MA, NH",
+      "retailers": [],
+      "allergens": [
+        "sesame",
+        "wheat"
+      ],
+      "codes": "See affected products",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Community Foods, WHITE SPELT FLOUR, JOURNEY END'S FARM; 5 LBS; 7 PEARL STREET, CAMBRIDGE, NY 12816; UPC 0467050004301",
+          "codes": "A96",
+          "recallNumber": "H-0309-2027"
+        },
+        {
+          "name": "Community Foods brand SESAME STICKS, SALTED, 2 LBS; 7 PEARL STREET, CAMBRIDGE, NY 12816; Certified Organic by Baystate Organic Certifiers, UPC: 0467050006244",
+          "codes": "A76",
+          "recallNumber": "H-0307-2027"
+        },
+        {
+          "name": "a.) Uchovane Seminko FARMA, Organic, PASTA, CAMPANELLE From Wholemeal Spelt, 750g, Ingredients: 100% Organic wholemeal spelt flour b.) Uchovane Seminko FARMA, Organic, PASTA, SPIRALS From Wholemeal Spelt, 750g, Ingredients: 100% Organic wholemeal spelt flour",
+          "codes": "a,) Campanelle A86 b.) Spiral A76",
+          "recallNumber": "H-0308-2027"
+        }
+      ]
+    },
+    {
       "id": "fda-food-100336",
       "section": "food",
       "category": "Human food",
@@ -1284,6 +2737,36 @@
           "name": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441 b.) FAMILY FARMSTEAD brand RAW SHARP CHEDDAR; AGED 9+ MONTHS; A2/A2; EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441",
           "codes": "a.) All lot codes dated 10/16/27 and prior b.) All lot codes dated 10/16/27 and prior",
           "recallNumber": "H-0262-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-food-100388",
+      "section": "food",
+      "category": "Human food",
+      "title": "Herb to Body Yellow Dock Root C/S, 4 oz.",
+      "brand": "LARBI INC HERB TO BODY",
+      "description": "contaminated with Salmonella",
+      "reason": "contaminated with Salmonella",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Nationwide",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lots HB02223, HB02474 and HB02848, UPC Codes: 3433764152031",
+      "source": "FDA Food Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Herb to Body Yellow Dock Root C/S, 4 oz.",
+          "codes": "Lots HB02223, HB02474 and HB02848, UPC Codes: 3433764152031",
+          "recallNumber": "H-0306-2027"
         }
       ]
     },
@@ -1410,6 +2893,36 @@
           "name": "Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric Pharmaceuticals Inc., 155 Commerce Drive, Hauppauge, New York 11788, NDC 72865-230-10",
           "codes": "Lot # 26020106, 26020107, 26030140, 26030141, Exp: 2/29/2028",
           "recallNumber": "D-0197-2027"
+        }
+      ]
+    },
+    {
+      "id": "fda-drug-100315",
+      "section": "products",
+      "category": "Medicines & medical devices",
+      "title": "Vitamin D (Ergocalciferol Capsules, USP), 1250 mcg, 100 count, Rx only, Manufactured for: Bionpharma Inc., Princeton, NJ, 08540, NDC 69452-151-20",
+      "brand": "Bionpharma Inc.",
+      "description": "Presence of Foreign Tablets/Capsules identified as valproic acid capsule",
+      "reason": "Presence of Foreign Tablets/Capsules identified as valproic acid capsule",
+      "action": "Stop using the affected product and follow the official recall instructions.",
+      "date": "2026-12-09",
+      "status": "Ongoing",
+      "classification": "Class III",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "US Nationwide",
+      "retailers": [],
+      "allergens": [],
+      "codes": "Lot # S2642136, Expiry: 12/2028",
+      "source": "FDA Drug Enforcement Report",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
+      "products": [
+        {
+          "name": "Vitamin D (Ergocalciferol Capsules, USP), 1250 mcg, 100 count, Rx only, Manufactured for: Bionpharma Inc., Princeton, NJ, 08540, NDC 69452-151-20",
+          "codes": "Lot # S2642136, Expiry: 12/2028",
+          "recallNumber": "D-0230-2027"
         }
       ]
     },
@@ -1910,7 +3423,7 @@
       "id": "fda-device-100000",
       "section": "products",
       "category": "Medicines & medical devices",
-      "title": "Surface Inside-Out Access Catheter System REF 600200/C REF 600200/F Surfacer Inside-Out Access Catheter System - Workstation Sheath Introducer for cardiovascular use.",
+      "title": "Surface Inside-Out Access Catheter System REF 600200/C REF 600200/F REF 600200/F Surfacer Inside-Out Access Catheter System - Workstation Sheath Introducer for cardiovascular use.",
       "brand": "Merit Medical Systems, Inc.",
       "description": "A quality issue may result in the radiopaque tip separating from catheter tip.",
       "reason": "A quality issue may result in the radiopaque tip separating from catheter tip.",
@@ -1951,13 +3464,13 @@
       "distribution": "U.S.: AR, AZ, CA, CO, CT, DC, DE, FL, GA, ID, IN, LA, MI, MN, MO, NC, NJ, NV, NY, OH, PA, SC, TN, TX, UT, VA, and WI. O.U.S.: Australia, Austria, Canada, Colombia, Germany, Republic of Korea, Kuwait, Lebanon, Mexico, Nicaragua, Oman, Panama, Saudi Arabia, Slovakia, Spain, Sweden, Switzerland, United Arab Emirates, United Kingdom and Uruguay.",
       "retailers": [],
       "allergens": [],
-      "codes": "Catalog Number: 600200/C UDI-DI code: 00884450762158 Lot Numbers: 3404290000 3405380000 3409530000 3414970000 3416110000 3417220000 3434780000 3435130000 3404290000R 3405380000R 3405410000R 3405410000R1 Catalog Number: 600200/F UDI-DI code: 00884450419809 Lot Numbers: 3437520000 H3410062 H3561463",
+      "codes": "Catalog Number: 600200/C UDI-DI code: 00884450762158 Lot Numbers: 3404290000 3405380000 3409530000 3414970000 3416110000 3417220000 3434780000 3435130000 3404290000R 3405380000R 3405410000R 3405410000R1 H3530870 (updated 12/10/2026) Catalog Number: 600200/F UDI-DI code: 00884450419809 Lot Numbers: 3437520000 3438950000 (updated 12/10/2026) H3410062 H3561463",
       "source": "FDA Device Enforcement Report",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/enforcement-reports",
       "products": [
         {
-          "name": "Surface Inside-Out Access Catheter System REF 600200/C REF 600200/F Surfacer Inside-Out Access Catheter System - Workstation Sheath Introducer for cardiovascular use.",
-          "codes": "Catalog Number: 600200/C UDI-DI code: 00884450762158 Lot Numbers: 3404290000 3405380000 3409530000 3414970000 3416110000 3417220000 3434780000 3435130000 3404290000R 3405380000R 3405410000R 3405410000R1 Catalog Number: 600200/F UDI-DI code: 00884450419809 Lot Numbers: 3437520000 H3410062 H3561463",
+          "name": "Surface Inside-Out Access Catheter System REF 600200/C REF 600200/F REF 600200/F Surfacer Inside-Out Access Catheter System - Workstation Sheath Introducer for cardiovascular use.",
+          "codes": "Catalog Number: 600200/C UDI-DI code: 00884450762158 Lot Numbers: 3404290000 3405380000 3409530000 3414970000 3416110000 3417220000 3434780000 3435130000 3404290000R 3405380000R 3405410000R 3405410000R1 H3530870 (updated 12/10/2026) Catalog Number: 600200/F UDI-DI code: 00884450419809 Lot Numbers: 3437520000 3438950000 (updated 12/10/2026) H3410062 H3561463",
           "recallNumber": "Z-0495-2027"
         }
       ]
@@ -25278,9 +26791,9 @@
     },
     {
       "month": "2026-12",
-      "food": 20,
+      "food": 32,
       "pet_food": 0,
-      "products": 98
+      "products": 121
     }
   ]
 }
