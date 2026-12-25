@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:51:22.721540Z",
+  "generatedAt": "2026-12-25T02:55:23.031299Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -41,7 +41,7 @@
     {
       "name": "USDA-FSIS",
       "ok": true,
-      "records": 2039,
+      "records": 2040,
       "url": "https://www.fsis.usda.gov/recalls"
     },
     {
@@ -52,6 +52,40 @@
     }
   ],
   "records": [
+    {
+      "id": "fsis-Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage an",
+      "section": "food",
+      "category": "Human food",
+      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
+      "brand": "",
+      "description": "",
+      "reason": "['Product Contamination']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-24",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "CO",
+        "IL",
+        "MN",
+        "NC",
+        "SC"
+      ],
+      "distribution": "['Colorado', 'Illinois', 'Minnesota', 'North Carolina', 'South Carolina']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
     {
       "id": "fsis-FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May",
       "section": "food",
@@ -23597,76 +23631,6 @@
       ]
     },
     {
-      "id": "fsis-Sempio Food Services Inc. Recalls Ready-To-Eat Chicken Stew Products Imported Wi",
-      "section": "food",
-      "category": "Human food",
-      "title": "Sempio Food Services Inc. Recalls Ready-To-Eat Chicken Stew Products Imported Without the Benefit of Import Reinspection",
-      "brand": "",
-      "description": "",
-      "reason": "['Import Violation']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-09-25",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "FL",
-        "GA",
-        "IL",
-        "MD",
-        "NJ",
-        "NY",
-        "PA",
-        "VA"
-      ],
-      "distribution": "['Florida', 'Georgia', 'Illinois', 'Maryland', 'New Jersey', 'New York', 'Pennsylvania', 'Virginia']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
-      "id": "fsis-Fontanini Foods LLC Recalls Raw, Frozen Pork Sausage Products Due to Possible Fo",
-      "section": "food",
-      "category": "Human food",
-      "title": "Fontanini Foods LLC Recalls Raw, Frozen Pork Sausage Products Due to Possible Foreign Matter Contamination",
-      "brand": "",
-      "description": "",
-      "reason": "['Product Contamination']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-09-25",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "CA",
-        "FL",
-        "MI",
-        "NV"
-      ],
-      "distribution": "['California', 'Florida', 'Michigan', 'Nevada']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
       "id": "cdc-2026-0",
       "section": "food",
       "category": "Investigation",
@@ -24156,7 +24120,7 @@
     },
     {
       "month": "2026-12",
-      "food": 33,
+      "food": 34,
       "pet_food": 0,
       "products": 121
     }
