@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T03:29:20.888039Z",
+  "generatedAt": "2026-12-31T20:48:41.126548Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -35,24 +35,382 @@
     {
       "name": "CPSC",
       "ok": true,
-      "records": 996,
+      "records": 1004,
       "url": "https://www.cpsc.gov/Recalls"
     },
     {
       "name": "USDA-FSIS",
-      "ok": false,
-      "records": 0,
-      "note": "Official endpoint unavailable during this refresh; use the linked FSIS page.",
+      "ok": true,
+      "records": 2040,
       "url": "https://www.fsis.usda.gov/recalls"
     },
     {
       "name": "CDC outbreaks",
-      "ok": true,
-      "records": 14,
+      "ok": false,
+      "records": 0,
+      "note": "HTTP Error 406: Not Acceptable",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/"
     }
   ],
   "records": [
+    {
+      "id": "cpsc-11124",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard",
+      "brand": "Amazon.com Services LLC, of Seattle, Washington",
+      "description": "This recall involves Amazon Essentials Unisex Kids’ Garden Clogs, model number AEUC32089F25. The clogs are made of plastic molded EVA with ventilation holes on the sides and plastic rivets attached to the strap. They were sold in infant sizes 0 to 6 months and toddler sizes 6.5 to 11 in nine colors: black, blue, lavender, navy, pink, red, red/white/navy multi, tan and white. The shoe size and the manufacturing lot code C25112524BNX are printed on the strap.",
+      "reason": "The clogs’ strap rivets can detach, posing a risk of serious injury or death from a choking hazard.",
+      "action": "Consumers should stop using the clogs immediately and dispose of the heel strap and rivets that hold the strap onto the clogs. Consumers should visit “Recalls and Product Safety Alerts” at https://www.amazon.com/your-product-safety-alerts to confirm disposal of the strap and rivets to obtain a refund. Upon confirmation of disposal, consumers will be issued a full refund to a valid payment method in their Amazon wallet or an Amazon gift card. Consumers can continue to use the clogs once the strap and rivets have been removed.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from April 2026 through October 2026 for between $12 and $25.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+      "products": [
+        {
+          "name": "Amazon Essentials Unisex Kids’ Garden Clogs",
+          "codes": "",
+          "recallNumber": "27162"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11123",
+      "section": "products",
+      "category": "Furniture & home",
+      "title": "Autex Direct Recalls Panta Adult Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "brand": "",
+      "description": "This recall involves Panta-branded adult portable bed rails. The single-bar metal bed rails have rounded dark gray foam rubber handle grips and a black fabric storage pouch. The bed rails measure about 39.57 inches tall by 12.4 inches wide and weigh about 6 pounds. “Panta” is printed on the rail’s storage pouch. This recall involves bedrails with a single bar only.",
+      "reason": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. Also, the adult bed rails do not meet structural stability or retention strap requirements, posing entrapment hazards. In addition, the bed rails do not bear the required hazard warning labels.",
+      "action": "Consumers should stop using the bed rails immediately and contact Autex Direct for a full refund. Consumers will be asked to cut the rail’s black storage pouch, straps and foam padding, write in permanent marker “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to autexrecall@proton.me. Consumers should then dispose of the recalled product.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from July 2025 through June 2026 for between $39 and $43. Nanling Jingsheng E-Commerce Co., Ltd., dba Autex Direct, of China",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Autex-Direct-Recalls-Panta-Adult-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "products": [
+        {
+          "name": "Panta Adult Portable Bed Rails",
+          "codes": "",
+          "recallNumber": "27163"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11122",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+      "brand": "",
+      "description": "This recall involves Jimonda-branded pajama sets. The long-sleeve top and matching pants pajamas were sold in pink, blue, green, brown and in sizes 7/8 through 12/13 years. “Jimonda” and the size are printed on the pajamas’ neck label.",
+      "reason": "The recalled pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious injury or death to children from burns.",
+      "action": "Consumers should stop using the pajamas immediately and contact Jimonda for a full refund. Consumers will be asked to destroy the pajamas by cutting them in half and send a photo of the destroyed pajama set to Jimonda-Pajamas-recall@outlook.com. Consumers should then dispose of the destroyed product.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from May 2026 through November 2026 for about $15. Quan Zhou King Go Apparels Co., Ltd. dba Jimonda, of China",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+      "products": [
+        {
+          "name": "Jimonda Children’s Pajama Sets",
+          "codes": "",
+          "recallNumber": "27164"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11126",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Pearhead Recalls Christmas-Themed Teething Toys Due to Risk of Serious Injury or Death from Choking Hazard",
+      "brand": "Pearhead, Inc., of Brooklyn, New York",
+      "description": "This recall involves Pearhead Christmas-themed teething toys. The teething toys are sold as a reindeer with model number 51318, and Santa with model number 51314. The model numbers are printed on the care tag sewn into the right side of the plush body and on the packaging card in the barcode section on the back. The reindeer teether has a tan and white body and a Santa hat, is holding a plush present, and has a white silicone bubble ring on one side. The Santa teether has a red velvet suit and a hat, holds a blue present, and has a white silicone bubble ring on one side.",
+      "reason": "The white pom-pom attached to the hat of the teethers can detach, posing a risk of serious injury or death from a choking hazard to infants and young children.",
+      "action": "Consumers should stop using the teething toys immediately, take them away from children and contact Pearhead to receive a full refund in the form of a check by mail. Consumers will be asked to destroy the toy by cutting the plush body of the teether in half and sending a photo of the destroyed toy to service@pearhead.com. Consumers should then dispose of the destroyed product.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold At: Instore at Target from September 2026 through December 2026 and online at Amazon.com from October 2026 through December 2026 for about $7.",
+      "retailers": [
+        "Amazon",
+        "Target"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Pearhead-Recalls-Christmas-Themed-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+      "products": [
+        {
+          "name": "Pearhead Reindeer and Santa Plush Teether Toys",
+          "codes": "",
+          "recallNumber": "27159"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11121",
+      "section": "products",
+      "category": "Furniture & home",
+      "title": "Sailer Tech Recalls Siebenschläfer Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "brand": "Zhongshan Yungu Daily Products Co., Ltd., of China",
+      "description": "This recall involves Siebenschläfer-branded adult portable bed rails, model HC033, for use on adult beds. The recalled bed rails are made of alloy steel with rounded gray foam rubber handle grips. The bed rails measure 20.8 inches tall by 29 inches wide. The bed rails have the model number “HC033” printed on a label located on the side of the bed rail handle.",
+      "reason": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels.",
+      "action": "Consumers should stop using the recalled adult portable bed rails immediately and contact Sailer Tech to obtain a free replacement bed rail. Consumers will be asked to disassemble the recalled bed rail, cut the safety straps in half, and write “RECALLED” on the upper and lower metal rails with a permanent marker. Email photos showing the disassembled product, cut straps, and marked rails to Siebenschlaferrecall@outlook.com. Once verified, Sailer Tech will send a free replacement from its U.S. warehouse, and the recalled bed rail may be disposed of.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Amazon.com from April 2026 through October 2026 for $70. Foshan Sailer Technology Co., Ltd., dba Sailer Tech, of China",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Sailer-Tech-Recalls-Siebenschlafer-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "products": [
+        {
+          "name": "Siebenschläfer Adult Portable Bed Rails, model HC033",
+          "codes": "",
+          "recallNumber": "27167"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11125",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Majabike Recalls Montessori Baby Teething Toy Sets Due to Risk of Serious Injury or Death from Choking Hazard; Violate Mandatory Standard for Toys",
+      "brand": "Jieyang Sanxuanyuan Trading Co. Ltd. (Jieyangshisanxuanyuanshangmaoyouxiangongsi), dba Majabike, of China.",
+      "description": "This recall involves the Majabike 7-in-1 Montessori Baby Teething Toy Set. The set comes with a pull string teether toy, six soft blocks, six stacking cups, six stacking rings, six matching eggs, three suction spinners and a sensory exploration box with six blocks. The violative pull string teething toy has a yellow star-shaped disc with a yellow ball in the middle and six long, silicone pull strings of various colors running through the ball. “Model NO. PX40” is printed on the bottom of the product packaging.",
+      "reason": "The recalled baby toy sets contain a pull string teething toy that violates the mandatory standard for toys because the silicone strings are narrower and longer than permitted. The silicone strings can reach the back of children’s throats and become lodged, posing a risk of respiratory distress and deadly choking hazard.",
+      "action": "Consumers should stop using the pull string teether toys immediately, take them away from children and contact Majabike for a full refund. Consumers will be asked to destroy the pull string teething toy by cutting all silicone strings and writing in permanent marker “RECALLED” on the main body of the toy and send a photo of the destroyed toy to sanxuanyuan123@163.com. Consumers should then dispose of the destroyed product.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 3,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold At: Amazon.com from November 2024 through November 2026 for about $30.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Majabike-Recalls-Montessori-Baby-Teething-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys",
+      "products": [
+        {
+          "name": "Majabike 7-in-1 Montessori Baby Teething Toy Sets, Model PX40",
+          "codes": "",
+          "recallNumber": "27161"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11120",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Dongguan Shi Baodun Recalls CHAOZI0 Undertale Flower Plush Toys Due to Risk of Serious Injury from Phthalate Exposure; Violate Federal Phthalates Ban",
+      "brand": "Yiwu KuRong E-Commerce Trading Co. Ltd., of China",
+      "description": "This recall involves the CHAOZI0-branded Undertale Flower Plush Toys. The flower-shaped toys have yellow petals, a white face with a black mouth and black eyes, and a green stem. The toys have a clear plastic suction cup at the top.",
+      "reason": "The suction cup in the recalled toys contains a regulated phthalate which violates the federal phthalates ban. Phthalates are toxic if ingested by young children and can cause adverse health effects.",
+      "action": "Consumers should stop using the toy immediately, take it away from children, and contact Dongguan Shi Baodun for a full refund. Consumers will be asked to destroy the plush toy and plastic suction cup by cutting them in half and send a photo of the destroyed product to xingpai0085@163.com. Consumers should then dispose of the destroyed product.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "Amazon.com from July 2026 through September 2026 for about $17.",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Dongguan-Shi-Baodun-Recalls-CHAOZI0-Undertale-Flower-Plush-Toys-Due-to-Risk-of-Serious-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban",
+      "products": [
+        {
+          "name": "CHAOZI0 Undertale Flower Plush Toys",
+          "codes": "",
+          "recallNumber": "27165"
+        }
+      ]
+    },
+    {
+      "id": "cpsc-11119",
+      "section": "products",
+      "category": "Baby & child",
+      "title": "Sanven Technology Recalls Vevor Children’s Ride-on Toys Due to Risk of Serious Injury from Lead Poisoning; Violate Federal Lead Paint Ban",
+      "brand": "",
+      "description": "This recall involves the Vevor Kids Wiggle Car, model HD-6003S. The ride-on children’s toy is red and consists of tools, screws, PU wheels, a fabric seat, a footrest with red PVC plastic, an extension, a handlebar with red PVC plastic, a brake handle covered with black foam and a lengthened extension. The extension bar has the model number “HD-6003S” and a black and white sticker on it. The black and red seat is made of PVC and reads “WAVE ROLLER”. The retail box reads “VEVOR TOUGH TOOLS, HALF PRICE”.",
+      "reason": "The recalled toys contain levels of lead that exceed the standard set in the federal lead paint ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
+      "action": "Consumers should stop using the toys immediately and contact Vevor for a full refund. Consumers will be asked to destroy the toy by cutting the seat cushion in half and send a photo of the destroyed toy to recalling@vevor.com. Consumers will also be asked to dispose of the recalled product according to local and state regulations.",
+      "date": "2026-12-31",
+      "status": "Active recall",
+      "classification": "CPSC recall",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "Sold Online At: Vevor.com and Amazon.com from December 2024 through June 2026 for about $43. Sanven Technology Ltd., dba Vevor, of Rancho Cucamonga, California",
+      "retailers": [
+        "Amazon"
+      ],
+      "allergens": [],
+      "codes": "",
+      "source": "U.S. Consumer Product Safety Commission",
+      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-Childrens-Ride-on-Toys-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban",
+      "products": [
+        {
+          "name": "Vevor Kid’s Wiggle Car Ride-on Toys",
+          "codes": "",
+          "recallNumber": "27166"
+        }
+      ]
+    },
+    {
+      "id": "fsis-Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage an",
+      "section": "food",
+      "category": "Human food",
+      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
+      "brand": "",
+      "description": "",
+      "reason": "['Product Contamination']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-24",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "CO",
+        "IL",
+        "MN",
+        "NC",
+        "SC"
+      ],
+      "distribution": "['Colorado', 'Illinois', 'Minnesota', 'North Carolina', 'South Carolina']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
+      "id": "fsis-FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergen",
+      "brand": "",
+      "description": "",
+      "reason": "['Misbranding']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-22",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "['Nationwide']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
+      "id": "fsis-FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbra",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
+      "brand": "",
+      "description": "",
+      "reason": "['Misbranding', 'Unreported Allergens']",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-18",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "AR",
+        "AZ",
+        "CO",
+        "KS",
+        "LA",
+        "NM",
+        "OK",
+        "TX"
+      ],
+      "distribution": "['Arizona', 'Arkansas', 'Colorado', 'Kansas', 'Louisiana', 'New Mexico', 'Oklahoma', 'Texas']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
     {
       "id": "cpsc-11110",
       "section": "products",
@@ -3500,6 +3858,36 @@
       ]
     },
     {
+      "id": "fsis-FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage P",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+      "brand": "",
+      "description": "",
+      "reason": "['Misbranding', 'Unreported Allergens']",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-12-04",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "NC"
+      ],
+      "distribution": "['North Carolina']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-11080",
       "section": "products",
       "category": "Furniture & home",
@@ -5485,6 +5873,38 @@
       ]
     },
     {
+      "id": "fsis-Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineli",
+      "section": "food",
+      "category": "Human food",
+      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
+      "brand": "",
+      "description": "",
+      "reason": "['Import Violation']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-12-02",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "MD",
+        "MO",
+        "TX"
+      ],
+      "distribution": "['Maryland', 'Missouri', 'Texas']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "fda-food-100106",
       "section": "food",
       "category": "Human food",
@@ -7030,6 +7450,43 @@
           "name": "Justforjoyful Farm Animals Refrigerator Magnets",
           "codes": "",
           "recallNumber": "27103"
+        }
+      ]
+    },
+    {
+      "id": "fsis-Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Mis",
+      "section": "food",
+      "category": "Human food",
+      "title": "Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Misbranding And Undeclared Allergens",
+      "brand": "",
+      "description": "",
+      "reason": "['Unreported Allergens']",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-22",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "AL",
+        "CO",
+        "CT",
+        "GA",
+        "IA",
+        "MA",
+        "ME",
+        "MI"
+      ],
+      "distribution": "['Alabama', 'Colorado', 'Connecticut', 'Georgia', 'Iowa', 'Maine', 'Massachusetts', 'Michigan']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
         }
       ]
     },
@@ -9053,6 +9510,41 @@
           "name": "Brand Name: GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin Bioactive Surface, GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with PROPATEN Bioactive Surface Product Name: GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin Bioactive Surface, GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with PROPATEN Bioactive Surface Model/Catalog Number: VBJR081002A, VBJR081502A, VBJR060702A, VBJR071002A, PAJR081002B, VBJR080702A, VBJR072502A, VBJR082502A, PAHR131002B, PAJR071002B, VBJR080502A, VBJR061502A, VBJR051502A, VBJR062502A, VBHR111002A, VBJR052502A, VBJR051002A, VBHR110502A, VBHR131002A, VBHR131002H, VBHR110502W, VBHR131002W, JHJR060702J, JHJR071002J, PAJR081002E, PAHR131002E, PAJR061502E, PAJR070502E, PAJR071002E, PAJR062502E, PAJR061002E, PAJR051502E, PAJR070702E, PAHR110502E, PAHR130502E Reference Attachment 6 for an explanation of the part numbers. Product Description: The GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin/PROPATEN Bioactive Surface is intended for use as an endovascular prosthesis. The endoprosthesis functions as a new blood conduit, with inlet and outlet to the endoprosthesis for blood flow. The self-expanding stent frame serves to maintain an open vessel lumen while the expanded polytetrafluoroethylene (ePTFE) graft material serves as a blood flow conduit. Surface bound heparin on the device is used as an anticoagulant to provide thromboresistance. The GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin/PROPATEN Bioactive Surface is a flexible, self-expanding endoluminal endoprosthesis consisting of an ePTFE lining with an external nitinol (NiTi = Nickel:Titanium) support extending along its entire length. Four radiopaque markers are present on each end of the endoprosthesis to facilitate accurate placement and improve visibility of the device post-deployment. The CBASÂ¿ Heparin Surface on the GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin/PROPATEN Bioactive Surface consists of stable, covalent, end-point attached heparin of porcine origin. The endoprosthesis is compressed and attached to a dual lumen delivery catheter. The larger central catheter lumen is used for flushing and guidewire introduction. The smaller lumen contains elements of the deployment mechanism. The delivery catheter hub assembly has one port for the deployment system and one port for flushing and guidewire insertion. To facilitate accurate endoprosthesis placement, two radiopaque metallic bands are attached to the catheter shaft, marking the ends of the compressed endoprosthesis. Component: N/A",
           "codes": "Model Number / UDI-DI code: JHJR060702J 04993024010482 Lot Numbers: 31674434 31674435 31674436 Model Number / UDI-DI code: JHJR071002J 04993024010239 Lot Numbers: 31750021 31724571 Model Number / UDI-DI code: PAHR110502E 00733132650118 Lot Numbers: 31822842 31822830 31822838 31846601 31822836 31846583 31846582 31822843 31822819 31822817 31822831 31846595 31846596 31846592 31822839 31822824 31822825 31822840 31822841 31846591 31846593 31822844 31846585 31846586 31846587 31846600 31846590 31822833 31846597 31822822 31822816 31822826 31822821 31822835 31846589 31846599 31822818 31822820 31846598 31822834 31846594 31822832 31846588 31846584 Model Number / UDI-DI code: PAHR130502E 00733132650132 ",
           "recallNumber": "Z-0360-2027"
+        }
+      ]
+    },
+    {
+      "id": "fsis-FSIS Issues Public Health Alert For Meat And Poultry Products Containing Biscuit",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert For Meat And Poultry Products Containing Biscuits Recalled Due to Possible Listeria Contamination",
+      "brand": "",
+      "description": "",
+      "reason": "['Product Contamination']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-11-14",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "AR",
+        "LA",
+        "MS",
+        "OK",
+        "TN",
+        "TX"
+      ],
+      "distribution": "['Arkansas', 'Louisiana', 'Mississippi', 'Oklahoma', 'Tennessee', 'Texas']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
         }
       ]
     },
@@ -11132,6 +11624,36 @@
           "name": "Hemochron Jr., Whole Blood Microcoagulation System, Activated Partial Thromboplastin Time (APTT) Test Cuvette, REF: J103",
           "codes": "UDI-DI: 10711234103012, Lot(Expiration): B6JCA005(02/28/2027), C6JCA008(03/31/2027), D6JCA011(04/30/2027), K5JCA041(10/31/2026), C6JCA007(03/31/2027)",
           "recallNumber": "Z-0317-2027"
+        }
+      ]
+    },
+    {
+      "id": "fsis-FSIS Issues Public Health Alert for Meat and Poultry Products Due to Misbranding",
+      "section": "food",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert for Meat and Poultry Products Due to Misbranding and Undeclared Allergens",
+      "brand": "",
+      "description": "",
+      "reason": "['Unreported Allergens']",
+      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
+      "date": "2026-11-06",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
+      "states": [
+        "US"
+      ],
+      "distribution": "['Georgia', 'South Carolina', 'Nationwide']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
         }
       ]
     },
@@ -15551,6 +16073,42 @@
       ]
     },
     {
+      "id": "fsis-Imperio Distribution LLC Recalls Beef Jerky Products Produced Without the Benefi",
+      "section": "food",
+      "category": "Human food",
+      "title": "Imperio Distribution LLC Recalls Beef Jerky Products Produced Without the Benefit of Inspection",
+      "brand": "",
+      "description": "",
+      "reason": "['Produced Without Benefit of Inspection']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-24",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "IA",
+        "IL",
+        "IN",
+        "MI",
+        "MN",
+        "MS",
+        "WI"
+      ],
+      "distribution": "['Illinois', 'Indiana', 'Iowa', 'Michigan', 'Minnesota', 'Mississippi', 'Wisconsin']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
+    },
+    {
       "id": "cpsc-11030",
       "section": "products",
       "category": "Baby & child",
@@ -17054,6 +17612,36 @@
           "name": "NeuroStar Advanced Therapy System. Contains the NeuroStar HP Coil Assembly Part Number 81-01000-200. Affects the below NeuroStar Advanced Therapy Systems: 1. NeuroStar 2.0 US; Part Number: 81-01315-000. 2. NeuroStar 3.0 US; Part Number: 81-02315-000. 3. NeuroStar 2.X to 3.2 Upgrade Kit; Part Number: 81-25000-100. 4. NeuroStar Upgrade Kit 3.0 US; Part Number: 81-35000-000. 5. NeuroStar Mobile Console 3.6, 120V, US; Part Number: 81-03315-000. 6. NeuroStar Mobile Console 3.7, 120V, US; Part Number: 81-04315-000. 7. NeuroStar Mobile Console 3.8, 120V, US; Part Number: 81-05315-000.",
           "codes": "NeuroStar Software Versions 3.6, 3.7, 3.8 1. NeuroStar 2.0 US; Part Number: 81-01315-000; UDI-DI: 00869378000100. 2. NeuroStar 3.0 US; Part Number: 81-02315-000; UDI-DI: 00869378000117. 3. NeuroStar 2.X to 3.2 Upgrade Kit; Part Number: 81-25000-100; UDI-DI: 00869378000193. 4. NeuroStar Upgrade Kit 3.0 US; Part Number: 81-35000-000; UDI-DI: 00869378000155. 5. NeuroStar Mobile Console 3.6, 120V, US; Part Number: 81-03315-000; UDI-DI: 00850005944058. 6. NeuroStar Mobile Console 3.7, 120V, US; Part Number: 81-04315-000; UDI-DI: 00850005944522. 7. NeuroStar Mobile Console 3.8, 120V, US; Part Number: 81-05315-000; UDI-DI: 00850005944621. NeuroStar HP Coil Assembly Part Number: 81-01000-200. Coil S",
           "recallNumber": "Z-0142-2027"
+        }
+      ]
+    },
+    {
+      "id": "fsis-Kayem Foods Inc. Recalls Meat and Poultry Products Due to Possible Temperature A",
+      "section": "food",
+      "category": "Human food",
+      "title": "Kayem Foods Inc. Recalls Meat and Poultry Products Due to Possible Temperature Abuse",
+      "brand": "",
+      "description": "",
+      "reason": "['Processing Defect']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-17",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
+      "states": [
+        "US"
+      ],
+      "distribution": "['Nationwide']",
+      "retailers": [],
+      "allergens": [],
+      "codes": "",
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
         }
       ]
     },
@@ -21380,498 +21968,227 @@
       ]
     },
     {
-      "id": "cdc-2026-0",
+      "id": "fsis-FSIS Issues Public Health Alert for Ineligible Chicken Vienna-Style Sausage Prod",
       "section": "food",
-      "category": "Investigation",
-      "title": "Raw Oysters and Salmonella Telelkebir",
+      "category": "Human food",
+      "title": "FSIS Issues Public Health Alert for Ineligible Chicken Vienna-Style Sausage Products Illegally Imported From Jamaica",
       "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Salmonella Telelkebir",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
+      "description": "",
+      "reason": "['Import Violation']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-06",
+      "status": "Active recall",
+      "classification": "Public Health Alert",
+      "severity": 2,
       "states": [
-        "US"
+        "AL",
+        "FL",
+        "GA",
+        "MD",
+        "TX"
       ],
-      "distribution": "See the current CDC investigation.",
+      "distribution": "['Alabama', 'Florida', 'Georgia', 'Maryland', 'Texas']",
       "retailers": [],
       "allergens": [],
       "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/index.html",
-      "products": []
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
     },
     {
-      "id": "cdc-2026-1",
+      "id": "fsis-Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From",
       "section": "food",
-      "category": "Investigation",
-      "title": "Raw Milk Cheese and E. coli O26",
+      "category": "Human food",
+      "title": "Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From The Republic of Colombia",
       "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "E. coli O26",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
+      "description": "",
+      "reason": "['Import Violation']",
+      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
+      "date": "2026-10-02",
+      "status": "Active recall",
+      "classification": "High - Class I",
+      "severity": 4,
       "states": [
-        "US"
+        "AZ",
+        "CA",
+        "CO",
+        "FL",
+        "IL",
+        "KY",
+        "MN",
+        "TX"
       ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [
-        "milk"
-      ],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/ecoli/outbreaks/raw-milk-cheese-09-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-2",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Broccoli Sprouts and Salmonella Bovismorbificans",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Salmonella Bovismorbificans",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
+      "distribution": "['Arizona', 'California', 'Colorado', 'Florida', 'Illinois', 'Kentucky', 'Minnesota', 'Texas']",
       "retailers": [],
       "allergens": [],
       "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/broccoli-sprouts-09-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-3",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Alfalfa Sprouts and E. coli O26:H11, O103:H25, and O168:H8 and Salmonella Agona",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "E. coli O26:H11, O103:H25, and O168:H8 and Salmonella Agona",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/ecoli/outbreaks/alfalfa-sprouts-08-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-4",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Shell Eggs and Salmonella Enteritidis",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Salmonella Enteritidis",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [
-        "egg"
-      ],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-5",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Jalapenos and Salmonella Javiana",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Salmonella Javiana",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/javiana-08-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-6",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Iceberg Lettuce and Cyclospora",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Cyclospora",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/cyclosporiasis/outbreaks/07-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-7",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Frozen Blueberries and E. coli O145",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "E. coli O145",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/ecoli/outbreaks/blueberries-07-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-8",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Powdered Infant Formula and Clostridium botulinum",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Clostridium botulinum",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/botulism/outbreaks-investigations/infant-formula-june-2026/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-9",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Requeson/Soft Ricotta Cheese and Listeria monocytogenes",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Listeria monocytogenes",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/listeria/outbreaks/soft-cheese-06-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-10",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Moringa Capsules and Salmonella Typhimurium",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Salmonella Typhimurium",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/moringa-05-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-11",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Raw Dairy and E. coli O157:H7",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "E. coli O157:H7",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [
-        "milk"
-      ],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/ecoli/outbreaks/rawcheese-03-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-12",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Moringa Powder Capsules and Salmonella Newport",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Salmonella Newport",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/moringacapsules-02-26/index.html",
-      "products": []
-    },
-    {
-      "id": "cdc-2026-13",
-      "section": "food",
-      "category": "Investigation",
-      "title": "Super Greens Supplement Powders and Salmonella Typhimurium",
-      "brand": "",
-      "description": "CDC multistate outbreak notice; a recall may or may not have been issued.",
-      "reason": "Salmonella Typhimurium",
-      "action": "Review CDC’s current notice for affected products, locations, symptoms, and recommended precautions.",
-      "date": "2026-01-01",
-      "status": "Investigation—not necessarily recalled",
-      "classification": "CDC outbreak notice",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "See the current CDC investigation.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "Centers for Disease Control and Prevention",
-      "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/supergreenssupplementpowders-1-26/index.html",
-      "products": []
+      "source": "USDA Food Safety and Inspection Service",
+      "sourceUrl": "https://www.fsis.usda.gov/recalls",
+      "products": [
+        {
+          "name": "",
+          "codes": "",
+          "recallNumber": ""
+        }
+      ]
     }
   ],
   "trends": [
     {
       "month": "2024-12",
-      "food": 0,
+      "food": 7,
       "pet_food": 0,
       "products": 0
     },
     {
       "month": "2025-01",
-      "food": 46,
+      "food": 57,
       "pet_food": 0,
       "products": 159
     },
     {
       "month": "2025-02",
-      "food": 40,
+      "food": 46,
       "pet_food": 0,
       "products": 130
     },
     {
       "month": "2025-03",
-      "food": 41,
+      "food": 45,
       "pet_food": 0,
       "products": 131
     },
     {
       "month": "2025-04",
-      "food": 55,
+      "food": 61,
       "pet_food": 0,
       "products": 157
     },
     {
       "month": "2025-05",
-      "food": 30,
+      "food": 39,
       "pet_food": 0,
       "products": 123
     },
     {
       "month": "2025-06",
-      "food": 50,
+      "food": 60,
       "pet_food": 0,
       "products": 137
     },
     {
       "month": "2025-07",
-      "food": 62,
+      "food": 69,
       "pet_food": 0,
       "products": 150
     },
     {
       "month": "2025-08",
-      "food": 44,
+      "food": 46,
       "pet_food": 0,
       "products": 123
     },
     {
       "month": "2025-09",
-      "food": 41,
+      "food": 46,
       "pet_food": 0,
       "products": 130
     },
     {
       "month": "2025-10",
-      "food": 69,
+      "food": 76,
       "pet_food": 0,
       "products": 186
     },
     {
       "month": "2025-11",
-      "food": 40,
+      "food": 41,
       "pet_food": 0,
       "products": 147
     },
     {
       "month": "2025-12",
-      "food": 57,
+      "food": 63,
       "pet_food": 0,
       "products": 146
     },
     {
       "month": "2026-01",
-      "food": 40,
+      "food": 41,
       "pet_food": 0,
       "products": 139
     },
     {
       "month": "2026-02",
-      "food": 44,
+      "food": 49,
       "pet_food": 0,
       "products": 143
     },
     {
       "month": "2026-03",
-      "food": 38,
+      "food": 43,
       "pet_food": 0,
       "products": 109
     },
     {
       "month": "2026-04",
-      "food": 42,
+      "food": 45,
       "pet_food": 0,
       "products": 206
     },
     {
       "month": "2026-05",
-      "food": 44,
+      "food": 48,
       "pet_food": 0,
       "products": 145
     },
     {
       "month": "2026-06",
-      "food": 46,
+      "food": 50,
       "pet_food": 0,
       "products": 160
     },
     {
       "month": "2026-07",
-      "food": 42,
+      "food": 48,
       "pet_food": 0,
       "products": 206
     },
     {
       "month": "2026-08",
-      "food": 34,
+      "food": 41,
       "pet_food": 0,
       "products": 174
     },
     {
       "month": "2026-09",
-      "food": 50,
+      "food": 55,
       "pet_food": 0,
       "products": 193
     },
     {
       "month": "2026-10",
-      "food": 42,
+      "food": 46,
       "pet_food": 0,
       "products": 180
     },
     {
       "month": "2026-11",
-      "food": 43,
+      "food": 46,
       "pet_food": 0,
       "products": 154
     },
     {
       "month": "2026-12",
-      "food": 29,
+      "food": 34,
       "pet_food": 0,
-      "products": 121
+      "products": 129
     }
   ]
 }
