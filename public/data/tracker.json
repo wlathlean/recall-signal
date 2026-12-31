@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T20:36:13.864717Z",
+  "generatedAt": "2026-12-31T03:29:20.888039Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -40,8 +40,9 @@
     },
     {
       "name": "USDA-FSIS",
-      "ok": true,
-      "records": 2040,
+      "ok": false,
+      "records": 0,
+      "note": "Official endpoint unavailable during this refresh; use the linked FSIS page.",
       "url": "https://www.fsis.usda.gov/recalls"
     },
     {
@@ -52,107 +53,6 @@
     }
   ],
   "records": [
-    {
-      "id": "fsis-Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage an",
-      "section": "food",
-      "category": "Human food",
-      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
-      "brand": "",
-      "description": "",
-      "reason": "['Product Contamination']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-12-24",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "CO",
-        "IL",
-        "MN",
-        "NC",
-        "SC"
-      ],
-      "distribution": "['Colorado', 'Illinois', 'Minnesota', 'North Carolina', 'South Carolina']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
-      "id": "fsis-FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May",
-      "section": "food",
-      "category": "Human food",
-      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergen",
-      "brand": "",
-      "description": "",
-      "reason": "['Misbranding']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-12-22",
-      "status": "Active recall",
-      "classification": "Public Health Alert",
-      "severity": 2,
-      "states": [
-        "US"
-      ],
-      "distribution": "['Nationwide']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
-      "id": "fsis-FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbra",
-      "section": "food",
-      "category": "Human food",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
-      "brand": "",
-      "description": "",
-      "reason": "['Misbranding', 'Unreported Allergens']",
-      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
-      "date": "2026-12-18",
-      "status": "Active recall",
-      "classification": "Public Health Alert",
-      "severity": 2,
-      "states": [
-        "AR",
-        "AZ",
-        "CO",
-        "KS",
-        "LA",
-        "NM",
-        "OK",
-        "TX"
-      ],
-      "distribution": "['Arizona', 'Arkansas', 'Colorado', 'Kansas', 'Louisiana', 'New Mexico', 'Oklahoma', 'Texas']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
     {
       "id": "cpsc-11110",
       "section": "products",
@@ -3600,36 +3500,6 @@
       ]
     },
     {
-      "id": "fsis-FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage P",
-      "section": "food",
-      "category": "Human food",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
-      "brand": "",
-      "description": "",
-      "reason": "['Misbranding', 'Unreported Allergens']",
-      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
-      "date": "2026-12-04",
-      "status": "Active recall",
-      "classification": "Public Health Alert",
-      "severity": 2,
-      "states": [
-        "NC"
-      ],
-      "distribution": "['North Carolina']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
       "id": "cpsc-11080",
       "section": "products",
       "category": "Furniture & home",
@@ -5615,38 +5485,6 @@
       ]
     },
     {
-      "id": "fsis-Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineli",
-      "section": "food",
-      "category": "Human food",
-      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
-      "brand": "",
-      "description": "",
-      "reason": "['Import Violation']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-12-02",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "MD",
-        "MO",
-        "TX"
-      ],
-      "distribution": "['Maryland', 'Missouri', 'Texas']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
       "id": "fda-food-100106",
       "section": "food",
       "category": "Human food",
@@ -7192,43 +7030,6 @@
           "name": "Justforjoyful Farm Animals Refrigerator Magnets",
           "codes": "",
           "recallNumber": "27103"
-        }
-      ]
-    },
-    {
-      "id": "fsis-Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Mis",
-      "section": "food",
-      "category": "Human food",
-      "title": "Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Misbranding And Undeclared Allergens",
-      "brand": "",
-      "description": "",
-      "reason": "['Unreported Allergens']",
-      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
-      "date": "2026-11-22",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "AL",
-        "CO",
-        "CT",
-        "GA",
-        "IA",
-        "MA",
-        "ME",
-        "MI"
-      ],
-      "distribution": "['Alabama', 'Colorado', 'Connecticut', 'Georgia', 'Iowa', 'Maine', 'Massachusetts', 'Michigan']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
         }
       ]
     },
@@ -9252,41 +9053,6 @@
           "name": "Brand Name: GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin Bioactive Surface, GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with PROPATEN Bioactive Surface Product Name: GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin Bioactive Surface, GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with PROPATEN Bioactive Surface Model/Catalog Number: VBJR081002A, VBJR081502A, VBJR060702A, VBJR071002A, PAJR081002B, VBJR080702A, VBJR072502A, VBJR082502A, PAHR131002B, PAJR071002B, VBJR080502A, VBJR061502A, VBJR051502A, VBJR062502A, VBHR111002A, VBJR052502A, VBJR051002A, VBHR110502A, VBHR131002A, VBHR131002H, VBHR110502W, VBHR131002W, JHJR060702J, JHJR071002J, PAJR081002E, PAHR131002E, PAJR061502E, PAJR070502E, PAJR071002E, PAJR062502E, PAJR061002E, PAJR051502E, PAJR070702E, PAHR110502E, PAHR130502E Reference Attachment 6 for an explanation of the part numbers. Product Description: The GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin/PROPATEN Bioactive Surface is intended for use as an endovascular prosthesis. The endoprosthesis functions as a new blood conduit, with inlet and outlet to the endoprosthesis for blood flow. The self-expanding stent frame serves to maintain an open vessel lumen while the expanded polytetrafluoroethylene (ePTFE) graft material serves as a blood flow conduit. Surface bound heparin on the device is used as an anticoagulant to provide thromboresistance. The GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin/PROPATEN Bioactive Surface is a flexible, self-expanding endoluminal endoprosthesis consisting of an ePTFE lining with an external nitinol (NiTi = Nickel:Titanium) support extending along its entire length. Four radiopaque markers are present on each end of the endoprosthesis to facilitate accurate placement and improve visibility of the device post-deployment. The CBASÂ¿ Heparin Surface on the GOREÂ¿ VIABAHNÂ¿ Endoprosthesis with Heparin/PROPATEN Bioactive Surface consists of stable, covalent, end-point attached heparin of porcine origin. The endoprosthesis is compressed and attached to a dual lumen delivery catheter. The larger central catheter lumen is used for flushing and guidewire introduction. The smaller lumen contains elements of the deployment mechanism. The delivery catheter hub assembly has one port for the deployment system and one port for flushing and guidewire insertion. To facilitate accurate endoprosthesis placement, two radiopaque metallic bands are attached to the catheter shaft, marking the ends of the compressed endoprosthesis. Component: N/A",
           "codes": "Model Number / UDI-DI code: JHJR060702J 04993024010482 Lot Numbers: 31674434 31674435 31674436 Model Number / UDI-DI code: JHJR071002J 04993024010239 Lot Numbers: 31750021 31724571 Model Number / UDI-DI code: PAHR110502E 00733132650118 Lot Numbers: 31822842 31822830 31822838 31846601 31822836 31846583 31846582 31822843 31822819 31822817 31822831 31846595 31846596 31846592 31822839 31822824 31822825 31822840 31822841 31846591 31846593 31822844 31846585 31846586 31846587 31846600 31846590 31822833 31846597 31822822 31822816 31822826 31822821 31822835 31846589 31846599 31822818 31822820 31846598 31822834 31846594 31822832 31846588 31846584 Model Number / UDI-DI code: PAHR130502E 00733132650132 ",
           "recallNumber": "Z-0360-2027"
-        }
-      ]
-    },
-    {
-      "id": "fsis-FSIS Issues Public Health Alert For Meat And Poultry Products Containing Biscuit",
-      "section": "food",
-      "category": "Human food",
-      "title": "FSIS Issues Public Health Alert For Meat And Poultry Products Containing Biscuits Recalled Due to Possible Listeria Contamination",
-      "brand": "",
-      "description": "",
-      "reason": "['Product Contamination']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-11-14",
-      "status": "Active recall",
-      "classification": "Public Health Alert",
-      "severity": 2,
-      "states": [
-        "AR",
-        "LA",
-        "MS",
-        "OK",
-        "TN",
-        "TX"
-      ],
-      "distribution": "['Arkansas', 'Louisiana', 'Mississippi', 'Oklahoma', 'Tennessee', 'Texas']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
         }
       ]
     },
@@ -11366,36 +11132,6 @@
           "name": "Hemochron Jr., Whole Blood Microcoagulation System, Activated Partial Thromboplastin Time (APTT) Test Cuvette, REF: J103",
           "codes": "UDI-DI: 10711234103012, Lot(Expiration): B6JCA005(02/28/2027), C6JCA008(03/31/2027), D6JCA011(04/30/2027), K5JCA041(10/31/2026), C6JCA007(03/31/2027)",
           "recallNumber": "Z-0317-2027"
-        }
-      ]
-    },
-    {
-      "id": "fsis-FSIS Issues Public Health Alert for Meat and Poultry Products Due to Misbranding",
-      "section": "food",
-      "category": "Human food",
-      "title": "FSIS Issues Public Health Alert for Meat and Poultry Products Due to Misbranding and Undeclared Allergens",
-      "brand": "",
-      "description": "",
-      "reason": "['Unreported Allergens']",
-      "action": "Do not consume if the allergen applies. Check the affected codes, then return or discard the product as directed.",
-      "date": "2026-11-06",
-      "status": "Active recall",
-      "classification": "Public Health Alert",
-      "severity": 2,
-      "states": [
-        "US"
-      ],
-      "distribution": "['Georgia', 'South Carolina', 'Nationwide']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
         }
       ]
     },
@@ -15815,42 +15551,6 @@
       ]
     },
     {
-      "id": "fsis-Imperio Distribution LLC Recalls Beef Jerky Products Produced Without the Benefi",
-      "section": "food",
-      "category": "Human food",
-      "title": "Imperio Distribution LLC Recalls Beef Jerky Products Produced Without the Benefit of Inspection",
-      "brand": "",
-      "description": "",
-      "reason": "['Produced Without Benefit of Inspection']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-10-24",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "IA",
-        "IL",
-        "IN",
-        "MI",
-        "MN",
-        "MS",
-        "WI"
-      ],
-      "distribution": "['Illinois', 'Indiana', 'Iowa', 'Michigan', 'Minnesota', 'Mississippi', 'Wisconsin']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
       "id": "cpsc-11030",
       "section": "products",
       "category": "Baby & child",
@@ -17354,36 +17054,6 @@
           "name": "NeuroStar Advanced Therapy System. Contains the NeuroStar HP Coil Assembly Part Number 81-01000-200. Affects the below NeuroStar Advanced Therapy Systems: 1. NeuroStar 2.0 US; Part Number: 81-01315-000. 2. NeuroStar 3.0 US; Part Number: 81-02315-000. 3. NeuroStar 2.X to 3.2 Upgrade Kit; Part Number: 81-25000-100. 4. NeuroStar Upgrade Kit 3.0 US; Part Number: 81-35000-000. 5. NeuroStar Mobile Console 3.6, 120V, US; Part Number: 81-03315-000. 6. NeuroStar Mobile Console 3.7, 120V, US; Part Number: 81-04315-000. 7. NeuroStar Mobile Console 3.8, 120V, US; Part Number: 81-05315-000.",
           "codes": "NeuroStar Software Versions 3.6, 3.7, 3.8 1. NeuroStar 2.0 US; Part Number: 81-01315-000; UDI-DI: 00869378000100. 2. NeuroStar 3.0 US; Part Number: 81-02315-000; UDI-DI: 00869378000117. 3. NeuroStar 2.X to 3.2 Upgrade Kit; Part Number: 81-25000-100; UDI-DI: 00869378000193. 4. NeuroStar Upgrade Kit 3.0 US; Part Number: 81-35000-000; UDI-DI: 00869378000155. 5. NeuroStar Mobile Console 3.6, 120V, US; Part Number: 81-03315-000; UDI-DI: 00850005944058. 6. NeuroStar Mobile Console 3.7, 120V, US; Part Number: 81-04315-000; UDI-DI: 00850005944522. 7. NeuroStar Mobile Console 3.8, 120V, US; Part Number: 81-05315-000; UDI-DI: 00850005944621. NeuroStar HP Coil Assembly Part Number: 81-01000-200. Coil S",
           "recallNumber": "Z-0142-2027"
-        }
-      ]
-    },
-    {
-      "id": "fsis-Kayem Foods Inc. Recalls Meat and Poultry Products Due to Possible Temperature A",
-      "section": "food",
-      "category": "Human food",
-      "title": "Kayem Foods Inc. Recalls Meat and Poultry Products Due to Possible Temperature Abuse",
-      "brand": "",
-      "description": "",
-      "reason": "['Processing Defect']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-10-17",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "US"
-      ],
-      "distribution": "['Nationwide']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
         }
       ]
     },
@@ -21710,451 +21380,6 @@
       ]
     },
     {
-      "id": "fsis-FSIS Issues Public Health Alert for Ineligible Chicken Vienna-Style Sausage Prod",
-      "section": "food",
-      "category": "Human food",
-      "title": "FSIS Issues Public Health Alert for Ineligible Chicken Vienna-Style Sausage Products Illegally Imported From Jamaica",
-      "brand": "",
-      "description": "",
-      "reason": "['Import Violation']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-10-06",
-      "status": "Active recall",
-      "classification": "Public Health Alert",
-      "severity": 2,
-      "states": [
-        "AL",
-        "FL",
-        "GA",
-        "MD",
-        "TX"
-      ],
-      "distribution": "['Alabama', 'Florida', 'Georgia', 'Maryland', 'Texas']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
-      "id": "fsis-Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From",
-      "section": "food",
-      "category": "Human food",
-      "title": "Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From The Republic of Colombia",
-      "brand": "",
-      "description": "",
-      "reason": "['Import Violation']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-10-02",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "AZ",
-        "CA",
-        "CO",
-        "FL",
-        "IL",
-        "KY",
-        "MN",
-        "TX"
-      ],
-      "distribution": "['Arizona', 'California', 'Colorado', 'Florida', 'Illinois', 'Kentucky', 'Minnesota', 'Texas']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11013",
-      "section": "products",
-      "category": "Baby & child",
-      "title": "ABC Trading Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
-      "brand": "ABC Trading Inc., of Vernon, California",
-      "description": "This recall involves squishy dumpling and crazy squib ball toys. The squishy dumplings, model 3655, come in multiple translucent colors, containing glitter and water beads. The toys have a cartoon face and are packaged in a tan plastic container shaped like a bamboo steamer. \"SQUISHY DUMPLING\" is printed on the front of the removable package labeling. There are no markings on the product, other than the cartoon face. The crazy squib balls, model 3984, come in multiple translucent colors, containing glitter and water beads. The toys come individually wrapped in a white netting. \"CRAZY SQUIB BALL\" and \"Squeeze it! Throw it!\" are printed on the front of the package labeling.",
-      "reason": "The squishy toys violate the mandatory safety standard for toys because the water beads inside the toys expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child's body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child.",
-      "action": "Consumers should stop using the squishy toys immediately and contact ABC Trading for a full refund. Consumers will be asked to write \"RECALLED\" in permanent marker on the squishy toys, throw the toy away and email a photo of the disposed toy to recallabc@gmail.com.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 4,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold At: ABC Trading stores in Los Angeles, California and other stores nationwide from April 2026 through June 2026 for between 41 cents and $1.25.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/ABC-Trading-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
-      "products": [
-        {
-          "name": "Squishy Dumpling Toys, Crazy Squib Ball Toys",
-          "codes": "",
-          "recallNumber": "27003"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11008",
-      "section": "products",
-      "category": "Furniture & home",
-      "title": "Agrish Reannounces and Expands Recall of Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; Additional Units Added",
-      "brand": "Zhongshan Lebo Medical Co., Ltd., of China",
-      "description": "This recall involves Agrish-branded adult portable bed rails, models AG-12011, 12014 and 12016, for use on adult beds. The model numbers are printed in the owner's manual and labeled on the bed rail's metal post. The recalled bed rails have white tubing with rounded gray foam rubber handle grips. Each model has multiple batch numbers and manufacture dates listed on the unit and the instruction manual. Recalled Bed Rails: Model Numbers Size 12014 About 11 inches wide and 39 inches in height AG-12011 12016 About 37 inches wide and 45 inches in height",
-      "reason": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. The bed rails do not meet structural stability or retention strap requirements, posing a fall hazard. Additionally, the bed rails' push pins and push pin holes are incorrectly sized, posing a laceration hazard.",
-      "action": "Consumers should immediately stop using the recalled adult portable bed rails and contact Agrish Direct for a full refund. Consumers will be asked to go to http://www.agrish.online/recall to register for the recall and receive instructions on how to dispose of the recalled bed rail.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 4,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold Online At: Amazon.com from April 2025 through May 2026 for between $50 and $80.",
-      "retailers": [
-        "Amazon"
-      ],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://cpsc.gov/Recalls/2027/Agrish-Reannounces-and-Expands-Recall-of-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Additional-Units-Added",
-      "products": [
-        {
-          "name": "Agrish Adult Portable Bed Rails, models 12014, AG-12011 and 12016",
-          "codes": "",
-          "recallNumber": "27014"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11006",
-      "section": "products",
-      "category": "Baby & child",
-      "title": "GBYMIUY Recalls Magnetic Stick Figure Toy Sets Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
-      "brand": "Ningbo Jiboyou Trading Co., Ltd. dba GBYMIUY, of China",
-      "description": "This recall involves GBYMIUY stick figure toy sets. The magnetic toys were sold in packs of 30 multi-colored transparent and opaque human-shaped figures. Each figure measures about 2.91 inches tall by 2.3 inches wide. The toys contain magnets in the hand and foot locations. \"GBYMIUY\" and number \"X004TVHD2Z\" are printed on the product packaging.",
-      "reason": "The magnetic stick figure toy sets violate the mandatory standard for toys because they can liberate loose high-powered magnets posing an ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.",
-      "action": "Consumers should take the stick figures away from children immediately, stop using them and contact GBYMIUY for a full refund. Consumers will be asked to throw away the stick figure toys and send a photo of the disposed toys to zhangfa0426@outlook.com.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 4,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold Online At: Amazon.com from April 2026 through July 2026 for about $20.",
-      "retailers": [
-        "Amazon"
-      ],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://cpsc.gov/Recalls/2027/GBYMIUY-Recalls-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
-      "products": [
-        {
-          "name": "GBYMIUY Magnetic Stick Figure Toy Sets",
-          "codes": "",
-          "recallNumber": "27008"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11010",
-      "section": "products",
-      "category": "Sports & outdoors",
-      "title": "Golden Resale Recalls Portable Camping Showers Due to Risk of Serious Injury or Death from Fire Hazard",
-      "brand": "Golden Resale LLC, of Mesa, Arizona",
-      "description": "This recall involves Portable Camping Showers with a bucket and immersion heater. The shower system consists of a black rechargeable electric shower pump, a black shower head with gold trim, a black hose, a black 5-gallon collapsible bucket, a 1500-watt metal immersion water heater, and mounting and storage accessories. The ZAREI logo appears on the side of the 5-gallon collapsible bucket. \"ZAREI\" is printed in white under the display of the shower pump. The immersion heater has distinctive heart-shaped openings in its metal housing and a black plastic endcap.",
-      "reason": "The recalled camping showers' immersion heaters can quickly ignite when they are partially or completely out of water, posing a risk of serious injury or death from a fire hazard.",
-      "action": "Consumers should stop using the Portable Camping Showers immediately and contact Golden Resale toll-free at 855-927-2440 for a full refund. The refund process will be initiated through Amazon or Walmart's return systems. If consumers decide to continue with the full refund process, they will be sent a free pre-paid package to return the recalled camping showers to Golden Resale. Once the return is processed, the customers will receive the refund in the same form of payment as they used for their original purchase.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 4,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold Online At: Amazon.com and Walmart.com from February 2026 through August 2026 for about $60.",
-      "retailers": [
-        "Amazon",
-        "Walmart"
-      ],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Golden-Resale-Recalls-Portable-Camping-Showers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
-      "products": [
-        {
-          "name": "Portable Camping Showers with bucket and immersion heater",
-          "codes": "",
-          "recallNumber": "27013"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11011",
-      "section": "products",
-      "category": "Baby & child",
-      "title": "LLK Trading Recalls Mochi Malrang Mystery Dumpling Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
-      "brand": "LLK Trading Inc., of Vernon, California",
-      "description": "This recall involves Mochi Malrang Mystery Dumpling Toys. The mystery dumpling toys are a translucent red color, containing glitter and water beads. The toys have a cartoon face and are packaged in a tan plastic container shaped like a bamboo steamer. The phrases \"SOFT and SQUISHY\" and \"MOCHI MALRANG\" are visible on the front of the removable package labeling. There are no markings on the product, other than the cartoon face.",
-      "reason": "The mystery dumpling toys violate the mandatory safety standard for toys because the water beads inside the dumplings expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child's body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child.",
-      "action": "Consumers should stop using the mystery dumpling toys immediately and contact LLK Trading for a full refund. Consumers will be asked to write \"RECALLED\" in permanent marker on the squeezy dumpling and its tan plastic container, throw them away, and email a photo of the items in the trash to llktradinginc@gmail.com.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 4,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold At: Easy Wholesale in San Jose, California in July 2026 for about $10.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://cpsc.gov/Recalls/2027/LLK-Trading-Recalls-Mochi-Malrang-Mystery-Dumpling-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
-      "products": [
-        {
-          "name": "Mochi Malrang Mystery Dumpling Toys",
-          "codes": "",
-          "recallNumber": "27006"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11004",
-      "section": "products",
-      "category": "Furniture & home",
-      "title": "YunHeng Recalls LandTale Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
-      "brand": "Landtale Group Limited, dba YunHeng LLC, of China",
-      "description": "This recall involves the LandTale-branded adult portable bed rails. The bed rails have a white frame with black foam rubber grips and measure about 18 inches wide by 42 inches high. \"LandTale\" and SKU \"EBR001\" are printed on the instruction manual and the product packaging.",
-      "reason": "The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels.",
-      "action": "Consumers should stop using the recalled adult portable bed rails immediately and contact YunHeng for a full refund. Consumers will be asked to destroy the bed rail by cutting off the handle's foam grip, disassembling the product and writing in permanent marker \"RECALLED\" on the upper and lower rails, and send a photo of the marked bed rails, showing the sender's name written on paper, to LandtaleBedRailsRecall@outlook.com. Consumers should then dispose of the destroyed product.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 4,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold Online At: Amazon.com from February 2026 to June 2026 for about $43.",
-      "retailers": [
-        "Amazon"
-      ],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/YunHeng-Recalls-LandTale-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
-      "products": [
-        {
-          "name": "LandTale Adult Portable Bed Rails",
-          "codes": "",
-          "recallNumber": "27005"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11005",
-      "section": "products",
-      "category": "Furniture & home",
-      "title": "Designs Direct Recalls Cupcakes and Cashmere Brand Three-Light Floor Lamps, Due to Risk of Serious Injury from Fire and Burn Hazards",
-      "brand": "Designs Direct LLC, d/b/a Designs Direct Creative Group, of Covington, Kentucky",
-      "description": "This recall involves the Cupcakes and Cashmere Brand Three-Light Floor Lamps, model 7927-OZ and model 7927-OZ1. The lamps measure about 63-inches tall and have three six-inch diameter glass globe lampshades. The lamps are sold in multicolor and cream variants. Lamps with model number 7927-OZ (associated with HomeGoods style numbers 190734 and 211918) are gold with multi-colored lampshades. Lamps with model number 7927-OZ1 (associated with HomeGoods style numbers 192249, 208605, and 213058) are gold with cream lampshades. The model number is located on a sticker on the underside of the base of the lamp. The HomeGoods style numbers are located on the original price hangtag.",
-      "reason": "When plugged in or switched on, the lamp cord or internal wiring can smoke, melt, spark, overheat or ignite, posing a risk of serious injury from fire and burn hazards.",
-      "action": "Consumers should stop using the recalled lamp immediately, turn it off, and unplug it. Consumers will be asked to cut the cord and provide a photograph of the destroyed lamp, following the instructions at https://www.designsdirectllc.com/recalls/. Designs Direct will issue a full refund to consumers within 15 days of receipt of the photo proof of destruction.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold At: HomeGoods retail stores from June 2025 through July 2026 for between $79 and $89.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://cpsc.gov/Recalls/2027/Designs-Direct-Recalls-Cupcakes-and-Cashmere-Brand-Three-Light-Floor-Lamps-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
-      "products": [
-        {
-          "name": "Designs Direct Cupcakes and Cashmere Brand Three-Light Floor Lamps",
-          "codes": "",
-          "recallNumber": "27007"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11003",
-      "section": "products",
-      "category": "Furniture & home",
-      "title": "Gobi Heat Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury from Fire and Burn Hazards",
-      "brand": "Dragon Gear Inc., dba Gobi Heat, of Severance, Colorado",
-      "description": "This recall involves Gobi Heat-branded rechargeable hand warmers. The black with gray hand warmers were sold in packs of two warmers that can be magnetically joined together and include a charging cable. The hand warmers have a USB-C port to charge the built-in lithium-ion batteries in each unit. The adjustable-heat hand warmers have LED indicator lights on the hard plastic shell and come with a silicone lanyard. \"Gobi Heat\" is printed on the top of the hand warmers and on the product packaging, and model number \"UT3053\" on the underside.",
-      "reason": "The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury from fire and burn hazards.",
-      "action": "Consumers should stop using the recalled hand warmers immediately and contact Gobi Heat for a full refund or store credit, equal to full refund of the purchase price plus 20% of that amount. Consumers will be asked to go to https://gobiheat.com/pages/handwarmer-recall to obtain a claim number and instructions to destroy the hand warmers by writing in permanent marker \"Recalled\" on the product and send a photo, showing the marked hand warmer and the product's model, to recall@gobiheat.com. Consumers should then dispose of the recalled product with the lithium-ion battery, in accordance with applicable local and state hazardous waste regulations. Note: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold Online At: GobiHeat.com from October 2024 through August 2026 for between $20 and $40.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Gobi-Heat-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
-      "products": [
-        {
-          "name": "Gobi Heat Rechargeable Hand Warmers",
-          "codes": "",
-          "recallNumber": "27009"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11007",
-      "section": "products",
-      "category": "Appliances & electronics",
-      "title": "Kobayashi Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury from Fire and Burn Hazards",
-      "brand": "Kobayashi Consumer Products, LLC, of Dalton, Georgia",
-      "description": "This recall involves Kobayashi's HotHands-branded rechargeable hand warmers. The white with orange hand warmers were sold in packs of two warmers that can be magnetically joined together and include a charging cable. The hand warmers have a USB-C port to charge the built-in lithium-ion batteries in each unit. The adjustable-heat hand warmers have LED indicator lights on the hard plastic shell and come with a silicone lanyard. Model number \"H163650\" and the batch number are on the hand warmer's underside, and the white HotHands logo is on the top and on the product packaging. Only electric rechargeable hand warmers with the white HotHands logo are included in this recall.",
-      "reason": "The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury from fire and burn hazards.",
-      "action": "Consumers should stop using the recalled hand warmers immediately and contact Kobayashi for a full refund. Consumers will be asked to go to https://hothands.com/recall-notice-rechargeable and follow the instructions to obtain a claim number. Consumers will also be asked to destroy the product by writing in permanent marker “Recalled” and the claim number on the product, and to submit a photo showing the marked hand warmer, the product’s model number, and the four-digit batch number. Consumers should then dispose of the recalled product with the lithium-ion battery, in accordance with applicable local and state hazardous waste regulations. Note: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 3,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold At: Bass Pro Shops, Meijer, Target and The Home Depot and other stores nationwide and online, including Amazon.com from July 2025 through August 2026 for between $30 and $40.",
-      "retailers": [
-        "Amazon",
-        "Target"
-      ],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Kobayashi-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
-      "products": [
-        {
-          "name": "HotHands® Rechargeable Hand Warmers",
-          "codes": "",
-          "recallNumber": "27011"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11012",
-      "section": "products",
-      "category": "Pet products",
-      "title": "Dollar Tree Stores Recalls Electric Balloon Pumps Due to Burn Hazard",
-      "brand": "Dollar Tree Stores, Inc. (\"Dollar Tree\") of Chesapeake, Virginia",
-      "description": "The recalled electric balloon pump is a high-pressure pump that has two operation modes, continuous and touch-on. It is made of plastic and comes in pink with a blue handle and features two nozzles. The pump's model number, 406198, is printed on the silver rating label located on the bottom of the product and on the packaging.",
-      "reason": "The recalled electric balloon pumps can overheat, posing a burn hazard.",
-      "action": "Consumers should stop using the recalled electric balloon pumps immediately and return it to any Dollar Tree store to receive a full refund. Consumers who purchased the electric balloon pump online should contact the firm to receive a pre-paid shipping label to return the recalled product to receive a full refund.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 2,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold At: Dollar Tree stores nationwide and online at dollartree.com, and doordash.com between August 2025 and July 2026 for about $17.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Dollar-Tree-Stores-Recalls-Electric-Balloon-Pumps-Due-to-Burn-Hazard",
-      "products": [
-        {
-          "name": "Electric Balloon Pumps",
-          "codes": "",
-          "recallNumber": "27012"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11002",
-      "section": "products",
-      "category": "Sports & outdoors",
-      "title": "Gazelle USA Recalls Urban Arrow Cargo Electric Bikes Due to Fall Hazard",
-      "brand": "Gazelle USA LLC, of Santa Cruz, California",
-      "description": "This recall involves Urban Arrow cargo electric bikes with model descriptions Urban Arrow Family (in Black and White), Urban Arrow Shorty (in Black and White), Urban Arrow Cargo L/XL (in Black and White) and Urban Arrow Tender 1000/1500 (in White). The frame of the bicycle is made of aluminum with a reinforced foam (EPP) cargo box. \"Urban Arrow\" is printed on the bottom of the cargo box. The seat posts on the recalled bicycles have two silver bolts.",
-      "reason": "The front bolt in the seat post clamping mechanism can break, causing the seat to become loose, posing a fall hazard.",
-      "action": "Consumers should stop using the recalled bicycles immediately and contact Gazelle USA to receive a free replacement seat post and saddle that consumers can either install themselves with no special tools or take to an Urban Arrow dealer to be installed at no charge. Consumers will be asked to fill out a recall registration form at https://forms.gle/1Nir9NrR7aJcpwRk8. Consumers can locate their nearest dealer at https://urbanarrow.com/dealers.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 2,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold At: Specialty bike stores nationwide from 2016 through 2022 for about $9,000.",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Gazelle-USA-Recalls-Urban-Arrow-Cargo-Electric-Bikes-Due-to-Fall-Hazard",
-      "products": [
-        {
-          "name": "Urban Arrow Cargo Electric Bikes",
-          "codes": "",
-          "recallNumber": "27004"
-        }
-      ]
-    },
-    {
-      "id": "cpsc-11009",
-      "section": "products",
-      "category": "Tools & power equipment",
-      "title": "Walmart Recalls Over 4.4 Million Expert Grill Brushes Due to Ingestion Hazard",
-      "brand": "Walmart, Inc. of Bentonville, Arkansas",
-      "description": "This recall involves certain Walmart Expert Grill metal wire bristle grill brushes. The brushes have black plastic or stainless-steel handles. Some brushes come with metal scraper attached. The following model numbers are included in this recall and can be found on the product packaging or a sticker/tag attached to the brush: Model No. Brush Description Distribution Dates EX5607031616002 Expert Grill 16-inch Steel Fiber Scrub Brush and Scraper for Grills January 2025-August 2026 EX5607031616003 Expert Grill Handheld Steel Fiber Scrub Brush with Ergonomic Handle for Grill Cleaning January 2025-August 2026 XG1310700206 Expert Grill 21\" 3-head Grill Brush with Stainless Steel Bristles and Soft-Grip Handle January 2022 to August 2026 XG1136178597003 Expert Grill Long Handle Grill Brush with Scraper, 17.7\" January 2021 to August 2026 XG1410700124 Expert Grill Grilling Accessories BBQ Grill To",
-      "reason": "Small metal wire bristles can detach from the brushes and stick to the grill or food, posing an ingestion hazard and risk of serious internal injuries that could require surgery.",
-      "action": "Consumers should stop using the recalled grill brushes immediately and contact Walmart for a full refund or a credit for use at any Walmart store or Walmart.com. Consumers will be asked to return their recalled brushes to Walmart or discard them.",
-      "date": "2026-10-01",
-      "status": "Active recall",
-      "classification": "CPSC recall",
-      "severity": 2,
-      "states": [
-        "US"
-      ],
-      "distribution": "Sold At: Walmart and online, including Walmart.com from January 2021 through August 2026 for between $1 and $28.",
-      "retailers": [
-        "Walmart"
-      ],
-      "allergens": [],
-      "codes": "",
-      "source": "U.S. Consumer Product Safety Commission",
-      "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Walmart-Recalls-Over-4-4-Million-Expert-Grill-Brushes-Due-to-Ingestion-Hazard",
-      "products": [
-        {
-          "name": "Metal Wire Bristle Grill Brushes",
-          "codes": "",
-          "recallNumber": "27010"
-        }
-      ]
-    },
-    {
       "id": "cdc-2026-0",
       "section": "food",
       "category": "Investigation",
@@ -22500,151 +21725,151 @@
   "trends": [
     {
       "month": "2024-12",
-      "food": 7,
+      "food": 0,
       "pet_food": 0,
       "products": 0
     },
     {
       "month": "2025-01",
-      "food": 57,
+      "food": 46,
       "pet_food": 0,
       "products": 159
     },
     {
       "month": "2025-02",
-      "food": 46,
+      "food": 40,
       "pet_food": 0,
       "products": 130
     },
     {
       "month": "2025-03",
-      "food": 45,
+      "food": 41,
       "pet_food": 0,
       "products": 131
     },
     {
       "month": "2025-04",
-      "food": 61,
+      "food": 55,
       "pet_food": 0,
       "products": 157
     },
     {
       "month": "2025-05",
-      "food": 39,
+      "food": 30,
       "pet_food": 0,
       "products": 123
     },
     {
       "month": "2025-06",
-      "food": 60,
+      "food": 50,
       "pet_food": 0,
       "products": 137
     },
     {
       "month": "2025-07",
-      "food": 69,
+      "food": 62,
       "pet_food": 0,
       "products": 150
     },
     {
       "month": "2025-08",
-      "food": 46,
+      "food": 44,
       "pet_food": 0,
       "products": 123
     },
     {
       "month": "2025-09",
-      "food": 46,
+      "food": 41,
       "pet_food": 0,
       "products": 130
     },
     {
       "month": "2025-10",
-      "food": 76,
+      "food": 69,
       "pet_food": 0,
       "products": 186
     },
     {
       "month": "2025-11",
-      "food": 41,
+      "food": 40,
       "pet_food": 0,
       "products": 147
     },
     {
       "month": "2025-12",
-      "food": 63,
+      "food": 57,
       "pet_food": 0,
       "products": 146
     },
     {
       "month": "2026-01",
-      "food": 41,
+      "food": 40,
       "pet_food": 0,
       "products": 139
     },
     {
       "month": "2026-02",
-      "food": 49,
+      "food": 44,
       "pet_food": 0,
       "products": 143
     },
     {
       "month": "2026-03",
-      "food": 43,
+      "food": 38,
       "pet_food": 0,
       "products": 109
     },
     {
       "month": "2026-04",
-      "food": 45,
+      "food": 42,
       "pet_food": 0,
       "products": 206
     },
     {
       "month": "2026-05",
-      "food": 48,
+      "food": 44,
       "pet_food": 0,
       "products": 145
     },
     {
       "month": "2026-06",
-      "food": 50,
+      "food": 46,
       "pet_food": 0,
       "products": 160
     },
     {
       "month": "2026-07",
-      "food": 48,
+      "food": 42,
       "pet_food": 0,
       "products": 206
     },
     {
       "month": "2026-08",
-      "food": 41,
+      "food": 34,
       "pet_food": 0,
       "products": 174
     },
     {
       "month": "2026-09",
-      "food": 55,
+      "food": 50,
       "pet_food": 0,
       "products": 193
     },
     {
       "month": "2026-10",
-      "food": 46,
+      "food": 42,
       "pet_food": 0,
       "products": 180
     },
     {
       "month": "2026-11",
-      "food": 46,
+      "food": 43,
       "pet_food": 0,
       "products": 154
     },
     {
       "month": "2026-12",
-      "food": 34,
+      "food": 29,
       "pet_food": 0,
       "products": 121
     }
