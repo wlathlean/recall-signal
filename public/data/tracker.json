@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T20:48:41.126548Z",
+  "generatedAt": "2027-01-01T03:36:08.385033Z",
   "detailWindowDays": 90,
   "locations": {
     "primary": [
@@ -46,9 +46,8 @@
     },
     {
       "name": "CDC outbreaks",
-      "ok": false,
+      "ok": true,
       "records": 0,
-      "note": "HTTP Error 406: Not Acceptable",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/"
     }
   ],
@@ -22000,52 +21999,9 @@
           "recallNumber": ""
         }
       ]
-    },
-    {
-      "id": "fsis-Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From",
-      "section": "food",
-      "category": "Human food",
-      "title": "Inexport Logistics LLC Recalls Ineligible Pork Cracklings Products Imported From The Republic of Colombia",
-      "brand": "",
-      "description": "",
-      "reason": "['Import Violation']",
-      "action": "Do not consume or serve the affected product. Check the affected codes and follow the official disposal or return instructions.",
-      "date": "2026-10-02",
-      "status": "Active recall",
-      "classification": "High - Class I",
-      "severity": 4,
-      "states": [
-        "AZ",
-        "CA",
-        "CO",
-        "FL",
-        "IL",
-        "KY",
-        "MN",
-        "TX"
-      ],
-      "distribution": "['Arizona', 'California', 'Colorado', 'Florida', 'Illinois', 'Kentucky', 'Minnesota', 'Texas']",
-      "retailers": [],
-      "allergens": [],
-      "codes": "",
-      "source": "USDA Food Safety and Inspection Service",
-      "sourceUrl": "https://www.fsis.usda.gov/recalls",
-      "products": [
-        {
-          "name": "",
-          "codes": "",
-          "recallNumber": ""
-        }
-      ]
     }
   ],
   "trends": [
-    {
-      "month": "2024-12",
-      "food": 7,
-      "pet_food": 0,
-      "products": 0
-    },
     {
       "month": "2025-01",
       "food": 57,
@@ -22189,6 +22145,12 @@
       "food": 34,
       "pet_food": 0,
       "products": 129
+    },
+    {
+      "month": "2027-01",
+      "food": 0,
+      "pet_food": 0,
+      "products": 0
     }
   ]
 }
